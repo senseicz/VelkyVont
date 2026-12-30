@@ -4,6 +4,41 @@ Tento dokument slouží jako hlavní architektonický a narativní design dokume
 
 ---
 
+## 0. Terminologie
+
+Pro dokumenty i rozhovory platí jednotné pojmy. Klíče uzlů v JSON zůstávají jediným technicky ověřeným označením, ostatní pojmy jsou konvence.
+
+| Pojem | Význam |
+|---|---|
+| **Prolog** | Vše od titulní stránky (`intro`) až do okamžiku, kdy Jarek pozná, že jde o plavební kanál. Zahrnuje „nechat to být“ a konec *Běžný chlapec*, pokus bez výbavy, obstarání výbavy a první mini-výpravu z Cizího dvora (`k1-1` až `k1-3`). Návrh: jeho závěr tvoří i `k1-4` a `k1-5` (zával pod Rozdělovací, založení mapy), protože tím se poprvé otevře rozcestník. |
+| **Kapitola** | Dějový celek po prologu, který vede k jednomu novému objevu nebo povrchovému bodu. Obvykle odpovídá jednomu úseku. Číslování a obsah dalších kapitol se určí při psaní. **Kapitola 1 = Úsek 3** (Cizí dvůr po Starou náplavku, s Emou), Jarek je v ní sám (viz § 3b). |
+| **Úsek** | Topologický díl kanálu (Úsek 1–6). Jen geografie, ne pořadí hraní. |
+| **Bod** | Přístupový bod z povrchu (Bod 1–7). |
+| **Soubor** | Technické dělení JSON (`chapters/01-…json`). Nikdy se mu neříká „kapitola“. |
+| **Uzel** | Jedna obrazovka hry, identifikovaná klíčem. |
+
+Předpony uzlů: `k0-`, `k1-`, `nic-`, `kino`, `rozcestnik*`, `vstup-po-temu`, `pokoj-po-pokusu` patří prologu. `start`, `ema` a `u3-` patří kapitole 1. Kapitoly 2 až 6 mají `c2-` až `c6-`. Starý obsah s předponami `k8-` a `k9-` (Horní zdymadlo a Vtok z původní verze) byl nahrazen kapitolou 6 a je smazaný (zůstává v historii gitu). Čísla v předponách `k` nemají s čísly úseků ani kapitol nic společného.
+
+### Přehled kapitol
+
+Pořadí je dané příběhem (kapitola odemyká další), uvnitř kapitoly je hra nelineární. Koncepty jsou v samostatných souborech. Role vychází z § 3b.
+
+| Kapitola | Úsek a body | Role | Stav a soubor | Uzlů |
+|---|---|---|---|---|
+| Prolog | titulní stránka až objev kanálu (včetně `k1-4` a `k1-5`) | sólo | napsáno (`00-prolog`) | 32 |
+| 1 | Úsek 3: Cizí dvůr po Starou náplavku (Bod 4), Ema | sólo | napsáno (`01-kapitola-01`) | 14 |
+| 2 | Úsek 4: Cechovní síň, Bod 5, zatopená propust | sólo | napsáno (`02-kapitola-02`), koncept `kapitola-02-koncept.md` | 72 |
+| 3 | Úsek 6: Splav a hraniční potok, Bod 7 a Bod 6 | spolu | napsáno (`03-kapitola-03`), koncept `kapitola-03-koncept.md` | 65 |
+| 4 | Úsek 5: Dolní zdymadlo, Kotly, muž v kabátě, epizoda Vetešník | sólo | napsáno (`04-kapitola-04`), koncept `kapitola-04-koncept.md` | 75 |
+| 5 | Úsek 2: pod Rozdělovací třídou, Bod 2 | spolu | napsáno (`05-kapitola-05`), koncept `kapitola-05-koncept.md` | 70 |
+| 6 | Úsek 1: Horní zdymadlo a Vpusť u řeky, Bod 1 | spolu | napsáno (`06-kapitola-06`), koncept `kapitola-06-koncept.md` | 65 |
+
+**Stav:** všech šest kapitol i bilance jsou napsané a napojené. Zbývá jen průchod hrou v prohlížeči a z něj vyplývající opravy (viz § 10).
+
+Řetěz odemykání: Prolog, 1, 2, 3, 4, 5, 6, bilance. Epizoda Vetešník je dostupná kdykoli po poznání jeho existence (`k1-rozhovor` nebo `ema`).
+
+---
+
 ## 1. Premisa a hrdina
 
 ### Kdo je Jarek
@@ -58,13 +93,13 @@ Zásadním designovým pravidlem je, že **každý dokončený úsek končí nov
 
 | Bod | Název bodu | Typ vstupu z povrchu | Odemčení v příběhu |
 |---|---|---|---|
-| **Bod 1** | **Vtok u řeky** | Sestup z nábřeží pod převislé vrby | Závěr pátrání proti proudu (K9). |
-| **Bod 2** | **Šachta u Rozdělovací** | Servisní průlez u tramvajové trati | Po překonání Horního zdymadla (K8). |
+| **Bod 1** | **Vtok u řeky** | Sestup z nábřeží pod převislé vrby | Kapitola 6 (Vpusť u řeky). |
+| **Bod 2** | **Šachta u Rozdělovací** | Servisní průlez u tramvajové trati | Kapitola 5 (pod Rozdělovací třídou). |
 | **Bod 3** | **Cizí dvůr Novákových** | Přelezení plotu vedle Jarkova domu | K dispozici od začátku hry (K1). |
-| **Bod 4** | **Stará náplavka (Dvůr Sedmi klik)** | Dřevěná vrátka a žulové schody do vody | Po zdolání Úseku 3 (soutka bez říms). Volba se v rozcestníku zatím neobjeví, dokud nebude napsán Úsek 4. |
-| **Bod 5** | **Barvířské náměstíčko** | Litinový poklop vedle vyschlé studny | Po vyřešení soutoku v Cechovní síni (Úsek 4). |
-| **Bod 6** | **Stará slévárna v Kotlech** | Železný žebřík z uhelné rampy do zatopeného doku | Po zprovoznění Dolního zdymadla (Úsek 5). |
-| **Bod 7** | **Výtokový splav** | Volně přístupná louka a břeh u hraničního potoka | Po zdolání Úseku 6 (za slévárnou). Zatím skryto, dokud není napsán Úsek 6. |
+| **Bod 4** | **Stará náplavka (Dvůr Sedmi klik)** | Dřevěná vrátka a žulové schody do vody | Kapitola 1 (soutka bez říms). Volba v rozcestníku se objeví po `u3-navrat`. |
+| **Bod 5** | **Barvířské náměstíčko** | Litinový poklop vedle vyschlé studny | Kapitola 2 (soutok v Cechovní síni). |
+| **Bod 6** | **Stará slévárna v Kotlech** | Železný žebřík z uhelné rampy do zatopeného doku | Kapitola 3 (dok z druhé strany, od splavu). Kapitola 4 pak propojí Bod 6 se zdymadlem. |
+| **Bod 7** | **Výtokový splav** | Volně přístupná louka a břeh u hraničního potoka | Kapitola 3 (od splavu proti proudu). |
 
 ---
 
@@ -83,34 +118,109 @@ Hra se neodehrává v jednom nepřetržitém zátahu. Každá výprava představ
 ```mermaid
 graph TD
     Intro[Prolog: Okno a cizí dvůr] --> ChoiceBoy{Rozhodnutí}
-    ChoiceBoy -->|Vzdát to| CommonBoy[Konec: Běžný chlapec]
-    ChoiceBoy -->|Jít k vodě| NoGear[Pokus bez výbavy]
-    NoGear -->|Poučení a návrat| K0[K0: Obstarání výbavy]
-    K0 -->|Kompletní výbava| K1[K1: První vstup v Cizím dvoře - Objev účelu kanálu]
+    ChoiceBoy -->|Vzdát to, 3x| CommonBoy[Konec: Běžný chlapec]
+    ChoiceBoy -->|Jít k vodě bez výbavy| NoGear[Pokus bez výbavy, poučení]
+    NoGear --> K0
+    ChoiceBoy -->|Obstarat výbavu| K0[K0: Lampa, baterie, provaz, křída]
+    K0 --> K1[K1: První vstup, objev plavebního kanálu]
     K1 --> Hub[Večerní rozcestník u mapy]
-    
-    Hub <-->|Bod 3 po proudu: Soutka| U3[Úsek 3: Obytné podzemí ke Dvoru Sedmi klik]
-    U3 -.->|Odemkne Bod 4| Hub
-    
-    Hub <-->|Bod 4 po proudu: Cechy| U4[Úsek 4: Cechovní síň pod Barvířským nám.]
-    U4 -.->|Odemkne Bod 5| Hub
-    
-    Hub <-->|Bod 5 po proudu: Kotly| U5[Úsek 5: Dolní zdymadlo & Slévárna]
-    U5 -.->|Odemkne Bod 6| Hub
-    
-    Hub <-->|Bod 6 po proudu: Splav| U6[Úsek 6: Odtok ke Splavu za město]
-    U6 -.->|Odemkne Bod 7 - Konec dolní větve| Hub
-    
-    Hub <-->|Příprava a rady| Support[K3: Škola / Lukáš & K4: Vetešník]
-    
-    Hub <-->|Bod 3 proti proudu: Hranice| U2[Úsek 2: Pod Rozdělovací třídou]
-    U2 -.->|Odemkne Bod 2| Hub
-    
-    Hub <-->|Bod 2 proti proudu: Zdymadlo| U1[Úsek 1: Horní zdymadlo & Vtok u řeky]
-    U1 -.->|Odemkne Bod 1 - Zavření kruhu| Hub
-    
-    Hub --> Bilance[Bilance a konce příběhu]
+
+    Hub --> Kap1[Kap. 1, sólo: Úsek 3, soutka, Ema, Bod 4]
+    Kap1 --> Hub
+    Hub --> Kap2[Kap. 2, sólo: Cechovní síň, Bod 5, zatopená propust]
+    Kap2 --> Kap3[Kap. 3, spolu: od splavu proti proudu, Bod 7 a Bod 6]
+    Kap3 --> Kap4[Kap. 4, sólo o víkendu: Kotly, Dolní zdymadlo]
+    Hub -.->|po k1-rozhovor / ema / c3-dok-napoveda| Vet[Epizoda Vetešník v Lampářské]
+    Kap4 --> Kap5[Kap. 5, spolu: pod Rozdělovací, Bod 2]
+    Kap5 --> Kap6[Kap. 6, spolu: Horní zdymadlo, Vpusť, Bod 1]
+    Kap6 --> Bilance[Bilance a konce příběhu]
 ```
+
+Plná čára je napsáno, čárkovaná plánováno (epizoda Vetešník je dostupná z rozcestníku). Pořadí kapitol 2 až 6 určuje příběh (kapitola odemyká další), uvnitř kapitoly je hra nelineární.
+
+---
+
+## 3a.```
+
+---
+
+## 3a. Čas a dny
+
+Dobrodružství **není ukotveno v dějinách** (žádné století, desetiletí ani rok), ale **uvnitř příběhu čas platí**. Hra má kalendář dnů, školní týden a denní dobu. Autor i text musí vždy vědět, kolikátý je den a kolik je hodin.
+
+### Základní pravidla
+1. **Jedna výprava = jedno odpoledne nebo podvečer.** Jarek chodí do školy, takže výpravy začínají po vyučování a končí před setměním (rodiče, tma, svítilna).
+2. **Noc je výjimka.** Noční vstup do cizího dvora nebo do podzemí je vědomé porušení zákazu rodičů a mívá následky (viz `zakaz-konec`, `pripraven-sam`). Texty smějí noční výpravy popisovat jen tehdy, když je Jarek skutečně volí.
+3. **Neúspěch sám den neukončuje.** Pád do vody (`k1-sklouznuti`) znamená návrat domů a pokračování **až druhý den** (`k1-druhy-den`). Předčasný ústup naopak „den nezapočte“ (viz § 3): hráč se vrací na rozcestník bez zápisu do mapy a bez uzavřeného úseku.
+4. **Dny mají pořadí, ne číslo.** Runtime nepočítá dny. Pořadí zajišťuje graf a odlišné texty (`k1-druhy-den`, večerní návrat, ráno). Pokud text zmiňuje „včera“, „zítra“ nebo „příští týden“, musí to být konzistentní s tím, co hráč mohl udělat, a nesmí tvrdit něco, co hra nezaručuje (například že hráč už vyslechl rozhovor).
+5. **Přirozené časové kotvy** (využívat, neodporovat jim):
+   - škola dopoledne, Lukáš a baterie po vyučování, dluh vrátit „před příštím vyučováním“,
+   - paní Havlíčková: dluh „příští neděli večer“ (Provaznická),
+   - otec pracuje na směny v Kotlech, noční směna = dům bez otce,
+   - Dvůr Sedmi klik: brána bývá odemčená do desíti večer,
+   - tramvaje a Rozdělovací třída: světlo a viditelnost, zákaz přecházet za světla platí jen pro stínadelské tradice,
+   - svítilna a baterie: čas výpravy je omezený, dojde-li světlo, výprava končí.
+6. **Smyčka rozcestníku** je vždy „večer u mapy“. Mezi dvěma výpravami uplynul nejméně jeden den. Dluhy a sliby (provaz, baterie, bedna pro Vetešníka) se proto počítají ve dnech a týdnech, ne v minutách.
+7. **Spotřební výbava** (baterie) se dá doplnit druhý den ve školním kabinetu (v prologu se píše, že jich tam je mnoho). Ztráta baterie je tedy zdržení, ne konec.
+
+### Co z toho plyne pro psaní
+- Každý nový úsek začíná odpoledne a končí návratem před setměním (nebo odůvodněným pozdním příchodem).
+- Texty nepoužívají „dnes večer“ tam, kde mohl hráč přijít kdykoli.
+- Slib „zítra / příští týden“ musí mít v grafu místo, kde se dá splnit nebo porušit, jinak ho nepíšeme.
+- Čas nesmí být zkratkou k vyřešení hádanky: hodiny na zdymadle stojí, hladina se mění po dešti, ne podle hodin.
+
+---
+
+## 3b. Lukáš: kdy je Jarek sám a kdy spolu
+
+### Pravidla
+1. **Lukáš a Jarek jsou obyčejní kamarádi.** Žádné skryté záměry, žádné napětí, žádná zvláštnost. Lukáš pomáhá z vlastní vůle (viz `world.md`), ale nenahrazuje hrdinu a nevyřeší hádanku.
+2. **Kapitola je buď sólo, nebo s Lukášem. Určuje to příběh předem, ne hráč.** Hráč si nevybírá, jestli Lukáše vezme. Jarek o výpravě ví, kdo půjde.
+3. **Důvod nepřítomnosti je vždy konkrétní, všední a patří do dne.** Ve škole a doma má Lukáš vlastní život: atletické závody, návštěva příbuzných s rodiči, učení před písemkou, rodinná povinnost. Důvod nesmí být o kamarádství ani o strachu.
+4. **Text vysvětlení patří na začátek kapitoly.** Jarek se s Lukášem domluví dopředu nebo to ví ze školy, takže nepřítomnost není překvapení.
+5. **Čas (viz § 3a):** Lukáš je dostupný po škole. S ním se jde na odpolední výpravu, a když je Jarek pozdě, výprava nebo její část odpadá.
+6. **Svědectví Lukáše (`svědctvi-lukase`) se získává jen v kapitole, kde spolu byli.** Rozhovor ve škole (`k3`) ho sám nedává, protože slib bez společného zážitku je prázdný.
+7. **Role v kapitole spolu:** pomocník a oporní bod (hlídá, drží lano, přináší věc, zná povrch za Rozdělovací). Hádanky zdymadel a poznávání trasy řeší Jarek.
+
+### Rozdělení kapitol (potvrzeno, kapitoly 1 až 4 jsou napsané)
+
+Pořadí ve hře je dáno rozcestníkem, ne tímto seznamem. Rozdělení platí pro každou kapitolu bez ohledu na to, kdy ji hráč odehraje.
+
+| Kapitola | Úsek | Sólo / spolu | Proč a jak se to vysvětlí |
+|---|---|---|---|
+| Prolog | | sólo | Lukáš je jen ve škole (baterie). Hráč o kanálu ještě neví. |
+| **1** | Úsek 3: Cizí dvůr, soutka, Stará náplavka, Ema | **sólo** | Rozhodnuto. Lukáš má atletické závody. Ema je tu pomocnice. |
+| 2 | Úsek 4: Cechovní síň, Barvířské náměstíčko | sólo | Stínadla do hloubky. Lukáš se musí učit do školy. Končí výstupem na povrch (Bod 5), ale dál po proudu cesta nevede (viz níže). |
+| **3** | Úsek 6: Splav a hraniční potok, od konce kanálu proti proudu | **spolu** | **Prohozeno s Kotly.** Za městem, v polích. Lukášův svět, lehká výprava, první společná. Tady získá Lukáš roli a Jarek svědectví. Odemkne ji společná úvaha po kapitole 2. |
+| **4** | Úsek 5: Dolní zdymadlo, Kotly, muž v kabátě | sólo | Muž „nechce cizí dospělé“ a ani další kluky. Lukáš jede s rodiči za příbuznými. Začíná od Bodu 6 (uhelná rampa v Kotlech), který se odemkl v kapitole 3. |
+| 5 | Úsek 2: pod Rozdělovací, Bod 2 | **spolu** | Lukáš stojí u šachty u tramvaje a drží druhý konec lana. |
+| 6 | Úsek 1: Horní zdymadlo a Vpusť u řeky | **spolu** | Nábřeží a řeka jsou Lukášova strana. Finále kruhu. |
+
+### Pořadí a odemykání kapitol 2 až 4
+
+```
+Kap. 2 (Cechovní síň, sólo) ── výstup Bod 5, dál po proudu NELZE
+   │
+   ▼  Jarek to řekne Lukášovi; společně usoudí: kanál musí někde končit
+      a voda musí někudy vytékat
+   ▼
+Kap. 3 (Splav, spolu) ── od konce kanálu proti proudu; odemkne Bod 7 a Bod 6
+   │
+   ▼  Bod 6 (uhelná rampa v Kotlech) je výchozí bod pro
+Kap. 4 (Dolní zdymadlo a Kotly, sólo) ── Úsek 5 se prochází od Bodu 6 proti proudu
+```
+
+- **Proč nejde pokračovat po proudu z kapitoly 2.** Návrh: pod Cechovní síní kanál klesá do zcela zatopené propusti (viz `world.md`: „propusti a zatopené chodby jsou pod vodou celé“). Jarek tudy nepronikne. Důvod musí být fyzický a přesvědčivý, ne zákaz.
+- **Úvaha s Lukášem** je logická, ne informační: neví víc než Jarek, jen položí otázku, kterou Jarek přehlédl („Když voda do kanálu vtéká, musí i někde odtékat“). Lukáš tím pomáhá jako kamarád, bez zvláštních znalostí.
+- **Hádanka Dolního zdymadla** (zavřít dolní vrata, napustit komoru, pak horní závora) se hodí na průchod **proti proudu**, tedy z Bodu 6. Pořadí kroků z lístku od Vetešníka tak sedí bez úprav.
+- **Bod 6 a Bod 7** se odemykají už v kapitole 3. Kapitola 4 tedy odemyká propojení Bodu 6 s Bodem 5 (otevřené zdymadlo a obejitá zatopená propust), ne nový povrchový bod.
+
+### Stav důsledků (vše z původního seznamu je vyřízeno nebo přesunuto do konceptů)
+- Splav a Úsek 5 jsou přepsané jako kapitoly 3 a 4 (`03-kapitola-03`, `04-kapitola-04`), od konce kanálu proti proudu.
+- Škola a Lukáš (`k3-*`) jsou začátek kapitoly 3 (`c3-uvod`). `svědctvi-lukase` se uděluje v `c3-zaver-svedectvi`.
+- Rozcestník: volba ke splavu se odemkne po `c2-zaver`, volba do Kotlů po `c3-zaver`.
+- Mechanika společného postupu (Jarek + Lukáš: lano, klepání na rouru, zdymadlo) je navržená v `kapitola-05-koncept.md` a `kapitola-06-koncept.md`.
+- Otevřené: `konec-lukas` je podmíněný `svědctvi-lukase`, které hráč nově získá už v kapitole 3. Bilance se tomu přizpůsobí při přepisu (viz `kapitola-06-koncept.md`).
 
 ---
 
@@ -121,9 +231,9 @@ graph TD
 - **Větev „Běžný chlapec“:** Hráč má hned na startu třikrát po sobě možnost říct si, že je to hloupost, nestojí to za malér a raději půjde do kina nebo zůstane u školních úkolů. Tři po sobě jdoucí volby vedou k bezpečnému zakončení *Běžný chlapec*.
 
 ### Fáze 1: Průnik do Cizího dvora bez výbavy (Poučení)
-- Jarek v noci přeleze plot do Cizího dvora (Bod 3) k dřevěnému schodu u vody.
+- Jarek odpoledne (ještě za světla, po škole) přeleze plot do Cizího dvora (Bod 3) k dřevěnému schodu u vody.
 - Zkusí nahlédnout do klenutého ústí tunelu.
-- **Okamžité vystřízlivění:** Voda je hluboká, kamenná římsa po dvou metrech končí, panuje absolutní černá tma, ze stropu kape a každé šplouchnutí dělá rámus. Bez světla, provazu a značkování hrozí pád, utopení svítilny a prozrazení.
+- **Okamžité vystřízlivění:** Voda je hluboká, kamenná římsa se ve tmě po dvou krocích ztrácí, panuje absolutní černá tma, ze stropu kape a každé šplouchnutí dělá rámus. Bez světla, provazu a značkování hrozí pád, utopení svítilny a prozrazení.
 - **Výsledek:** Jarek se dobrovolně vrací do pokoje (`pokoj-po-pokusu`). Pochopí, že do podzemí smí vstoupit až s kompletní výbavou.
 - **Mechanické zamezení opakování:** Po absolvování tohoto pokusu se v pokoji již volba „jít bez výbavy“ nenabízí (hráč má na výběr pouze obstarat výbavu v K0, jít s výbavou, nebo to vzdát). Volba v úvodním rozcestníku má `hideAfterAny: ["vstup-po-temu"]`, takže po pokusu zmizí i tehdy, když hráč výbavu zatím nemá. Obstarávací volby v rozcestníku, pokoji a uzlu `nic-1` mají `lockedIfAllOwned: ["lampa", "baterie", "provaz", "kreda"]`, takže zmizí až s kompletní výbavou.
 
@@ -139,10 +249,11 @@ Hráč musí zkompletovat 4 klíčové předměty z různých částí města p�
   - Jarek přeleze plot Novákových (Bod 3) s kompletní výbavou.
   - V zadní kůlně se svítí a mluví tam dva dospělí.
   - **Volitelný krok (`k1-rozhovor`):** Jarek se může přikrčit za sudem na dešťovou vodu a vyslechnout rozhovor souseda Nováka s Vetešníkem z Lampářské ulice. Novák chce vyhodit staré železo vylovené ze dna kanálu, ale Vetešník ho přesvědčí, aby mu věci nechal: *„To jsou díly ze zdymadel, staré plavební řády... lidé zapomněli, jak se komory ovládaly, ale v mém krámu se to neztratí.“*
-  - **Mechanický důsledek:** Pouze pokud hráč tento rozhovor vyslechne (nebo se o Vetešníkovi dozví později od Emy), odemkne se v rozcestníku volba pro návštěvu Vetešníka v Lampářské (`k4-1`). Bez této stopy Jarek o Vetešníkovi neví a volba se v rozcestníku nenabízí.
+  - **Mechanický důsledek:** Pouze pokud hráč tento rozhovor vyslechne (nebo se o Vetešníkovi dozví později od Emy), odemkne se v rozcestníku volba pro návštěvu Vetešníka v Lampářské (`c4-vet-1`). Bez této stopy Jarek o Vetešníkovi neví a volba se v rozcestníku nenabízí.
 - **Sestup k vodě a objev:**
   - Jarek sestoupí k dřevěnému schodu u vody a rozsvítí svítilnu. Vytáhne klubko provazu z Provaznické a uváže ho k zábradlí schodu jako vodicí lano pro bezpečný krok na kluzkou římsu.
   - Všímá si pomalého posunu listí zprava doleva a vydává se **proti proudu**.
+  - **První hod kostkou (`k1-1b`):** jediná cesta dovnitř vede po kluzké římse. Brodění jako volba odpadá, protože kanál je hluboký a studený (viz world.md). Hod 1–2 = Jarek sklouzne (`k1-sklouznuti`): provaz ho jistí, ale je po pás mokrý, hluk se rozlehne pod klenbou a vrací se domů. Prolog pak pokračuje **druhý den** (`k1-druhy-den`) znovu od `k1-1b`. Pokud ještě neslyšel rozhovor Nováka s Vetešníkem, druhý den dostane druhou šanci (`hideAfterAny: k1-rozhovor`). Hod 3–6 = pokračuje do `k1-2b`. Selhání je učebnice pravidel: náhoda znamená mokro a zpoždění, ne konec.
   - Zjišťuje, že nejde o splaškovou stoku, ale o stará technická díla:
     - Zrezavělé vyvazovací litinové kruhy pro lodní lana zapuštěné v pískovcových kvádrech.
     - Očazené a okované dřevěné odrazníky chránící stěny před nárazy lodních boků.
@@ -155,7 +266,7 @@ Hráč musí zkompletovat 4 klíčové předměty z různých částí města p�
 
 ### Fáze 4: Stínadelské úseky po proudu
 
-#### Úsek 3: Od Cizího dvora ke Staré náplavce (Obytné podzemí & Soutka)
+#### Úsek 3 (Kapitola 1, sólo): Od Cizího dvora ke Staré náplavce (Obytné podzemí & Soutka)
 - **Vstup:** Bod 3 (Cizí dvůr Novákových, směr po proudu).
 - **Trasa:** Kanál vede pod základy obytných domů. Z klenby vedou staré shozy na popel a světlíky; je slyšet běžný život nájemníků, vrzání pumpy na Ostružnickém dvoře a kroky na pavlačích. Pohyb musí být naprosto tichý.
 - **Nález ztrouchnivělé pramice:** V klenutém bočním přístavním výklenku Jarek objeví uvázanou starou pramici s plochým dnem. Dřevo je zčernalé a ztrouchnivělé, na dně stojí kalná louže a leží tam odrazové dřevěné bidlo.
@@ -163,11 +274,11 @@ Hráč musí zkompletovat 4 klíčové předměty z různých částí města p�
   - Kanál na několik desítek metrů vychází na denní světlo v úzké skalní/kamenné štěrbině mezi slepými štíty uličky Za Prádelnou.
   - Nahoře na ulici je jen rezavé zábradlí. Zde **zcela končí suchá římsa či patka** – stěny padají kolmo do černé hluboké vody.
   - **Volba překonání:**
-    1. *Použití ztrouchnivělé pramice:* Jarek odvázat vrak lodi a odpichuje se bidlem. Obrovské napětí – dřevo sténá a praská, škvírami se tlačí voda, ale loď udrží jeho i sešit a svítilnu v suchu.
+    1. *Použití ztrouchnivělé pramice:* Jarek odváže vrak lodi a odpichuje se bidlem. Obrovské napětí – dřevo sténá a praská, škvírami se tlačí voda. **Hod kostkou:** 3–6 loď dojede ke břehu a drží jeho, sešit i svítilnu v suchu; 1–2 se dno prolomí kousek před břehem a Jarek musí doplavat.
     2. *Traverz s provazem podél kramlí:* Šplhání podél kolmé stěny s využitím starých kovaných kramlí a zajištěním provazem. Fyzicky náročné na sílu paží a odvahu nad hloubkou.
   - *Neúspěch / pád:* Znamená okamžité promáčení, ledovou vodu a zoufalý boj o záchranu svítilny a mapy při doplavání ke schodům.
 - **Cíl výpravy:** Nález šesti žulových schodů stoupajících z vody na **Starou náplavku (Bod 4)** u Dvora Sedmi klik.
-- **Odemčení:** Jarek zevnitř uvolní závoru dřevěných vrátek a setká se s Emou „Špunt“. Ema mu ukáže tajnou západku vrátek a otevře mu bezpečný průchod do stínadelských ulic. Bod 4 je zakreslen na mapě, ale v rozcestníku se zatím neobjeví, dokud nebude napsán Úsek 4.
+- **Odemčení:** Jarek zevnitř uvolní závoru dřevěných vrátek a setká se s Emou „Špunt“. Ema mu ukáže tajnou západku vrátek a otevře mu bezpečný průchod do stínadelských ulic. Bod 4 je zakreslen na mapě a v rozcestníku se objeví po `u3-navrat`.
 
 #### Úsek 4: Ze Staré náplavky do Cechovní síně (Soutok pod Barvířským náměstím)
 - **Vstup:** Bod 4 (Stará náplavka u Dvora Sedmi klik – žádné přelézání plotu u Novákových!).
@@ -178,44 +289,44 @@ Hráč musí zkompletovat 4 klíčové předměty z různých částí města p�
   - V síni jsou staré cechovní značky barvířů a vybledlé křížové znamení Vontů.
 - **Cíl výpravy:** Nalezení železných stupadel ve stěně vedoucích nahoru pod litinový **poklop u kašny/studny na Barvířském náměstíčku (Bod 5)**.
 - **Odemčení:** Jarek uvolní zespodu západku poklopu a ověří si polohu na náměstíčku. V mapě přibývá **Bod 5: Barvířské náměstíčko**.
+- **Pointa:** hlavní větev pokračuje do zcela zatopené propusti, dál po proudu to nejde (viz § 3b). Napsáno jako kapitola 2.
 
-#### Úsek 5: Z Barvířského náměstíčka do Kotlů (Dolní zdymadlo & Stará slévárna)
-- **Vstup:** Bod 5 (poklopem na Barvířském náměstíčku přímo do Cechovní síně a odtud po proudu).
-- **Překážka – Dolní zdymadlo:**
-  - Masivní dvouvrátá plavební komora, která odděluje historické Stínadla od průmyslových Kotlů.
-  - Vrata drží obrovský tlak vody a nejdou otevřít silou.
-  - **Technická hádanka:** Vyrovnání hladin (uzavření odtoku, otevření napouštěcího ventilu, vyrovnání hladin, uvolnění závory). Zde se uplatní návod a závěsníkova tyč získaná od Vetešníka v K4.
-- **Prostředí za zdymadlem – Dok Staré slévárny v Kotlech:**
-  - Zvuková kulisa: dunění bucharů a kovový hluk z horních provozů Kotlů, syčení páry, pach síry a koksu. Voda je vlažná.
-  - Hrozí prozrazení dělníky (včetně Jarkova otce).
-  - **Vedlejší linka:** Setkání s neznámým mužem v tmavém kabátě na rezavé lávce. Za pomoc s uvolněním vzpříčeného voru zodpoví právě jednu otázku ze stínadelského světa.
-- **Cíl výpravy:** Železný žebřík vedoucí na starou uhelnou rampu a ven do uhelného dvora v Kotlech (Bod 6).
-- **Odemčení:** V mapě přibývá **Bod 6: Stará slévárna v Kotlech**.
+#### Úsek 5 (kapitola 4, sólo): Dolní zdymadlo a Kotly
+- **Vstup:** Bod 6 (uhelná rampa a dok Staré slévárny v Kotlech, odemčený v kapitole 3). Úsek se prochází **proti proudu**.
+- **Čas:** sobota a neděle. Lukáš je o víkendu u tety a Jarkovi půjčil hodinky. Po vstupu do sobotního hubu kapitola nemá východ do rozcestníku a všechna selhání jsou měkká.
+- **Epizoda Vetešník (Lampářská):** za donášku bedny přes Rozdělovací dostane Jarek balíček (klíč, lístek s pořadím kroků, tyč správce zdymadla).
+- **Překážka – Dolní zdymadlo:** masivní dvouvrátá komora. Hádanka pořadí kroků: zavřít dolní vrata, napustit komoru, teprve potom horní závora. S lístkem jde přímo, bez něj zkouškou.
+- **Vedlejší linky:** muž v tmavém kabátě (jedna odpověď na jednu otázku), Jarkův otec na sobotní směně v Kotlech.
+- **Cíl:** horní bazén a zatopená propust pod Cechovní síní. Její délku Jarek vyvodí z mapy. Nový povrchový bod nevzniká, spojení Bodu 5 a Bodu 6 se do mapy zakreslí čárkovaně.
+- Podrobnosti: `kapitola-04-koncept.md`, soubor `04-kapitola-04`.
 
-#### Úsek 6: Ze Slévárny ke Splavu (Konec kanálu za městem)
-- **Vstup:** Bod 6 (uhelný dvůr slévárny v Kotlech).
-- **Trasa:** Kanál opouští průmyslovou zástavbu, stěny přecházejí z cihel na volný kamenný zához, proud zrychluje a hučení sílí.
-- **Cíl výpravy:** Kamenný přepad **Výtokového splavu (Bod 7)**, odkud voda padá do mělkého koryta hraničního potoka v polích.
-- **Výsledek:** Jarek má definitivně ověřeno: *„Tady voda opouští město a ztrácí se v polích. Dolní konec je uzavřen a jasný. Všechno nevysvětlené leží nahoře proti proudu.“* Tato větev je kompletní a hráč se již nemusí dolním směrem zabývat.
+#### Úsek 6 (kapitola 3, spolu s Lukášem): Od splavu proti proudu do doku
+- **Vstup:** Bod 7 (Výtokový splav). Začíná v pátek ve škole společnou úvahou, že voda musí někudy odtékat. V sobotu Lukáš odjíždí, proto se jde hned po škole.
+- **Trasa:** za městem po údolí hraničního potoka proti proudu, kanál přes práh splavu až do doku Staré slévárny v Kotlech.
+- **Hádanky:** společný průchod přes práh splavu (lano s Lukášem, nebo opravené lávky) a vedlejší linka s mapou města (velká mapa je v zeměpisném kabinetu).
+- **Cíl a pointa:** uhelná rampa v Kotlech (Bod 6) a zavřená vrata Dolního zdymadla, které leží ve Stínadlech. Zpátky jde Jarek pěšky přes Stínadla. Zdymadlo je úkol kapitoly 4.
+- **Výsledek:** Jarek má ověřeno, že tu voda opouští město. Odemyká se Bod 7 a Bod 6, uděluje se `splav` a `svědctvi-lukase`.
+- Podrobnosti: `kapitola-03-koncept.md`, soubor `03-kapitola-03`.
 
 ---
 
 ### Fáze 5: Úseky proti proudu (Za Rozdělovací třídu k řece)
 
-#### Podpůrné výpravy na povrchu:
-- **K3 (Škola a Lukáš):** Zapojení Lukáše, zjištění informací o vnějším břehu řeky, stavbě přehrady a městském nábřeží.
-- **K4 (Vetešník v Lampářské):** Získání plavebního řádu a informací o horních vratech výměnou za přenesení zásilky.
+#### Podpůrné výpravy (dnes součást kapitol):
+- **Škola a Lukáš** jsou začátek kapitoly 3 (`c3-uvod`).
+- **Vetešník v Lampářské** je epizoda v kapitole 4 (`c4-vet-*`). Je dostupná i samostatně z rozcestníku po `k1-rozhovor`, `ema` nebo `c3-dok-napoveda`.
 
-#### Úsek 2: Od Cizího dvora pod Rozdělovací třídu
+#### Úsek 2 (kapitola 5, napsáno): Od Cizího dvora pod Rozdělovací třídu
 - **Vstup:** Bod 3 (Cizí dvůr Novákových, směr proti proudu).
 - **Trasa:** Odstranění zřícených fošen z K1. Dlouhý, rovný klenutý tunel přímo pod tramvajovou tratí Rozdělovací třídy. Pravidelné dunění tramvají nad hlavou otřásá klenbou.
 - **Cíl výpravy:** Servisní šachta v hraničním pásmu Rozdělovací třídy (Bod 2).
 
-#### Úsek 1: Od Rozdělovací třídy k Vtoku u řeky (Horní zdymadlo & Vpusť)
-- **Vstup:** Bod 2 (šachta u Rozdělovací třídy).
+#### Úsek 1 (kapitola 6, spolu s Lukášem, napsáno): Od Rozdělovací třídy k Vtoku u řeky (Horní zdymadlo & Vpusť)
+- **Vstup:** Bod 2 (šachta u Rozdělovací třídy). Začíná ve čtvrtek ve škole (dědova pohlednice), výprava je v neděli odpoledne.
+- **Dva přístupy:** zdola (šachta, koryto, zdymadlo, portál) a shora (průzkum nábřeží). Vtok jde najít i shora, ale bez zdymadla se kruh nezavře (`konec-cela-trasa` se nenabídne).
 - **Překážka – Horní zdymadlo:**
-  - Samočinná protipovodňová tlaková vrata s plovákovým mechanismem.
-  - Hádanka: vyčištění naneseného dříví a uvolnění protizávaží.
+  - Samočinná protipovodňová tlaková vrata s plovákem a protizávažím.
+  - Hádanka: vyčistit obtok od dříví (Lukáš tahá z lávky, Jarek čistí), vytáhnout zátku tyčí, počkat na vyrovnání hladin a vrata zajistit trámem.
 - **Cíl výpravy – Vtok u řeky (Bod 1):**
   - Průzkum vyústění u hlavní městské řeky. Vtok je z horní promenády zcela neviditelný – zakrývá ho mohutný žulový výběžek a převislé vrbové větve. Česle zadržují naplaveniny, ale voda jimi nerušeně proudí z řeky do podzemí.
 - **Výsledek:** Poslední díl skládačky zapadl na své místo. Trasa je kompletní od vtoku po splav.
@@ -233,7 +344,7 @@ Aby kapitoly nebyly jen jednosměrným tunelem, klíčové uzly nabízejí volbu
   - Fyzicky náročná, hrozí namočení a poškození mapy/zápisníku, vybití či ztráta svítilny.
   - Je hlučná (šplouchání se nese klenbou), ale nevyžaduje šplhání po římsách.
 - **Slepé a boční komory:**
-  - Možnost prozkoumat vedlejší zatopenou kobku (nález staré cechovní tabulky, nářadí nebo zápisu závěsníka) s bezpečným návratem na hlavní trasu.
+  - Možnost prozkoumat vedlejší zatopenou kobku (nález staré cechovní tabulky, nářadí nebo zápisu správce zdymadla) s bezpečným návratem na hlavní trasu.
 
 ### Mechanické hádanky (žádné náhodné hody)
 1. **Vyrovnání tlaků (Dolní zdymadlo v Kotlech):** Hráč musí porozumět tomu, proč vrata nejdou otevřít (obrovský hydrostatický tlak vody) a jak funguje napouštěcí ventil k vyrovnání hladin v komoře.
@@ -253,23 +364,38 @@ Aby kapitoly nebyly jen jednosměrným tunelem, klíčové uzly nabízejí volbu
 | `mapa` | Rozkreslená mapa | Poznatek | Jarkův rostoucí plán kanálu; hlavní ukazatel postupu. |
 | `pruchody` | Utajené průchody | Poznatek | Znalost sklepních obchvatů a suchých spojek (od Emy). |
 | `doklady` | Důkazy o trase | Předmět | Opis nápisu z kamene, vzorek říčního písku a nákres značek. |
-| `denik-zavesnika` | Závěsníkův deník | Předmět | Staré záznamy manipulací se zdymadly a stavu vody. |
+| `denik-zavesnika` | Deník správce zdymadla | Předmět | Staré záznamy manipulací se zdymadly a stavu vody. |
 | `kredova-znacka` | Cizí modrá značka | Poznatek | Zjištění, že někdo tudy procházel už dříve. |
-| `vetechnik-balicek` | Balíček od Vetešníka | Předmět | Závěsníkova tyč se závažím a lístek s pořadím kroků. |
+| `vetechnik-balicek` | Balíček od Vetešníka | Předmět | Tyč správce zdymadla se závažím a lístek s pořadím kroků. |
 | `vpust` | Vpusť u řeky | Poznatek | Potvrzení a zaměření začátku kanálu u řeky (Bod 1). |
 | `splav` | Splav a hraniční potok | Poznatek | Potvrzení a zaměření konce kanálu za městem (Bod 7). |
 | `vysoky` | Výhled shora | Zkušenost | Překonaný strach z výšek (podmínka pro lávky ve slévárně a na římsách). |
 | `svědctvi-emy` | Emino svědectví | Spojenectví | Podpora stínadelské dívky před rodiči a domovníkem. |
 | `svědctvi-lukase` | Lukášovo svědectví | Spojenectví | Podpora kluka z Bílých domů pro vnější svět a školu. |
 
+### Zdroje položek
+
+| Položka | Kde se uděluje | Kde se používá |
+|---|---|---|
+| `lampa` | `rozcestnik-start` | podmínka vstupu do kanálu |
+| `baterie`, `provaz`, `kreda` | prolog (`k0-*`), baterie i `c2-baterie-nova` | podmínky vstupu a výprav |
+| `mapa` | `k1-5` | bilance |
+| `splav`, `svědctvi-lukase` | `c3-zaver-*` | bilance |
+| `vetechnik-balicek` | `c4-vet-balicek` | volba Vetešníka (`lockedIfOwned`) |
+| `denik-zavesnika` | `c4-zd-pult` (volba) | volba v `c6-zd-mechanismus` |
+| `svědctvi-emy`, `pruchody` | `ema` | `konec-ema` (jen `svědctvi-emy`) |
+| `kredova-znacka`, `vysoky` | `c2-hlavni-1`, `c2-sin-nika` | volby v kap. 5 a 6 (`c6-zd-znacka`, výstup po stupadlech) |
+| `vpust` | `c6-vtok-nalezen` | bilance |
+| `doklady` | `c3-patnik` (volitelná volba) | bilance (`konec-castecny`) |
+
 ---
 
 ## 7. Bilance a konce příběhu
 
-V uzlu `bilance` Jarek skládá výsledky svého celého pátrání:
+V uzlu `bilance` Jarek skládá výsledky svého celého pátrání. Do bilance vede `c6-zaver-jiste` i `c6-zaver-odhad`, takže se k ní hráč dostane jen po dokončení kapitoly 6. Konec `kino` (Běžný chlapec) je na začátku hry. Texty konců `konec-cela-trasa` a `konec-castecny` jsou po dopsání kapitol 5 a 6 aktualizované, ostatní (Ema, Lukáš, mapa) platí beze změny.
 
 1. **Celá trasa (`konec-cela-trasa`):**
-   - *Podmínka:* `mapa` + `vpust` + `splav` + návštěva horního i dolního zdymadla.
+   - *Podmínka:* `mapa` + `vpust` + `splav` a návštěva `c6-zd-otevreno` (hráč prošel Horním zdymadlem).
    - *Výsledek:* Kompletní, detailní mapa celé podzemní vodní cesty od řeky až po hraniční potok. Jarek dokázal to, na co všichni dospělí zapomněli.
 2. **Mapa předaná po stínadelsku (`konec-ema`):**
    - *Podmínka:* `mapa` + `svědctvi-emy`.
@@ -281,74 +407,59 @@ V uzlu `bilance` Jarek skládá výsledky svého celého pátrání:
    - *Podmínka:* `mapa` (nekompletní).
    - *Výsledek:* Cenné zachycení stínadelského úseku, i když začátek či konec zůstaly neobjevené.
 5. **Částečný konec (`konec-castecny`):**
-   - *Podmínka:* `doklady`.
+   - *Podmínka:* `doklady` (opis značek z hraničního patníku, volitelná volba v `c3-patnik`).
    - *Výsledek:* Jarek má jen útržky a důkazy, ale ucelená trasa mu unikla.
 6. **Běžný chlapec (`kino`):**
    - *Dosažení:* Volbou nezačínat hned v prologu.
    - *Výsledek:* Život bez podzemních tajemství, klid v rodině a běžné dospívání.
-7. **Zákaz rodičů (`zakaz-konec`):**
-   - *Dosažení:* Vědomé a opakované ignorování varování při přistižení dospělými.
-   - *Výsledek:* Domácí vězení, zabavený sešit a definitivní konec výprav.
+7. **Zákaz rodičů (`zakaz-konec`): vypuštěn.** Hra s pády a chycením pracuje s měkkými selháními (`ustup-*`: den se nezapočte), takže trvalý konec za porušení zákazu do ní nepatří. Zákaz rodičů zůstává příběhovou kulisou, ne koncem.
 
 ---
 
 ## 8. Struktura souborů a kapitol
 
-Pro GamebookRuntime je dobrodružství rozděleno do číslovaných kapitol v adresáři `chapters/`, které jsou registrovány v hlavním manifestu `adventure.json`:
+Pro GamebookRuntime je dobrodružství rozděleno do číslovaných souborů v adresáři `chapters/`, které jsou registrovány v `adventure.json`. Čísla v názvech souborů **neodpovídají** číslům kapitol (viz § 10, položka o přejmenování).
 
-| Soubor | Počet uzlů | Obsah a herní význam |
+| Soubor | Uzlů | Obsah a stav |
 |---|---|---|
-| `chapters/01-uvod-a-cizi-dvur.json` | 31 | Prolog, Běžný chlapec, K0 Výbava (Kotly, Provaznická, škola), K1 Cizí dvůr & objev plavebního kanálu, Večerní rozcestník. |
-| `chapters/02-splav-a-hranice.json` | 8 | Průzkum výtokového splavu na okraji města a hraničního potoka v polích (konec dolního toku). |
-| `chapters/03-povrch-a-spojenci.json` | 12 | Povrchové linky: K3 Škola (Lukáš) a K4 Lampářská ulice (obchod a informace u Vetešníka). |
-| `chapters/04-stinadla-podzemni-tok.json` | 41 | Stínadelské podzemí: Soutka bez říms, pramice, Stará náplavka u Dvora Sedmi klik (Ema), Barvířské náměstíčko, Cechovní síň (zatím nenapsáno). Osiřelé uzly původního konceptu (prulom, krysy, soutok-…, 27 uzlů) čekají na rozhodnutí o archivaci. |
-| `chapters/05-kotly-a-slevarna.json` | 37 | Průmyslový úsek: K5 Dolní zdymadlo (hádanka vyrovnání hladin), dok Staré slévárny v Kotlech, setkání s mužem v kabátě. |
-| `chapters/06-horni-zdymadlo-a-vtok.json` | 18 | Úsek proti proudu: K8 Horní zdymadlo (protipovodňová tlaková vrata) a K9 Vtok u řeky (zapomenutá vpusť pod nábřežím). |
-| `chapters/07-bilance-a-konce.json` | 6 | Závěrečný uzel `bilance` u stolu nad mapou a 5 finálních rozuzlení příběhu. |
+| `chapters/00-prolog.json` | 32 | Prolog: Běžný chlapec, K0 výbava (Kotly, Provaznická, škola), K1 Cizí dvůr a objev kanálu, večerní rozcestník. Hotovo. |
+| `chapters/01-kapitola-01.json` | 14 | Kapitola 1: soutka bez říms, pramice, Stará náplavka u Dvora Sedmi klik, Ema (`start`, `ema`, `u3-*`). Hotovo. |
+| `chapters/02-kapitola-02.json` | 72 | Kapitola 2: Cechovní síň, Barvířské náměstíčko, Bod 5. Hotovo. |
+| `chapters/03-kapitola-03.json` | 65 | Kapitola 3: splav, údolí, dok v Kotlech, cesta zpět Stínadly (s Lukášem). Hotovo. |
+| `chapters/04-kapitola-04.json` | 75 | Kapitola 4: Vetešník, Kotly, dok, Dolní zdymadlo, muž v kabátě. Hotovo. |
+| `chapters/05-kapitola-05.json` | 70 | Kapitola 5: Bílé domy, Rozdělovací třída, zával, klenba pod tratí, šachta a Bod 2 (s Lukášem). Hotovo. |
+| `chapters/06-kapitola-06.json` | 65 | Kapitola 6: nábřeží shora, koryto, Horní zdymadlo, portál, Vpusť u řeky (`VPUST – 1884`), s Lukášem. Hotovo. |
+| `chapters/07-bilance-a-konce.json` | 6 | `bilance` a 5 konců. Přepíše se po kapitolách 5 a 6. |
 
-## 9. Odložené volby rozcestníku
+Celkem 399 uzlů a asi 26 500 slov. Starý soubor s uzly `k8-*` a `k9-*` byl odstraněn, soubory jsou přečíslované podle kapitol. Podrobnosti ke kapitolám jsou v `kapitola-0X-koncept.md` (po napsání platí při rozporu JSON).
 
-Tyto volby jsou z rozcestníku dočasně odebrané, protože jejich předpoklady (navazující úseky) ještě nejsou napsané. Uzly zůstávají v souborech kapitol, takže je lze jednoduše vrátit.
+## 9. Skryté volby rozcestníku
 
-| Volba v rozcestníku | Uzel | Vrátit až po |
-|---|---|---|
-| Ke splavu na okraji města, kde voda opouští Stínadla | `k2-1` | Úsek 6 (dolní konec za slévárnou, Bod 7) |
-| Do Kotlů k dolnímu zdymadlu a staré slévárně | `k5-1` | Úsek 4 (Cechovní síň, Bod 5) |
-| Do zatopeného doku Staré slévárny v Kotlech | `k6-1` | Úsek 5 (dolní zdymadlo, Bod 6) |
-| Vzhůru proti proudu k hornímu zdymadlu | `k8-1` | Úsek 2 (odstranění závalu pod Rozdělovací třídou) |
+Rozcestník (`rozcestnik`) skrývá volby přes `showAfterAny` a `hideAfterAny`, takže hráč vidí jen to, co už odemkl. Dnes nabízí: Bod 3 po proudu, Bod 4 (kap. 2), opakovaný vstup k Dvoru Sedmi klik, novou baterii ve škole, pátek ve škole (kap. 3), sobotu v Kotlech (kap. 4) a Vetešníka, pondělí ve škole (kap. 5), čtvrtek ve škole s pohlednicí (kap. 6) a po `c6-zaver-*` závěrečnou bilanci. Žádná volba už není záměrně skrytá bez cesty, která ji odemkne.
 
-## 10. Seznam k dořešení
+## 10. Rozhodnutí a seznam k dořešení
 
-Průběžný seznam otevřených věcí, seřazený podle druhu. Hotové položky odškrtávat.
+Stav po dopsání všech kapitol. Co vzešlo z „systémového“ pohledu (bez průchodu hrou) je rozhodnuté níže. Co vyjde z průchodu v prohlížeči, se doplní sem.
 
-### A. Rozhodnutí
-- [ ] **Balíček od Vetešníka při odmítnutí práce** (`k4-2c` → `k4-4`). Dnes se uděluje i při odmítnutí, což nedává smysl. Návrh: uděluje se jen při přijetí; odmítnutí skončí nápovědou a volba Vetešníka se skryje přes `hideAfterAny`.
-- [ ] **Půjčka balíčku.** Inventář říká „půjčí na tři dny“, ale text `k4-4` to nezmiňuje. Není jasné, zda se bude vracet.
-- [ ] **Nápovědy k dolnímu zdymadlu** v balíčku a v `k4-2c`: zkratka pro K5, nebo jen existence komory?
-- [ ] **Muž v tmavém kabátě** už v `k4-3b`: je to příliš brzy?
-- [ ] **Emino svědectví** se uděluje hned v `ema`. Původně až při společném zákazu, který jsme zrušili. Kdy se má udělit?
-- [ ] **Úsek 3 bez následků:** pád z pramice nic nestojí. Zvážit trvalý dopad (například `remove: baterie`).
-- [ ] **Hra se po Úseku 3 zasekne:** smyčka škola ↔ Vetešník, `bilance` až po `k9-4`. Možnosti: odemknout `bilance` už po `u3-navrat` s provizorními konci, nebo počkat na Úsek 4.
-- [ ] **Osiřelé uzly** v `04`: 82 nedosažitelných uzlů celkem, z toho 27 ze starého konceptu. Archivovat mimo `chapters/`, nebo smazat.
-- [ ] **Konec `zakaz-konec`** je v § 7, ale v dosažitelné hře se nedá získat. Zrušit?
+### A. Rozhodnuto
+- **`doklady`** mají zdroj: volitelná volba „Opsat tři vlnovky a cizí značku do sešitu“ v `c3-patnik` (kapitola 3). Podmiňují `konec-castecny` (Část trasy). Položka se přejmenovala na „Opis značek z hraničního patníku“.
+- **`pruchody`, `kredova-znacka`, `denik-zavesnika`, `vysoky`** jsou poznatky, které se projevují volbami a texty v dalších kapitolách (kapitoly 2, 5 a 6), ne podmínkami konců. `pruchody` ovlivňují cestu v kapitole 2 (kratší vstup přes sklep).
+- **Emino svědectví** se uděluje hned v `ema`. Ema je pomocnice jedné kapitoly a konec `konec-ema` ho vyžaduje, takže nic víc se nemění.
+- **Úsek 3 bez následků:** pád z pramice nic trvale nestojí. Selhání jsou v celé hře měkká (mokro, zdržení, ústup), to je záměr světa.
+- **Zákaz rodičů** jako konec je vypuštěn (viz § 7).
+- **Balíček od Vetešníka** se uděluje jen při přijetí práce. Věta „vrať to na místo“ je kulisa: tyč se dá pověsit na hák u dolního zdymadla (`c4-zd-otevreno`).
+- **Bilance a konce:** `konec-cela-trasa` (po `c6-zd-otevreno`), `konec-ema`, `konec-lukas`, `konec-mapa`, `konec-castecny` a `kino` na začátku. Texty dvou konců byly aktualizovány.
+- **Čas v textech:** zkontrolováno hledáním „dnes večer“, nic nevyžaduje opravu.
+- **Terminologie:** `world.md` mluví o „slévárně“ (ne o teplárně), shodně s texty.
+- **Soubory:** číslování odpovídá kapitolám (`00-prolog` až `06-kapitola-06`, `07-bilance-a-konce`).
+- **Authoring skill:** doplněný o `lockedIfAllOwned`, `hideAfterAny` a pravidlo o neznámých polích ve VelkyVont i v runtime repozitáři (lokálně, ne commitnuto).
 
-### B. Texty
-- [x] **Uzel `k4-1`:** přepsán (zápach nahrazen chladem a tichem).
-- [ ] **Vstup přes Emu:** volba v rozcestníku říká „v cizím dvoře ses doslechl“, ale Vetešník se otevře i po `ema`. Doplnit větu do `ema`, nebo text volby zobecnit.
-- [ ] **„Teplárna“** v `k4-2` a v lístku `k4-4` → „slévárna v Kotlech“.
-- [ ] **„Pod třetím mlýnem“** (`k4-2c`) neodpovídá topologii. Upravit podle Bodu 5 (poklop u studny na Barvířském náměstíčku).
-- [ ] **Metakomentář** v `k4-2c` („Bez Vetešníka by ses o komoře nejspíš nedozvěděl“): odstranit.
-- [ ] **Úseky 2, 4, 5 a 6** nejsou napsané. Skryté volby se vrátí podle § 9.
+### B. Zbývá po průchodu hrou
+- [ ] **Průchod v prohlížeči** celého příběhu (build a spuštění dělá uživatel v IDE). Poznámky z průchodu sem a do commitů.
+- [ ] Opravy textů, překlepů a logiky, které z průchodu vyplynou.
+- [ ] Doplnit `author` v `adventure.json` (je prázdný).
 
-### C. Struktura a mechanika
-- [ ] **Položky bez zdroje** v dosažitelné části: `splav`, `denik-zavesnika`, `kredova-znacka`, `vysoky`, `doklady`. Důsledek: `konec-castecny` (vyžaduje `doklady`) a `konec-cela-trasa` (vyžaduje `splav`) jsou prakticky nedosažitelné. Doplnit zdroje v dosud nenapsaných úsecích, nebo položky odebrat.
-- [ ] **Návrat k Vetešníkovi** po `k4-4`: ověřit, že vede jen přes volbu v `k4-4` (`k4-4b`).
-- [ ] **Skryté volby z rozcestníku** (§ 9) vrátit až s napsáním příslušných úseků.
-
-### D. Dokumentace a nástroje
-- [ ] **Authoring skill:** v runtime (`.opencode/skill/adventure-builder/SKILL.md`) i ve VelkyVont (`.agents/skills/adventure-builder/SKILL.md`) doplnit `lockedIfAllOwned`, `hideAfterAny` a pravidlo o neznámých polích.
-- [ ] **Runtime:** větev `feature/hide-when-done` (commit 26d66d5) zatím není sloučená do `main`. Nasadit runtime dřív než adventuru.
-- [ ] **Runtime nemá testy.** Logika skrývání a validace je ověřená jen ad hoc.
-- [ ] **Mermaid schéma** v § 3 neodpovídá současnému rozcestníku. Ověřit také počty uzlů v § 8.
-- [ ] **Commit:** změny ve VelkyVont jsou nezapsané. Udělat checkpoint.
-- [ ] **Průchod v prohlížeči:** Běžný chlapec, pokus bez výbavy, výbava a dvůr, Lukáš, Vetešník, Úsek 3 s Emou.
+### C. Mimo rozsah dokumentu
+- Runtime nemá automatické testy, logika skrývání a validace je ověřená jen ad hoc (repozitář GamebookRuntime).
+- Z tohoto počítače nelze pushnout do soukromého repozitáře (firemní pravidla), commity zůstávají lokální. Zálohovat jinou cestou.
+- Pro nasazení platí: nasadit runtime dřív než adventuru (nové volby vyžadují `lockedIfAllOwned` a `hideAfterAny`).

@@ -4,17 +4,17 @@
 
 **Žánr:** městské dobrodružství s prvky průzkumu, společenské strategie, tichého pohybu a nesmrtících střetů.
 
-**Prostředí:** časově neurčené město se starou čtvrtí Stínadla, oddělenou od Bílých domů Rozdělovací třídou. Bílé domy jsou novější, rovné a světlé městské domy, kde téměř není stín. Liší se zástavbou a zvyky, nikoli dobou, ve které žijí. Stínadla nezanikají ani nejsou fyzicky ničena; jejich problémem je přerušené předávání vědění mezi generacemi.
+**Prostředí:** časově neurčené město se starou čtvrtí Stínadla, oddělenou od Bílých domů Rozdělovací třídou. Bílé domy jsou o něco mladší a pravidelněji založená čtvrť: činžáky a jednopatrové domky na rovných pojmenovaných ulicích. Liší se zástavbou a zvyky, nikoli dobou, ve které žijí. Stínadla nezanikají ani nejsou fyzicky ničena; jejich problémem je přerušené předávání vědění mezi generacemi.
 
 **Tón:** věcný, napínavý a atmosférický, nikoli nostalgický nebo pohádkový. Stínadla nejsou pohlednice minulosti, ale živé místo, kde děti berou organizační, společenské a morální problémy vážně. Humor je situační, především prostřednictvím Cvrčka. Důležitými motivy jsou stín a světlo, ticho a hluk, znalost a zapomínání, původ a přijetí.
 
-**Publikum:** přibližně od 12–14 let, s tématy a konflikty přístupnými i starším čtenářům. Neobsahuje smrt ani trvalé zmrzačení. Napětí vzniká ze zajetí, odvedení za hranici okrsku, ostudy, ztráty odznaku, porušení slibu a ztráty důvěry.
+**Publikum:** přibližně od 12–14 let, s tématy a konflikty přístupnými i starším čtenářům. Neobsahuje smrt ani trvalé zmrzačení. Napětí vzniká ze zajetí, odvedení za hranici čtvrti, ostudy, ztráty odznaku, porušení slibu a ztráty důvěry.
 
 **Jazyk:** čeština. Současný děj není datován; staré nápisy na stavbách mohou nést letopočet.
 
-**Rozsah:** Svět je určen pro celou kampaň od jara k podzimnímu rejdu, přibližně 45 večerů, s osmi okrsky a Bílými domy. Zároveň je otevřený kratším, lineárnějším dobrodružstvím s jinými hlavními hrdiny. Takový příběh může sledovat jedinou stopu, jeden okrsek nebo osobní konflikt a nemusí rozhodnout osud celých Stínadel.
+**Rozsah:** Svět je určen pro celou kampaň od jara k podzimnímu rejdu, přibližně 45 večerů, s osmi čtvrtěmi a Bílými domy. Zároveň je otevřený kratším, lineárnějším dobrodružstvím s jinými hlavními hrdiny. Takový příběh může sledovat jedinou stopu, jednu čtvrť nebo osobní konflikt a nemusí rozhodnout osud celých Stínadel.
 
-**Kánonní rámec:** Svět používá Stínadla, Vonty, Velkého Vonta, Ježka v kleci, Vontské kroniky, ginkgo a Tleskačovo místo. Rychlé šípy ani další postavy z původní trilogie se v příbězích nevyskytují jako aktivní postavy; mohou existovat nanejvýš jako pověst. Holky jsou plnohodnotné Vontky. Použití těchto prvků může vyžadovat licenci podle účelu projektu.
+**Kánonní rámec:** Svět používá Stínadla, Vonty, Velkého Vonta, Ježka v kleci, Vontské kroniky, ginkgo a Tleskačovo místo. Rychlé šípy ani další postavy z původní trilogie se v příbězích nevyskytují jako aktivní postavy; mohou existovat nanejvýš jako pověst. Holky jsou plnohodnotné Vontky. Použití těchto prvků může vyžadovat licenci podle účelu projektu. Hra je v první fázi šířena jen mezi blízkými známými; pokud by se okruh čtenářů rozšířil, je třeba prvky z původní trilogie (včetně pověstí o Rychlých šípech a Kočičích prackách) znovu posoudit.
 
 ## Rules
 
@@ -75,7 +75,7 @@ Kanál do tohoto světa patří, ale není volným průchodem pod městem:
 - **Zapomenutý začátek.** Voda do kanálu vtékat nepřestala. Vtok od řeky leží mimo Stínadla, není zavřený a většina lidí o něm neví: z horního nábřeží ho zakrývá kamenný výběžek a vrbové větve. Česle nad ním jen zachycují náplavky a vodě nebrání. Dospělí se o to místo neptají, protože pro ně nic neřeší.
 - **Otázka je kudy a kam, ne odkud.** Odkud voda přichází, je ve Stínadlech jasné: z hlavní řeky. Neznámé je to, jakou cestou pod městem prochází, kde se větví, kudy vytéká a kdo o tom kdysi rozhodoval.
 - **Kanál je plný a voda se sotva pohybuje.** Vodou je naplněn po celé délce. Mezi zdymadly i za nimi působí hladina téměř stojatě; směr prozradí až list nebo jiné drobnosti na hladině. Kanál nehučí ani v něm nejsou peřeje. Slyšet je jen místní kapání a občasné šplouchnutí; hlasitá voda patří výtokovému splavu a krátce napouštěným komorám zdymadel. Podle místa voda sahá ke kolenům, k prsům nebo až ke stropu; propusti a zatopené chodby jsou pod vodou celé.
-- **Dvě zdymadla.** Na trase jsou nejméně dvě. Rozdělují kanál na úseky, mezi kterými se bez otevření vrat nedá přejít. Zdymadlo je technická hádanka: vrata, soustruh, protiváha, výška vody a pořadí kroků. Závěsník u něj měl zvyk, na který se dá spoléhat — a na který se dá i zapomenout.
+- **Dvě zdymadla.** Na trase jsou nejméně dvě. Rozdělují kanál na úseky, mezi kterými se bez otevření vrat nedá přejít. Zdymadlo je technická hádanka: vrata, soustruh, protiváha, výška vody a pořadí kroků. Správce zdymadla u něj měl zvyk, na který se dá spoléhat — a na který se dá i zapomenout.
 - **Plavání neznamená bezpečí.** Jarek umí plavat, protože chodí na plavecké hodiny, ale kanál je hluboký, studený, tmavý a plný překážek. Běžný proud ho nikam nestrhne; nebezpečné jsou chlad, kluzké břehy, zatopené průchody a uvíznutí v komoře. Jen u splavu nebo při otevření vrat jej může voda krátce poponést. Pád do vody není konec příběhu — znamená ztrátu času, mokré šaty, výčitky a někdy odvedení dospělými.
 - **Zákaz rodičů.** Hrdina se podle rodičů nesmí ke kanálu přibližovat; zákaz platí dávno před jeho prvním objevem. Porušením riskuje ztrátu jejich důvěry a někdy i to, že ho dospělí odvedou domů.
 - **Vstup do cizího dvora.** Část kanálu je vidět z okna, ale leží na cizím pozemku. Okno dává znalost, nikoli přístup.
@@ -88,13 +88,29 @@ Každé dobrodružství může mít vlastního hlavního hrdinu. Nemusí jím b�
 
 ## Places
 
+### Město a jeho okraje
+
+Uspořádání města od řeky k jeho kraji:
+
+```
+ ŘEKA ─ nábřeží ─ BÍLÉ DOMY ─ ROZDĚLOVACÍ TŘÍDA ─ STÍNADLA ─ pruh polí a lesa ─ ÚDOLÍ S POTOKEM ─ nová zástavba
+                                  (tramvaj)        (čtvrti)                      (hraniční potok)   (konečná tramvaje)
+```
+
+- **Bílé domy a Stínadla spolu sousedí.** Dělí je Rozdělovací třída s tramvají.
+- **Stínadla končí úzkým pruhem polí a lesa.** Za ním je ne příliš hluboké, přesto významné údolí (kaňon), kterým teče **hraniční potok**. Potok tvoří část hranice Stínadel. Kdysi tu končilo i celé město.
+- **Na druhé straně údolí pokračuje volná krajina,** kde se město dál rozrůstá. Proto tam vede tramvaj a je tam její konečná. Zásadní je, že hraniční potok do města patří: je to dnešní okraj Stínadel, ne vzdálená cizí krajina.
+- **Tramvaj do Stínadel nezajíždí.** Jezdí po Rozdělovací třídě a odtud po vnějším okruhu kolem Stínadel do nové zástavby.
+- **Plavební kanál** vede od řeky (na straně Bílých domů) pod Rozdělovací třídou do Stínadel a končí splavem v údolí hraničního potoka.
+- **Zapomenutý hraniční patník** (starý milník s vlnovkami na jedné straně a cizí značkou na druhé) stojí v údolí na místě, kde dřív končila hranice města. Město od té doby narostlo dál a patník zůstal.
+
 ### Provaznická
 
-Pavlačové domy, okna těsně proti sobě, střechy prádelny a dvory propojené klíči, provazy a krátkými cestami. Je rodným okrskem Vojty „Klíčka“ a přirozeným místem pro začátek dobrodružství. Mohou zde probíhat průzkumy střech, hledání starých značek, drobné šarvátky nebo návraty ztracených odznaků. Zároveň se zde ví, kdo má provaz, když ho někdo potřebuje, a za jakou cenu — provaz je tu běžná věc, a právě proto je zajímavé si ho opatřit.
+Pavlačové domy, okna těsně proti sobě, střechy prádelny a dvory propojené klíči, provazy a krátkými cestami. Je rodnou čtvrtí Vojty „Klíčka“ a přirozeným místem pro začátek dobrodružství. Mohou zde probíhat průzkumy střech, hledání starých značek, drobné šarvátky nebo návraty ztracených odznaků. Zároveň se zde ví, kdo má provaz, když ho někdo potřebuje, a za jakou cenu — provaz je tu běžná věc, a právě proto je zajímavé si ho opatřit.
 
 ### Kotly
 
-Kotelna, potrubí, pára a stálý kovový hluk. Zvuk zde maskuje pohyb a dovoluje riskantnější přesuny. Okrsek je zdrojem křídy, nářadí a praktických spojenců. Dobrodružství zde může stát na načasování, práci s hlukem nebo získání předmětu bez přímého střetu.
+Kotelna, potrubí, pára a stálý kovový hluk. Zvuk zde maskuje pohyb a dovoluje riskantnější přesuny. Čtvrť je zdrojem křídy, nářadí a praktických spojenců. Dobrodružství zde může stát na načasování, práci s hlukem nebo získání předmětu bez přímého střetu.
 
 ### Ztracená ulička
 
@@ -110,7 +126,7 @@ Kostel, zvonice a okolí Tleskačova místa. Z výšky je vidět velká část S
 
 ### Podstínadlí
 
-Síť sklepů a podzemních průchodů propojujících více okrsků. Je zde tma, potřeba světla a množství zkratek. Leží tu truhla s Vontskými kronikami. Místo se hodí pro tajemství, ztracené značky, tiché pronásledování a odhalení starých cest.
+Síť sklepů a podzemních průchodů propojujících více čtvrtí. Je zde tma, potřeba světla a množství zkratek. Leží tu truhla s Vontskými kronikami. Místo se hodí pro tajemství, ztracené značky, tiché pronásledování a odhalení starých cest.
 
 ### Barvířské náměstíčko
 
@@ -134,7 +150,11 @@ Ulice s Vetešníkovým krámem, obchody a častější přítomností dospělý
 
 ### Bílé domy
 
-Novější, rovné a světlé městské domy za Rozdělovací třídou. Patří do stejné doby jako Stínadla; odlišuje je uspořádání ulic, nikoli hojnost aut či pokročilejší technika. Domy téměř neposkytují stín ani krytí, takže zde nefungují běžné stínadelské postupy. Děti odtud nejsou vetřelci ani ničitelé; hledají ve Stínadlech prostor, dobrodružství a možnost někam patřit. Bílé domy nelze obsadit — jejich děti lze pouze přijmout, nebo odmítnout.
+Čtvrť mezi Rozdělovací třídou a řekou. Je o něco mladší než Stínadla, ale nepatří do jiné doby: je to nově a promyšleněji založená část téhož města. Stojí tu třípatrové **činžáky** s průjezdy a dvorky a mezi nimi **jednopatrové domky** se zahrádkami. Ulice jsou rovné, širší než ve Stínadlech a pravidelně se kříží; mají jména, čísla domů a dlážděné chodníky, takže se tu nezabloudí. Je tu škola, kino, obchody, plovárna, park u nábřeží a zastávky tramvaje.
+
+Žijí tu rodiny úředníků, učitelů, obchodníků a řemeslníků. Sousedé se znají, děti mají hřiště a dvorky a dospělí je na ulici běžně vidí. Hlavní rozdíl proti Stínadlům není technika ani stáří, ale **uspořádání a zvyk**: všechno je pojmenované a dostupné, takže se tu málo hledá, málo odhaluje a málo zapomíná. Kdo tu vyroste, je zvyklý, že se ho někdo zeptá, kam jde, a že dostane odpověď.
+
+Jméno Bílé domy je prostě jméno čtvrti. Nemá žádný skrytý význam a nikdo se nad ním nepozastavuje. Děti odtud nejsou vetřelci ani ničitelé; hledají ve Stínadlech prostor, dobrodružství a možnost někam patřit. Bílé domy nelze obsadit — jejich děti lze pouze přijmout, nebo odmítnout.
 
 ### Rozdělovací třída
 
@@ -142,7 +162,7 @@ Novější, rovné a světlé městské domy za Rozdělovací třídou. Patří 
 
 ### Plavební kanál
 
-Nepoužívaný plavební kanál široký právě na jednu loď, který odváděl vodu z řeky do města a vozil uhlí pro teplárnu. Přehrada postavená na řece pod městem ukončila veškerou lodní dopravu, a s ní i smysl kanálu. Voda v něm ale stále pomalu teče; mezi zdymadly i za nimi se hladina skoro nehýbe. Vede z vnějšího břehu pod mostem na Rozdělovací třídě do Stínadel, kde mizí pod domy a dvory, a končí malým splavem do hraničního potoka. Hrdina ho dlouho zná jen jako „stoku“, jejíž chlad a občasné kapání vnímá pod podlahou, a domnívá se, že v ní voda stojí. Na trase jsou dvě zdymadla a několik přítoků.
+Nepoužívaný plavební kanál široký právě na jednu loď, který odváděl vodu z řeky do města a vozil uhlí do Kotlů, ke Staré slévárně. Přehrada postavená na řece pod městem ukončila veškerou lodní dopravu, a s ní i smysl kanálu. Voda v něm ale stále pomalu teče; mezi zdymadly i za nimi se hladina skoro nehýbe. Vede z vnějšího břehu pod mostem na Rozdělovací třídě do Stínadel, kde mizí pod domy a dvory, a končí malým splavem do hraničního potoka. Hrdina ho dlouho zná jen jako „stoku“, jejíž chlad a občasné kapání vnímá pod podlahou, a domnívá se, že v ní voda stojí. Na trase jsou dvě zdymadla a několik přítoků.
 
 ### Kanál za oknem
 
@@ -152,9 +172,9 @@ Cizí dvůr na druhé straně ulice, kam hrdina nemá přístup. Z jeho okna je 
 
 Zdymadlo mezi vnějším úsekem a Stínadly. U horního zdymadla stojí samočinná protipovodňová vrata. Voda pozvolna vtéká obtokem do vyrovnávací komory; uvolněním zátky lze hladinu vyrovnat a vrata zvednout. Hrdina tu musí pochopit, jak pracuje tlak vody, ne páčit vrata silou.
 
-### Uhelný dvůr a teplárna
+### Uhelný dvůr a Stará slévárna (Kotly)
 
-Zapomenutý průmyslový areál: několik pater, zrezavělé železné mosty mezi nimi a prostor vykládky u samé hladiny, kde se z člunů sypalo uhlí a kde dnes voda sahá po pás. Je velký, tichý a všechny jeho cesty vedou vzhůru, ne dolů. Hrdina sem může přijít s klíčem a znalostmi od Vetešníka. Místo se může později stát hlavním prostředím samostatného dobrodružství.
+Zapomenutý průmyslový areál Staré slévárny v Kotlech: několik pater, zrezavělé železné mosty mezi nimi a prostor vykládky u samé hladiny, kde se z člunů sypalo uhlí a kde dnes voda sahá po pás. Je velký, tichý a všechny jeho cesty vedou vzhůru, ne dolů. Hrdina sem může přijít s klíčem a znalostmi od Vetešníka. Místo se může později stát hlavním prostředím samostatného dobrodružství.
 
 ### Dolní zdymadlo
 
@@ -166,7 +186,7 @@ Vtok, kterým voda z řeky vtéká do kanálu. Leží mimo Stínadla pod nábře
 
 ### Splav a hraniční potok
 
-Místo, kde kanál končí: kamenné ústí do mělkého potoka, který tvoří část hranice Stínadel a dál teče volnou krajinou. Teprve přes práh splavu voda zrychlí a hlučně padá do potoka. Za hranicí okrsku se otevírá krajina, kterou Jarek dosud znal jen z dálky. Splav ukazuje dolní konec trasy, ať jej hráč navštíví kdykoli.
+Místo, kde kanál končí: kamenné ústí do mělkého potoka, který tvoří část hranice Stínadel a dál teče volnou krajinou. Teprve přes práh splavu voda zrychlí a hlučně padá do potoka. Za hranicí čtvrti se otevírá krajina, kterou Jarek dosud znal jen z dálky. Splav ukazuje dolní konec trasy, ať jej hráč navštíví kdykoli.
 
 ## Factions
 
@@ -198,7 +218,7 @@ Místo, kde kanál končí: kamenné ústí do mělkého potoka, který tvoří 
 
 **Vztah k hrdinovi:** mohou být spojenci, soupeři i zrcadlem jeho vlastního původu. Nejsou automaticky reformátory ani protivníky.
 
-**Slabina:** neznají všechny stínadelské zvyklosti a v otevřeném prostoru Bílých domů ztrácejí výhodu ukrývání.
+**Slabina:** neznají stínadelské zvyklosti a ve Stínadlech se snadno ztratí. Ve své pravidelné čtvrti se nemuseli učit nic tajného, takže jim chybí cvik v nenápadném pohybu.
 
 ### Vetešník a svět dospělých
 
@@ -272,9 +292,9 @@ V pokusném dobrodružství nemusí být hlavní postavou; může zůstat svědk
 
 Její skutečná role v příběhu posledního Velkého Vonta zůstává otevřenou autorskou otázkou.
 
-**Slabina:** nerozumí plně symbolickému významu věcí, které vykupuje, a děti mohou vypátrat, kdo mu co prodal.
+### Vetešník v dobrodružství s plavebním kanálem
 
-V dobrodružství s plavebním kanálem Vetešník nenabízí jen staré nářadí a klíče, ale hlavně znalosti, které by hrdina jinak získával obtížně: jak zacházet se starou závorou, kde je závěsníkova tyč se závažím a kdo ve Stínadlech ještě pamatuje plavbu. Nikdy neodmítne obchod, ale také neřekne, proč ví, co ví. Jeho informace jsou použitelné a vždy něco stojí.
+V dobrodružství s plavebním kanálem Vetešník nenabízí jen staré nářadí a klíče, ale hlavně znalosti, které by hrdina jinak získával obtížně: jak zacházet se starou závorou, kde je tyč správce zdymadla se závažím a kdo ve Stínadlech ještě pamatuje plavbu. Nikdy neodmítne obchod, ale také neřekne, proč ví, co ví. Jeho informace jsou použitelné a vždy něco stojí.
 
 ### Ema „Špunt“
 
@@ -282,7 +302,7 @@ V dobrodružství s plavebním kanálem Vetešník nenabízí jen staré nářad
 
 **Prostředí:** bydlí v domě U Sedmi klik. Vnitřní dvory a průchody zná důkladně, protože je sama postupně prošla. Ví, komu patří klíč od sklepa, kdo nechává otevřená vrátka a kam vede chodba za domem.
 
-**Vztah k hrdinovi:** je jedinou osobou v okrsku, které může říct, že chce kanál prozkoumat také. Pomáhá mu, protože ji přizve k průzkumu, a později se za něj postaví před dospělými.
+**Vztah k hrdinovi:** je jedinou osobou ve čtvrti, které může říct, že chce kanál prozkoumat také. Pomáhá mu, protože ji přizve k průzkumu, a později se za něj postaví před dospělými.
 
 **Hranice příběhu:** kvůli takovému průzkumu nepřijde o své místo ve Stínadlech. Může být pomocnicí jedné kapitoly a pak odejít.
 
@@ -322,7 +342,7 @@ V dobrodružství s plavebním kanálem Vetešník nenabízí jen staré nářad
 
 ## Central tension
 
-Stínadla přežívají, ale jejich vědění se přerušilo mezi generacemi. Děti, které dnes ve čtvrti žijí, znají jen útržky pravidel, značek a průchodů. O budoucnost vontství se střetnou dvě legitimní představy: Podkova chce zachovat posloupnost a původní řád, zatímco Vosk chce hnutí otevřít všem dětem, které mu dají své slovo — včetně dětí z Bílých domů. Poslední Velký Vont zanechal Ježka v kleci a zamčené Kroniky, jejichž klíče rozdal po okrscích. Čtvrť se musí do podzimního rejdu sjednotit, jinak se znalosti znovu rozpadnou a Stínadla zůstanou jen soustavou ulic, jejichž význam už nikdo nezná. Menší dobrodružství mohou tento konflikt ukázat z osobní perspektivy: hrdina nemusí zachraňovat celá Stínadla, ale jeho volba může ovlivnit, komu budou věřit lidé v jednom okrsku.
+Stínadla přežívají, ale jejich vědění se přerušilo mezi generacemi. Děti, které dnes ve čtvrti žijí, znají jen útržky pravidel, značek a průchodů. O budoucnost vontství se střetnou dvě legitimní představy: Podkova chce zachovat posloupnost a původní řád, zatímco Vosk chce hnutí otevřít všem dětem, které mu dají své slovo — včetně dětí z Bílých domů. Poslední Velký Vont zanechal Ježka v kleci a zamčené Kroniky, jejichž klíče rozdal po čtvrtích. Čtvrť se musí do podzimního rejdu sjednotit, jinak se znalosti znovu rozpadnou a Stínadla zůstanou jen soustavou ulic, jejichž význam už nikdo nezná. Menší dobrodružství mohou tento konflikt ukázat z osobní perspektivy: hrdina nemusí zachraňovat celá Stínadla, ale jeho volba může ovlivnit, komu budou věřit lidé v jednom čtvrti.
 
 Plavební kanál ztělesňuje vědění, které se mezi generacemi přerušilo. Vede pod městem, ale jeho někdejší účel zanikl s plavbou a jednotlivé úseky je třeba znovu objevit. Jarkovým cílem není kanál obnovit, nýbrž **zmapovat věc, na kterou se zapomnělo**.
 
@@ -332,23 +352,23 @@ Odkud voda přichází, ve Stínadlech nikdo nerozporuje: z hlavní řeky. Nezn�
 
 1. **Obnova podle Ježka:** Ježek v kleci je nalezen, Kroniky jsou otevřeny původními odznaky a tradicionalisté získají potvrzení své legitimity. Vontství přežije jako úzké, disciplinované hnutí založené na posloupnosti a původu.
 
-2. **Obnova podle rukou:** Reformátoři sjednotí okrsky a přijmou i děti z Bílých domů, které daly své slovo. Vontství přežije jako širší a živější společenství, i když se jeho pravidla změní a původní Kroniky mohou zůstat zavřené.
+2. **Obnova podle rukou:** Reformátoři sjednotí čtvrti a přijmou i děti z Bílých domů, které daly své slovo. Vontství přežije jako širší a živější společenství, i když se jeho pravidla změní a původní Kroniky mohou zůstat zavřené.
 
 3. **Smír tradice a reformy:** Hrdinové zachovají ověřené tradice a současně najdou způsob, jak přijmout nové členy. Tento konec vyžaduje důvěru obou stran, dodržená Slova a ochotu ustoupit bez ztráty tváře.
 
-4. **Vítězství bez legitimity:** Někdo shromáždí odznaky silou, krádežemi nebo obchodem a truhlu případně otevře, ale okrsky mu nedaly své slovo. Stínadla se sjednotí jen navenek a při rejdu nikdo skutečně nepřijde.
+4. **Vítězství bez legitimity:** Někdo shromáždí odznaky silou, krádežemi nebo obchodem a truhlu případně otevře, ale čtvrti mu nedaly své slovo. Stínadla se sjednotí jen navenek a při rejdu nikdo skutečně nepřijde.
 
-5. **Další ztracený rok:** Do podzimního rejdu se nepodaří získat dost důvěry ani sjednotit okrsky. Stínadla nejsou zničena, ale další generace dostane ještě méně znalostí než ta předchozí.
+5. **Další ztracený rok:** Do podzimního rejdu se nepodaří získat dost důvěry ani sjednotit čtvrti. Stínadla nejsou zničena, ale další generace dostane ještě méně znalostí než ta předchozí.
 
 ### Rozsah konce pro lineární dobrodružství
 
-Pokusné dobrodružství nemusí rozhodnout hlavní konflikt. Jeho uzavřením může být například vrácení odznaku, odhalení falešné značky, záchrana zajatého člena party, předání zprávy mezi okrsky, nalezení dílčí stopy k Ježkovi či Kronikám nebo rozhodnutí, zda pomoci Podkově, Voskovi, oběma, či nikomu. Takový konec musí mít lokální význam a ponechat hlavní stav Stínadel otevřený.
+Pokusné dobrodružství nemusí rozhodnout hlavní konflikt. Jeho uzavřením může být například vrácení odznaku, odhalení falešné značky, záchrana zajatého člena party, předání zprávy mezi čtvrtěmi, nalezení dílčí stopy k Ježkovi či Kronikám nebo rozhodnutí, zda pomoci Podkově, Voskovi, oběma, či nikomu. Takový konec musí mít lokální význam a ponechat hlavní stav Stínadel otevřený.
 
 ### Možné lokální konce: plavební kanál
 
 1. **Celá trasa:** hrdina prozkoumá kanál od vstupu u řeky až ke splavu a má mapu, kterou lze předat.
 2. **Bílý klíč:** zjistí, co znamená západní znamení na trati, ale odmítne vzít si předmět patřící mrtvému.
-3. **Zaplavená kuchyně:** dostane se do zatopené části teplárny, ale odejde, když pochopí, že samotná voda není důkazem zločinu.
+3. **Zaplavená kuchyně:** dostane se do zatopené části slévárny, ale odejde, když pochopí, že samotná voda není důkazem zločinu.
 4. **Vyplavený:** voda ho v zatopené štole odnese a vyloží jinam, odkud se musí vrátit s pomocí; zjistí přitom, kudy ta štola protéká.
 5. **Tichá oprava:** místo velkého objevu získá jen záznam, který dokazuje, že tu byla chyba, a rozhodne se ji nahlásit.
 6. **Běžný chlapec:** místo dalšího pátrání si vybere kino a obyčejný život ve městě.
@@ -361,14 +381,14 @@ Následující otázky jsou záměrně nerozhodnuté a konkrétní dobrodružstv
 - Otevře nově vypilovaný odznak zámek Kronik? Jednou z navržených možností je, že reforma má vlastní vítězství a originální Kroniky zůstanou zavřené.
 - Má existovat konec, v němž hrdina dosáhne legitimity Ježka i Kronik zároveň?
 - Byl Vetešník sám Vont?
-- Zůstane počet okrsků osm plus Bílé domy?
+- Zůstane počet čtvrtí osm plus Bílé domy?
 
 Tyto otázky jsou součástí prostoru pro budoucí dobrodružství, nikoli mezery, které je nutné vyplnit před každým menším příběhem.
 
 Nové otázky otevřené rozšířením světa:
 
 - Co přesně znamená západní znamení na trati, kdo ho tam vyznačil a kdy?
-- Byl závěsník zdymadla členem Vontů, a pokud ano, proč o něm nikdo neví?
+- Byl správce zdymadla členem Vontů, a pokud ano, proč o něm nikdo neví?
 - Patří prázdný uhelný dvůr ještě někomu, kdo do něj chodí?
 - Je zapomenutý vtok u řeky opravdu úplně nepoznatelný, nebo na něj vedou stopy, které šlo najít dřív?
 - Kdo držel plavební řád, když ještě platil, a proč se po jeho zániku nikdo nezeptal?

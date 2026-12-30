@@ -1,3 +1,5 @@
+> **ARCHIV (stav k 31. 10.).** Toto je původní zářijový plán (struktura K0–K9, 136 uzlů). Je **překonaný** přepisem do kapitol 1–6 a platí z něj jen rozhodnutí v § 0, § 2, § 5 (vedlejší cesta s mužem v kabátě), § 6 (inventář) a § 8. Odkazy na uzly `k2-*` až `k7-*` jsou historické a v JSON už neexistují. Aktuální návrh je v `adventure.md`, konkrétní kapitoly v `kapitola-0X-koncept.md`.
+
 # Plán: Vodní cesta
 
 Velký příběh, do kterého **organicky doroste** stávající dobrodružství *Slepé rameno*
@@ -111,7 +113,7 @@ teprve po `k8-7` a s již existujícími položkami `mapa`, `vpust` a `splav`.
 | — | Rozcestník startu + volba „nezačít“ | 1 + 3 | — | konec „Běžný kluk“ je dostupný od první minuty |
 | K0 | **Výbava** | 6 | jádro | provaz v Provaznické, baterie u Lukáše, křída v Kotlách — kompletace výbavy před prvním vstupem |
 | K1 | **Za cizím dvorem** | 5 | jádro | první vstup do kanálu; hloubka, chlad a sotva patrný směr vody |
-| K2 | **Splav a hraniční potok** | 7 | jádro | dolní konec kanálu, výjezd za hranici okrsku, zjištění, že voda u Stínadel *končí*, ne začíná |
+| K2 | **Splav a hraniční potok** | 7 | jádro | dolní konec kanálu, výjezd za hranici čtvrti, zjištění, že voda u Stínadel *končí*, ne začíná |
 | K3 | **Třída a Lukáš** | 3 | odbočka | co se venku říká o kanálu, a že je někdo, kdo s tebou půjde — pomocník venku |
 | K4 | **Vetešník** | 4 | jádro | kdo plavbu pamatuje, co se dá koupit |
 | K5 | **Dolní zdymadlo** | 6 | jádro | první logická hádanka; komora, vrata, pořadí kroků |
@@ -211,7 +213,7 @@ Pravidla:
   1. Kdo byl poslední Velký Vont?
   2. Otevře nově vypilovaný odznak zámek Kronik?
   3. Co přesně znamená západní znamení na trati?
-  4. Byl závěsník zdymadla členem Vontů?
+  4. Byl správce zdymadla členem Vontů?
   5. Kdo držel plavební řád, když ještě platil?
 
   Postava odpoví **jen na jednu** a řekne, že řekla, co věděla. Když se Jarek zeptá
@@ -244,7 +246,7 @@ Výbava a znalosti se slučují, aby panel zůstal přehledný. Přesuny proti d
 | 5 | `kreda` | Modrá křída | v Kotlách, vlastní uzel |
 | 6 | `pruchody` | Průchody, o kterých se neví | suchá krysa stola + sklepní obchvat |
 | 7 | `doklady` | Co se dá ukázat | opis hraničního kamene + vzorek říčního písku + tři vlnovky |
-| 8 | `denik-zavesnika` | Závěsníkův deník | — |
+| 8 | `denik-zavesnika` | Deník správce zdymadla | — |
 | 9 | `kredova-znacka` | Cizí modrá značka | — |
 | 10 | `vetechnik-balicek` | Klíč, lístek a tyč od Vetešníka | klíč + pořadí + tyč v jednom |
 | 11 | `vpust` | Vpusť u řeky | závěrečný bod |

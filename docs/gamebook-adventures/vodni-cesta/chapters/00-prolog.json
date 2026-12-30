@@ -57,16 +57,6 @@
           ]
         },
         {
-          "next": "k0-1",
-          "text": "Začít až po vyučování, kdy můžeš sehnat i baterie",
-          "lockedIfAllOwned": [
-            "lampa",
-            "baterie",
-            "provaz",
-            "kreda"
-          ]
-        },
-        {
           "next": "nic-2",
           "text": "Zůstat doma. Voda nikam neuteče"
         }
@@ -108,7 +98,7 @@
       "text": "Na plátně běží veselohra o pekaři, který si omylem vymění klobouk s místním strážníkem. Celé odpoledne pak běhá ulicemi městečka, než se všechno vysvětlí, a sál se směje při každé další záměně. Po půl hodině se směješ tak, že na podzemí nemyslíš vůbec.\n\nDomů se nevracíš nejkratší cestou, ale přes nábřeží. U říční zdi se na dvě minuty zastavíš a díváš se na pomalou hladinu. Nic nemusíš. Dnes večer nemusíš vůbec nic.\n\nDo své ulice dorazíš za tmy. V protějším okně už je zhasnuto, ačkoli předtím se tam svítilo. Někdo v tom dvoře byl. Někdo tam bude i zítra ráno a potom zase, a ty se nikdy nedozvíš, kdo to byl, protože ti to nikdo nepoví.\n\nV pokoji na stole leží čistý sešit s bílými stránkami. Můžeš ho zastrčit do zásuvky pod postel, kde odpočívá svítilna, nebo ho nechat ležet.\n\nNecháš ho ležet. To je celé rozhodnutí: ne dnes a ne tady.\n\nPach kouře z kina tě provází celou cestu domů. Na hranici Stínadel vyprchá.\n\nA pak už chodíš do kina pravidelně. V pátek, v sobotu, s kluky ze třídy, se kterými se mluví o úplně jiných věcech než o vodě pod podlahou. Jen občas, když udeří mráz a ulice ztichne, zaslechneš u sklepní mříže tiché kapnutí. Přichází z úplně jiného směru, než bys čekal. V duchu si řekneš „to asi teče ta voda“ a jdeš dál.\n\nŽiješ ve Stínadlech dál. A voda pod domem má pořád stejnou hladinu, stejnou šířku a stejný směr. A v celé čtvrti nikdo neví, že ses na ni kdy chtěl zeptat.\n\n**Konec — Běžný chlapec.**"
     },
     "vstup-po-temu": {
-      "text": "Rozhodneš se nečekat. Přelezeš nízký dřevěný plot a vklouzneš do cizího dvora Novákových úplně bez výbavy – jen ve svých běžných šatech a s prázdnými kapsami.\n\nSeběhneš po udusané hlíně k vodě a stoupneš si na dřevěný schod. Hladina je temná, téměř nehybná a vyzařuje z ní pronikavý chlad. Zkusíš udělat krok vpřed na kamennou patku pod klenbou.\n\nJenže kamenná římsa po dvou krocích náhle končí a padá strmě do hloubky. Dál už je jen černá, ledová voda a absolutní tma.\n\nNatažená ruka nenahmatá nic než kluzkou, mechem obrostlou zeď. Ze stropu kape a sebemenší šplouchnutí tvé boty se pod kamennou klenbou rozléhá s děsivou ozvěnou, která by mohla vzbudit půlku domu. Bez světla nevidíš ani na krok, bez provazu by tě pád do vody uvěznil mezi kolmými stěnami a bez křídy bys po pár metrech ztratil pojem o tom, kde je východ.\n\nPo zádech ti přeběhne mráz. Vystřízlivíš během několika vteřin. Opatrně vycouváš zpátky na dřevěný schod a vydrápeš se nahoru na udusanou hlínu cizího dvora.\n\nByla to klukovská pošetilost. Takhle to nejde. Do podzemí k vodě se v žádném případě nedá lézt bez pořádné výbavy – potřebuješ spolehlivé světlo, náhradní baterie, provaz pro jištění a křídu na značení cesty.",
+      "text": "Rozhodneš se nečekat. Je odpoledne, dvůr je tichý a nikdo se na něj nedívá. Přelezeš nízký dřevěný plot a vklouzneš do cizího dvora Novákových úplně bez výbavy – jen ve svých běžných šatech a s prázdnými kapsami.\n\nSeběhneš po udusané hlíně k vodě a stoupneš si na dřevěný schod. Hladina je temná, téměř nehybná a vyzařuje z ní pronikavý chlad. Zkusíš udělat krok vpřed na kamennou patku pod klenbou.\n\nJenže po dvou krocích se římsa ve tmě ztratí. Nevíš, jestli pokračuje, nebo končí; vedle ní je jen černá, ledová voda a absolutní tma.\n\nNatažená ruka nenahmatá nic než kluzkou, mechem obrostlou zeď. Ze stropu kape a sebemenší šplouchnutí tvé boty se pod kamennou klenbou rozléhá s děsivou ozvěnou, která by se mohla nést až do kuchyní okolních domů. Bez světla nevidíš ani na krok, bez provazu by tě pád do vody uvěznil mezi kolmými stěnami a bez křídy bys po pár metrech ztratil pojem o tom, kde je východ.\n\nPo zádech ti přeběhne mráz. Vystřízlivíš během několika vteřin. Opatrně vycouváš zpátky na dřevěný schod a vydrápeš se nahoru na udusanou hlínu cizího dvora.\n\nByla to klukovská pošetilost. Takhle to nejde. Do podzemí k vodě se v žádném případě nedá lézt bez pořádné výbavy – potřebuješ spolehlivé světlo, náhradní baterie, provaz pro jištění a křídu na značení cesty.",
       "options": [
         {
           "text": "Přelézt plot a vyrazit do čtvrti sehnat potřebnou výbavu",
@@ -124,48 +114,105 @@
       "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš zanesené první výchozí místo: **Bod 3 – Cizí dvůr Novákových**.\n\nZnáš už úsek proti proudu, který končí závalem pod Rozdělovací třídou. Teď se nabízí vydat se opačným směrem – **po proudu pod stínadelské domy**. Nebo se nejprve porozhlédnout na povrchu a zjistit, co o staré plavbě vědí lidé ve městě.\n\nKam povede tvůj další krok?",
       "options": [
         {
-          "text": "Bod 3 (Cizí dvůr) – po proudu pod obytné domy k soutce",
+          "text": "Bod 3 (Cizí dvůr) – po proudu pod stínadelské domy",
           "showAfterAny": [
             "k1-4"
           ],
           "next": "start",
-          "lockedIfOwned": [
-            "svědctvi-emy"
+          "hideAfterAny": [
+            "u3-navrat"
           ]
         },
         {
-          "text": "Zajít do školy za Lukášem – vyptat se na řeku a přehradu za Rozdělovací třídou",
+          "text": "Bod 4 (Stará náplavka u Dvora Sedmi klik) – po proudu hlouběji do Stínadel",
+          "next": "c2-uvod",
           "showAfterAny": [
-            "k1-4"
+            "u3-navrat"
           ],
-          "next": "k3-1",
+          "hideAfterAny": [
+            "c2-dvur"
+          ]
+        },
+        {
+          "text": "Znovu k Dvoru Sedmi klik a po proudu dolů",
+          "next": "c2-uvod-znovu",
+          "showAfterAny": [
+            "c2-dvur"
+          ],
+          "hideAfterAny": [
+            "c2-zaver-jiste",
+            "c2-zaver-odhad"
+          ]
+        },
+        {
+          "text": "Ve škole si vzít novou baterii do svítilny",
+          "next": "c2-baterie-nova",
           "lockedIfOwned": [
-            "svědctvi-lukase"
+            "baterie"
+          ]
+        },
+        {
+          "text": "V pátek ve škole zkusit Lukáše: kudy ta voda odtéká?",
+          "showAfterAny": [
+            "c2-zaver"
+          ],
+          "next": "c3-uvod",
+          "hideAfterAny": [
+            "c3-zaver"
+          ]
+        },
+        {
+          "text": "V sobotu do Kotlů a k dolnímu zdymadlu",
+          "next": "c4-uvod",
+          "showAfterAny": [
+            "c3-zaver"
+          ],
+          "hideAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        },
+        {
+          "text": "V pondělí ve škole vrátit Lukášovi hodinky",
+          "next": "c5-uvod",
+          "showAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ],
+          "hideAfterAny": [
+            "c5-zaver-jiste",
+            "c5-zaver-odhad"
+          ]
+        },
+        {
+          "text": "Ve čtvrtek ve škole se zeptat Lukáše na dědovu pohlednici",
+          "next": "c6-uvod",
+          "showAfterAny": [
+            "c5-zaver-jiste",
+            "c5-zaver-odhad"
+          ],
+          "hideAfterAny": [
+            "c6-zaver-jiste",
+            "c6-zaver-odhad"
           ]
         },
         {
           "text": "Zajít do Lampářské ulice za Vetešníkem – v cizím dvoře ses doslechl, že vykupuje staré železo a papíry",
           "showAfterAny": [
             "k1-rozhovor",
-            "ema"
+            "ema",
+            "c3-dok-napoveda"
           ],
-          "next": "k4-1",
+          "next": "c4-vet-1",
           "lockedIfOwned": [
             "vetechnik-balicek"
           ]
         },
         {
-          "text": "Na nábřeží k místu, kde voda vtéká do podzemí z řeky",
-          "showAfterAny": [
-            "k8-7",
-            "ricni-mriz"
-          ],
-          "next": "k9-1"
-        },
-        {
           "text": "Rozložit mapu a zhodnotit dosavadní nálezy",
           "showAfterAny": [
-            "k9-4"
+            "c6-zaver-jiste",
+            "c6-zaver-odhad"
           ],
           "next": "bilance"
         }
@@ -205,7 +252,7 @@
           "next": "k1-1"
         },
         {
-          "next": "pokoj-po-pokusu",
+          "next": "rozcestnik-start",
           "text": "Zatím ne. Radši jít domů, ať doma nemají podezření"
         }
       ],
@@ -247,7 +294,7 @@
           "text": "Vzít provaz a spěchat zpět"
         }
       ],
-      "text": "Paní Havlíčková se chytí za kříž a v očích jí blýskne: „Nanosit uhlí? To by se mi věru hodilo, chlapče. Ty strmé schody do sklepa už mi dávno nedělají dobře.“\n\nUkáže ti na těžké dřevěné uhláky u kůlny. Než stačíš cokoliv namítnout, strávíš dvacet minut taháním černého mouru ze sklepa až nahoru na pavlač. Prsty máš černé a paže tě bolí, ale práce je hotová.\n\nStará žena ti podá hrnek vody a pak ze skříně vytáhne poctivý kus pevného tenkého lana: „Tady máš. Odvedl jsi kus práce, tak si ho zasloužíš. Ale pamatuj – příští neděli večer mi přijdeš pomoct ještě se dřevem, platí?“\n\nPřikývneš. Slovo ve Stínadlech platí, ať se děje cokoliv."
+      "text": "Paní Havlíčková se chytí za kříž a v očích jí blýskne: „Nanosit uhlí? To by se mi věru hodilo, chlapče. Ty strmé schody do sklepa už mi dávno nedělají dobře.“\n\nUkáže ti na těžké dřevěné uhláky u kůlny. Než stačíš cokoliv namítnout, strávíš dvacet minut taháním černého mouru ze sklepa až nahoru na pavlač. Prsty máš černé a paže tě bolí, ale práce je hotová.\n\nStará žena ti podá hrnek vody a pak ze skříně vytáhne poctivý kus pevného tenkého lana: „Tady máš. Odvedl jsi kus práce, tak si ho zasloužíš. Ale pamatuj – až budu potřebovat ruku se dřevem, přijdu si pro tebe, platí?“\n\nPřikývneš. Slovo ve Stínadlech platí, ať se děje cokoliv."
     },
     "k0-provaz-rovina": {
       "options": [
@@ -347,7 +394,7 @@
           "text": "Vrátit se s bateriemi zpět"
         }
       ],
-      "text": "Lukáš se podívá na tlustou třídní knihu v podpaží a v obličeji se mu mihne úleva. Počítání zameškaných hodin a přepisování výkazů je ta nejotravnější služba v celém pololetí.\n\n„Platí,“ kývne bez váhání. Otočí se, hrábne do krabice na polici a podá ti dvě těžké ploché baterie. „Ale před příštím vyučováním na tebe spoléhám. A bacha – leží tu už dlouho, moc nevydrží.“\n\nRychle je schováš do kapsy kabátu, než by se na chodbě mohl někdo objevit.\n\nDomluveno. Baterie máš v kapse a dluh splatíš před příštím vyučováním."
+      "text": "Lukáš se podívá na tlustou třídní knihu v podpaží a v obličeji se mu mihne úleva. Počítání zameškaných hodin a přepisování výkazů je ta nejotravnější služba v celém pololetí.\n\n„Platí,“ kývne bez váhání. Otočí se, hrábne do krabice na polici a podá ti dvě těžké ploché baterie. „Ale až budu mít zase službu s třídní knihou, počítám s tebou. A bacha – leží tu už dlouho, moc nevydrží.“\n\nRychle je schováš do kapsy kabátu, než by se na chodbě mohl někdo objevit.\n\nDomluveno. Baterie máš v kapse a Lukáš má u tebe protislužbu, kterou si řekne, až bude chtít."
     },
     "k0-baterie-rovina": {
       "options": [
@@ -391,19 +438,6 @@
         }
       ]
     },
-    "k1-voda": {
-      "text": "Sestoupíš ze schodu přímo do vody. Chlad ti okamžitě sevře nohy a nohavice ztěžknou. Voda ti sahá nad kolena, dno je však překvapivě pevné – nejsou tu žádné nánosy bahna, ale vyskládané kamenné kvádry.\n\nSvítilnu držíš pevně v suché ruce vysoko nad hladinou. Postupuješ krok za krokem proti mírnému tahu vody, až narazíš na vyvýšenou suchou patku zdiva, na kterou se s námahou vytáhneš.\n\nOtřepeš se z chladu a posvítíš před sebe do klenutého tunelu.",
-      "options": [
-        {
-          "text": "Pokračovat dál podél stěny proti proudu",
-          "next": "k1-2b"
-        },
-        {
-          "text": "Vylézt ven, než ti prochladnou nohy",
-          "next": "k1-zpet-na-dvur"
-        }
-      ]
-    },
     "k1-2b": {
       "text": "Kráčíš po úzké kamenné patce hlouběji pod klenuté základy domů. Světelný kužel svítilny kmitá po vlhkých stěnách.\n\nPak se světlo zastaví na něčem, co by v žádné obyčejné stoce být nemělo.\n\nVe zdi, ve výšce prsou dospělého člověka, jsou v masivních pískovcových kvádrech zapuštěná těžká litinová oka. Zrezavělé kruhy tlusté jako palec, volně visící na kovaných trnech.\n\nA kousek pod nimi, přesně v úrovni hladiny, jsou ke zdi přibité zčernalé dubové trámy okované železnými pásy. Jsou ohlazené a na několika místech hluboce odřené.\n\nPřejedeš po nich prsty. V tu chvíli ti to dojde: tohle jsou lodní odrazníky! Ty trámy chránily boky lodí před nárazy do kamenné zdi a masivní kruhy sloužily k uvazování lodních lan!\n\nTady nikdy netekla pouhá odpadní voda. Tudy musely plout lodě!",
       "options": [
@@ -439,7 +473,7 @@
       "grant": [
         "mapa"
       ],
-      "text": "Vklouzneš oknem zpátky do svého pokoje. Setřeš si z nohou bláto a na stůl vyrovnáš svítilnu, zbytek modré křídy a klubko provazu.\n\nCítíš obrovské vzrušení. Celé roky jsi kolem té vody chodil a nevěděl. Teď to víš: pod Stínadly leží zapomenutý plavební kanál! A nikdo z dospělých se o něj nestará, nikdo se neptá, odkud přitéká ani kam teče.\n\nVytáhneš ze šuplíku čistý sešit s tvrdými deskami a ořezanou tužku.\n\nUprostřed čisté stránky načrtneš první bod: **Bod 3 – Cizí dvůr Novákových**.\n\nK němu přikreslíš úsek proti proudu, polohu uvazovacích kruhů, desku s vlnovkami a zával pod Rozdělovací třídou.\n\nDáš si pevné předsevzetí: **tuhle vodní cestu celou vypátráš a zmapuješ!** Každý metr, každé stavidlo a každý výtok.\n\nOd této chvíle má každá tvá výprava jasný cíl a plán.",
+      "text": "Vrátíš se domů za soumraku, dřív než se začnou rodiče ptát, kde jsi byl, a vklouzneš do pokoje. Setřeš si z nohou bláto a na stůl vyrovnáš svítilnu, zbytek modré křídy a klubko provazu.\n\nCítíš obrovské vzrušení. Celé roky jsi kolem té vody chodil a nevěděl. Teď to víš: pod Stínadly leží zapomenutý plavební kanál! A nikdo z dospělých se o něj nestará, nikdo se neptá, odkud přitéká ani kam teče.\n\nVytáhneš ze šuplíku čistý sešit s tvrdými deskami a ořezanou tužku.\n\nUprostřed čisté stránky načrtneš první bod: **Bod 3 – Cizí dvůr Novákových**.\n\nK němu přikreslíš úsek proti proudu, polohu uvazovacích kruhů, desku s vlnovkami a zával pod Rozdělovací třídou.\n\nDáš si pevné předsevzetí: **tuhle vodní cestu celou vypátráš a zmapuješ!** Každý metr, každé stavidlo a každý výtok.\n\nOd této chvíle má každá tvá výprava jasný cíl a plán.",
       "options": [
         {
           "text": "Sednout si k rozkreslené mapě a naplánovat další výpravu",
@@ -457,19 +491,61 @@
       ]
     },
     "k1-1b": {
-      "text": "Stojíš u dřevěného schodu u vody. Vyndáš z kapsy černou svítilnu a posuneš drátkem spravený vypínač. Žlutý kužel světla prořízne šero a opře se o temnou hladinu.\n\nVoda je hluboká a studená, ale ve světle svítilny už nepůsobí jako bezedná propast. Všímáš si, že na hladině plave několik suchých listů – a všechny se velmi pomalu, téměř neznatelně pohybují zprava doleva. Voda tedy odněkud přitéká.\n\nMísto abys bezhlavě plaval po proudu do neznáma, rozhodneš se postupovat **proti proudu**, směrem k místu, odkud voda do dvora vtéká.\n\nPodél stěny se pod klenbu táhne úzká kamenná hrana. Než na ni vkročíš, vytáhneš z kapsy klubko tenkého provazu z Provaznické. Jeden konec pevně uvážeš k rezavému železnému zábradlí u schodu a volný konec si omotáš kolem zápěstí jako vodicí lano. Kdyby ti bota na kluzkém mechu sjela, provaz tě udrží nad bezednou hloubkou.",
+      "text": "Stojíš u dřevěného schodu u vody. Vyndáš z kapsy černou svítilnu a posuneš drátkem spravený vypínač. Žlutý kužel světla prořízne šero a opře se o temnou hladinu.\n\nVoda je hluboká a studená, ale ve světle svítilny už nepůsobí jako bezedná propast. Všímáš si, že na hladině plave několik suchých listů – a všechny se velmi pomalu, téměř neznatelně pohybují zprava doleva. Voda tedy odněkud přitéká.\n\nMísto abys bezhlavě plaval po proudu do neznáma, rozhodneš se postupovat **proti proudu**, směrem k místu, odkud voda do dvora vtéká.\n\nPodél stěny se pod klenbu táhne úzká kamenná hrana. Než na ni vkročíš, vytáhneš z kapsy klubko tenkého provazu z Provaznické. Jeden konec pevně uvážeš k rezavému železnému zábradlí u schodu a volný konec si omotáš kolem zápěstí jako vodicí lano. Kdyby ti bota na kluzkém mechu sjela, provaz tě udrží nad hlubokou vodou.",
       "options": [
         {
-          "text": "Vykročit opatrně po kamenné římse podél stěny proti proudu",
-          "next": "k1-2b"
-        },
-        {
-          "text": "Sestoupit přímo do vody a brodit se při kamenné zdi",
-          "next": "k1-voda"
+          "text": "Vykročit po kamenné římse podél stěny proti proudu. Mech je kluzký a provaz tě jistí jen zčásti",
+          "next": "k1-2b",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udržíš se na římse?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "k1-sklouznuti"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "k1-2b",
+                "success": true
+              }
+            ]
+          }
         },
         {
           "text": "Raději se ještě vrátit na dvůr",
           "next": "k1-zpet-na-dvur"
+        }
+      ]
+    },
+    "k1-sklouznuti": {
+      "text": "Druhý krok je poslední, který se ti povede. Bota sjede po mechu, nohy ti ujedou a skončíš po pás ve vodě.\n\nChlad ti vyrazí dech. Provaz se napne a drží, takže ti nehrozí nic horšího než zima a ostuda. Špičkami nahmatáš kamenné kvádry dna a nic tě nikam neunáší. Voda ale není bazén: je ledová, tmavá a stěny nemají žádný chyt.\n\nSvítilnu jsi stačil zvednout nad hladinu a svítí. Šplouchání se ale rozlehlo pod klenbou, až se ti zdá, že ho slyšel celý dvůr. V kůlně ztichly hlasy.\n\nVytáhneš se po provaze zpátky na schod, odvážeš ho a přes plot odcházíš domů. Mokré nohavice se ti lepí na nohy a zuby ti cvakají.",
+      "options": [
+        {
+          "text": "Proplížit se domů a převléct se, než si toho někdo všimne",
+          "next": "k1-druhy-den"
+        }
+      ]
+    },
+    "k1-druhy-den": {
+      "text": "Večer jsi doma řekl, že jsi spadl do kaluže. Matka pověsila kalhoty k kamnům a nic dalšího neřekla. Je to horší než výslech.\n\nRáno jsou kalhoty suché a svítilna taky. Zkoušíš ji a svítí. Aspoň víš, kde je mech a kam už nešlapat.\n\nPo škole máš zase čas. Dvůr Novákových je stejně tichý a hladina se leskne stejně jako včera.",
+      "options": [
+        {
+          "text": "Přelézt plot a jít zase k vodě",
+          "next": "k1-1b"
+        },
+        {
+          "text": "Nejdřív se přikrčit za sud a zjistit, kdo mluví v kůlně",
+          "next": "k1-rozhovor",
+          "hideAfterAny": [
+            "k1-rozhovor"
+          ]
+        },
+        {
+          "text": "Dnes ne. Zůstat doma a rozmyslet si to",
+          "next": "k0-hotovo"
         }
       ]
     },
