@@ -1,0 +1,1109 @@
+{
+  "nodes": {
+    "c4-uvod": {
+      "text": "Sobota ráno. Na nádraží v tuhle chvíli odjíždí vlak a v něm Lukáš s kufrem a rodiči, kteří si nejspíš pořád dokola kontrolují jízdenky. Ty stojíš u okna svého pokoje a díváš se přes ulici na cizí dvůr, kde se hladina leskne stejně jako vždycky.\n\nNa zápěstí ti tikají Lukášovy hodinky. Jsou těžké, a o to víc si uvědomuješ, že máš celý víkend sám pro sebe. Zdymadlo v doku na tebe čeká. Jenže včera jsi na vlastní oči viděl, že silou se tam nic nepohne. Někdo musí vědět, jak se to dělá. Nebo to musíš zjistit sám.",
+      "options": [
+        {
+          "text": "Zajít do Lampářské ulice za Vetešníkem",
+          "next": "c4-vet-1",
+          "showAfterAny": [
+            "k1-rozhovor",
+            "ema",
+            "c3-dok-napoveda"
+          ],
+          "hideAfterAny": [
+            "c4-vet-balicek"
+          ]
+        },
+        {
+          "text": "Zajít do Kotlů a rozhlédnout se",
+          "next": "c4-kotly-1"
+        },
+        {
+          "text": "Počkat na neděli a jít k zdymadlu hned",
+          "next": "c4-sobota-vecer"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c4-sobota": {
+      "text": "Dopoledne se pomalu překlápí v odpoledne. Hodinky na tvém zápěstí ukazují, že den ještě není u konce, ale dlouho už nevydrží. Zítra je neděle. Co s dnešním zbytkem uděláš?",
+      "options": [
+        {
+          "text": "Zajít do Lampářské ulice za Vetešníkem",
+          "next": "c4-vet-1",
+          "showAfterAny": [
+            "k1-rozhovor",
+            "ema",
+            "c3-dok-napoveda"
+          ],
+          "hideAfterAny": [
+            "c4-vet-balicek"
+          ]
+        },
+        {
+          "text": "Zajít do Kotlů a rozhlédnout se",
+          "next": "c4-kotly-1"
+        },
+        {
+          "text": "Jít domů, je večer",
+          "next": "c4-sobota-vecer"
+        }
+      ]
+    },
+    "c4-vet-1": {
+      "text": "Lampářská je úzká ulice, která voní petrolejem a starým železem. Dveře krámu mají plechovou tabulku „Zavřeno“, ale jsou pootevřené. Uvnitř je ticho. Police sahají ke stropu a na každé věci visí štítek s číslem psaným jinou rukou než názvy. Ve výloze, mezi rozbitými hodinkami a lampami, leží mosazný plíšek se zářezem. Nikdo ho tu nekoupil a zřejmě ho nikdo nekoupí.\n\nVetešník stojí za pultem a nepozdraví. Jeho pohled sjede k tvým botám a zůstane tam o chvilku déle, než je slušné.\n\n„Voda, která nikam nespěchá,“ řekne tiše. „Ta se pozná podle chladu a ticha. A podle toho, kdo se k ní vrací.“ Opře se o pult a čeká, jako by věděl, na co se zeptáš. Možná to ví.\n\n„Tak co potřebuješ vědět?“",
+      "options": [
+        {
+          "text": "Říct rovnou: „Potřebuju vědět, jak se otvírá zdymadlo.“",
+          "next": "c4-vet-2"
+        },
+        {
+          "text": "Neříkat nic a nejdřív si prohlédnout krám",
+          "next": "c4-vet-1b"
+        }
+      ]
+    },
+    "c4-vet-1b": {
+      "text": "Pomalu procházíš mezi policemi. Vetešník čeká, jako by měl času nazbyt.\n\nLeží tu třináct těžkých visacích zámků bez klíčů, dvě stříbrné lžičky, tucet knih s potrhanými hřbety a soukenný kabát, který pamatuje lepší časy. K pultu přijdou dva cizí kluci, kteří nejsou ani ze Stínadel, ani z Bílých domů. Jeden si zapisuje každé Vetešníkovo slovo do bloku. Vetešník je neodhání, ale ani jim neřekne všechno.\n\nKdyž se ho zeptáš, co je v jeho krámě nejdražší, ušklíbne se: „To, co se nedá koupit za peníze.“",
+      "options": [
+        {
+          "text": "Zeptat se na zdymadlo",
+          "next": "c4-vet-2"
+        }
+      ]
+    },
+    "c4-vet-2": {
+      "text": "„Zdymadlo,“ řekneš. Vetešník přikývne, jako by to čekal. „Taková vrata se nikdy neotvírají silou. Kanál patří k nejstarším stavbám široko daleko. Vozilo se po něm uhlí na pramicích, dokud nepostavili přehradu. Voda ale teče dál a zdymadla si pamatují svá pravidla líp než lidé.“\n\nPotom nasadí věcný tón. „Potřebuju ještě dnes doručit bednu na zadní dvůr za Rozdělovací třídou. Sám ji tam nést nechci. Kdyby mě s ní někdo viděl, začaly by řeči o pokoutním výkupu. A já kupuju jen věci, které jsou dávno na světle.“\n\nUkáže na dřevěnou bedýnku okovanou plechem, převázanou provazem a opatřenou prázdným štítkem.",
+      "options": [
+        {
+          "text": "Vzít bednu a na nic se nevyptávat",
+          "next": "c4-vet-bedna"
+        },
+        {
+          "text": "Zeptat se na jinou protislužbu",
+          "next": "c4-vet-2b"
+        },
+        {
+          "text": "Sáhnout do kapsy pro odznak, který jsi našel ve stoce",
+          "next": "c4-vet-odznak",
+          "showAfterAny": [
+            "c2-stoka-odznak-vzit"
+          ],
+          "hideAfterAny": [
+            "c4-vet-balicek"
+          ]
+        }
+      ]
+    },
+    "c4-vet-odznak": {
+      "text": "Ještě než se rozhodneš, Vetešník se zastaví. Jeho pohled sklouzne ke tvé kapse, kde tě nepatrně tíží kus plechu. „Ukaž,“ řekne tiše. „Takový kus se hledá.“\n\nNevytahuješ ho. Přesto Vetešník ví. „Odznaky, které voda vyplaví, mívají cenu,“ pokračuje, „a nemusím za ně platit penězi. Dám ti lístek s pořadím kroků u dolního zdymadla a všechno, co k tomu patří. Bez nošení bedny, bez ptaní.“\n\nPomlčí a čeká. Ta nabídka není hloupá. Jen se ptáš, komu ten odznak vlastně patřil.",
+      "options": [
+        {
+          "text": "Vyměnit odznak za postup u zdymadla",
+          "next": "c4-vet-odznak-prodat"
+        },
+        {
+          "text": "Nechat ho v kapse",
+          "next": "c4-vet-2"
+        }
+      ]
+    },
+    "c4-vet-odznak-prodat": {
+      "text": "Položíš odznak na pult. Vetešník ho zvedne dvěma prsty, otočí, přiblíží k petrolejce a spokojeně přikývne. Potom odněkud zpod pultu vytáhne balíček ve starých novinách a přisune ti ho.\n\n„Dobrá výměna,“ řekne. „Žádné bedny, žádné řeči.“\n\nOdznak zmizí v zásuvce. Něco ti na kapse chybí, přestože byla poslední dobou tak lehká. Nevíš, jestli sis ho měl nechat. Nevíš ani, komu patřil. Teď už to asi nikdo nezjistí.",
+      "options": [
+        {
+          "text": "Vzít balíček",
+          "next": "c4-vet-balicek"
+        }
+      ]
+    },
+    "c4-vet-2b": {
+      "text": "„Jinak to nepůjde,“ řekne Vetešník klidně.\n\n„Mohl bys mi aspoň říct, komu tu bednu nesu?“ zeptáš se.\n\n„Můžeš přijít zítra,“ pokrčí rameny. „Třeba už ale nebude o čem mluvit. Bedna musí být na druhé straně ještě dnes.“\n\nBuď ji odneseš, nebo ji necháš stát. Jestli ji poneseš přes Rozdělovací, může si tě všimnout kdekdo. A ve Stínadlech se takové věci rychle rozkřiknou.",
+      "options": [
+        {
+          "text": "Přikývnout, vzít bednu a vyrazit",
+          "next": "c4-vet-bedna"
+        },
+        {
+          "text": "Odmítnout a odejít bez bedny",
+          "next": "c4-vet-odmitnout"
+        }
+      ]
+    },
+    "c4-vet-odmitnout": {
+      "text": "Odmítneš. Vetešník jen suše kývne a nechá bednu stát na pultě. Přesto tě nenechá odejít bez jediné stopy.\n\n„Zdymadlo není vchod, ale stavba,“ řekne. „Dolní vrata drží vodu. Kdo je chce otevřít, musí nejdřív pochopit, proč se neotvírají.“ Pomalu ukáže rukou. „Víc ti nepovím. Ostatní se naučíš sám, nebo to budeš muset získat jinak.“\n\nPak se otočí zády, jako bys v krámě už nebyl.",
+      "options": [
+        {
+          "text": "Vrátit se do soboty",
+          "next": "c4-sobota",
+          "showAfterAny": [
+            "c4-uvod"
+          ],
+          "hideAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        },
+        {
+          "text": "Odejít z Lampářské",
+          "next": "rozcestnik",
+          "hideAfterAny": [
+            "c4-uvod"
+          ]
+        },
+        {
+          "text": "Odejít z Lampářské",
+          "next": "rozcestnik",
+          "showAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        }
+      ]
+    },
+    "c4-vet-bedna": {
+      "text": "Bedna je těžší, než se zdála, a provaz se ti zařezává do dlaní. Je suchá a čistá, a tak si říkáš, jestli si někdo nevšimne, co neseš z Vetešníkova krámu. Rozdělovací třída je v sobotu plná lidí. Nesu ji přímo uprostřed, na očích kdekoho. Hlavu držíš skloněnou, ale cítíš pohledy.",
+      "options": [
+        {
+          "text": "Rozhlédnout se, jestli tě někdo nesleduje",
+          "next": "c4-vet-kabat"
+        },
+        {
+          "text": "Jít rovnou dál a nikde se nezastavovat",
+          "next": "c4-vet-bedna-dvur"
+        }
+      ]
+    },
+    "c4-vet-kabat": {
+      "text": "Na rohu ulice se zastavíš a ohlédneš. Máš pocit, že tě někdo sleduje.\n\nUlice je plná lidí, ale po protějším chodníku kráčí muž v dlouhém tmavém kabátě. Drží se u zdi a nikam nespěchá. Na křižovatce se vaše pohledy na okamžik střetnou. Ani jeden nic neřeknete; každý odbočíte jiným směrem.\n\nVšimneš si, že mu pod kabátem visí na řemínku těžký kovový předmět. Muž zmizí za rohem. Na jeho tvář nezapomeneš.",
+      "options": [
+        {
+          "text": "Pokračovat s bednou",
+          "next": "c4-vet-bedna-dvur"
+        }
+      ]
+    },
+    "c4-vet-bedna-dvur": {
+      "text": "Za Rozdělovací najdeš podle popisu dvůr s vysokou bránou. Čeká tam žena v šátku, která ti ani neodpoví na pozdrav. Převezme bednu přes nízkou zídku a položí ji na dlažbu.\n\n„Díky,“ utrousí a víc ani slovo.\n\nCestou zpátky si uvědomíš, že ses schválně držel stranou lidí. Srdce ti pořád buší. Přenést bednu přes Rozdělovací bylo těžší, než sis myslel.",
+      "options": [
+        {
+          "text": "Vrátit se do krámu",
+          "next": "c4-vet-balicek"
+        }
+      ]
+    },
+    "c4-vet-balicek": {
+      "text": "V krámě rozbalíš balíček, který ti Vetešník vstrčil do ruky. Ve starých novinách leží mosazný klíč s plochou hlavou, úzký lístek popsaný pěti řádky a krátká železná tyč se závažím a okem na konci.\n\nNa lístku je naškrábáno:\n\n*Dolní vrata zavřít. Napustit vodu. Teprve potom otáčet horní závorou. Kdybys začal otáčet nasucho, vrata neuzvedneš a komora zůstane prázdná až do rána.*\n\nPod tím je jinou rukou připsáno: *Tyč patřila správci zdymadla. Já dluhy neplatím penězi. Já obchoduju.*\n\nA docela vespod, téměř nečitelně: *Vrať to na místo, až zjistíš, kdo to měl v ruce před tebou.*\n\nKlíč neví nikdo, k čemu je. Vetešník o něm neřekl ani slovo. Balíček v ruce pořádně váží.",
+      "grant": [
+        "vetechnik-balicek"
+      ],
+      "options": [
+        {
+          "text": "Vrátit se k pultu a zeptat se na poslední řádek",
+          "next": "c4-vet-zpet"
+        },
+        {
+          "text": "Odejít z krámu",
+          "next": "c4-sobota",
+          "showAfterAny": [
+            "c4-uvod"
+          ],
+          "hideAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        },
+        {
+          "text": "Odejít z krámu",
+          "next": "rozcestnik",
+          "hideAfterAny": [
+            "c4-uvod"
+          ]
+        },
+        {
+          "text": "Odejít z krámu",
+          "next": "rozcestnik",
+          "showAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        }
+      ]
+    },
+    "c4-vet-zpet": {
+      "text": "Krám se už zavírá, ale za výlohou ještě svítí petrolejka. Zaklepeš na sklo. Vetešník pootevře dveře na řetízek.\n\n„Ten poslední řádek jsem připsal já,“ řekne. „Ale sám nevím, kdo ty věci vlastnil přede mnou. Kdybych to věděl, nemusel bych čekat, až se po tom začneš pídit ty.“\n\n„A když přijdu příště?“\n\n„Tak přijdeš,“ pokrčí rameny. „Voda pod městem nikam neuteče. Ale ty už se na ni možná budeš dívat jinak.“\n\nDveře zaklapnou. Vetešník ti odpověděl, ale o předchozím majiteli balíčku pořád nic nevíš.",
+      "options": [
+        {
+          "text": "Vrátit se do soboty",
+          "next": "c4-sobota",
+          "showAfterAny": [
+            "c4-uvod"
+          ],
+          "hideAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        },
+        {
+          "text": "Odejít z Lampářské",
+          "next": "rozcestnik",
+          "hideAfterAny": [
+            "c4-uvod"
+          ]
+        },
+        {
+          "text": "Odejít z Lampářské",
+          "next": "rozcestnik",
+          "showAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ]
+        }
+      ]
+    },
+    "c4-kotly-1": {
+      "text": "Kotly se ti ohlásí dřív, než je uvidíš: dunivým tónem, který ti jde z podrážek do kolen, a pachem koksu a síry. Mezi domy se zvedá mohutná cihlová budova s komínem, ze kterého stoupá hustý kouř. Sobota. Hodinky ti ukazují poledne, takže sobotní směna je v plném proudu.\n\nNa kameni u zdi se opírají dva dělníci s hrnky. Pára syčí z ventilů v pravidelném rytmu. Hluk tu maskuje kroky a dává odvahu.",
+      "options": [
+        {
+          "text": "Zastavit se u pece, kde jsi byl pro křídu",
+          "next": "c4-kotly-kluk"
+        },
+        {
+          "text": "Poslouchat píšťaly",
+          "next": "c4-kotly-hucak"
+        },
+        {
+          "text": "Nahlédnout do kotelny okénkem",
+          "next": "c4-kotly-kotelna"
+        },
+        {
+          "text": "Vrátit se do soboty",
+          "next": "c4-sobota"
+        }
+      ]
+    },
+    "c4-kotly-kluk": {
+      "text": "U otevřených dvířek pece stojí ten starší kluk v zaprášené vestě, kterému jsi pomáhal s uhlím. Pozná tě. „Zase ty? Chceš křídu?“\n\n„Ne. Chtěl jsem se jen zeptat, jak to tu chodí.“\n\nOpře se o lopatu. „Dneska je poslední směna před nedělí. Odpoledne se zhasne, v neděli se tu nepracuje. Jen dědek ve vrátnici dohlíží, a ten spí.“ Mrkne. „Kdo chce mít klid, přijde v neděli. Ale já jsem ti to neřekl.“",
+      "options": [
+        {
+          "text": "Poděkovat a vrátit se",
+          "next": "c4-kotly-1"
+        }
+      ]
+    },
+    "c4-kotly-hucak": {
+      "text": "Zpoza střechy se ozve píšťala: dlouhý tón, potom ticho. „Začátek směny,“ řekne někdo vedle tebe. Další hvizd, tři krátké za sebou, tě zarazí. „To je pozor,“ vysvětlí kluk, který zrovna vezme lopatu. „Přijde mistr. Kdo se nechce potkat, ten zmizí.“\n\nUčíš se kód: dlouhý znamená začátek a konec, tři krátké pozor. Brzy bude sobotní směna u konce. Podle posledního dlouhého hvizdu poznáš, kdy se zhasne.",
+      "options": [
+        {
+          "text": "Vrátit se",
+          "next": "c4-kotly-1"
+        }
+      ]
+    },
+    "c4-kotly-kotelna": {
+      "text": "Okénko do kotelny je nízké a zamlžené. Vnitřek je plný rudého žáru. U pece se pohybují postavy, odstíněné světlem. Na zdi u vchodu visí tabule s hřebíčky a na každém visí kulatá plechová známka s číslem. Docházkové známky. Dělníci si je při příchodu věší a při odchodu sundávají.\n\nJedna známka visí na hřebíku výš než ostatní. Číslo na ní znáš. Je to otcovo.",
+      "options": [
+        {
+          "text": "Odtáhnout se od okénka",
+          "next": "c4-kotly-1"
+        },
+        {
+          "text": "Počkat u zdi do konce směny",
+          "next": "c4-kotly-otec-1"
+        }
+      ]
+    },
+    "c4-kotly-otec-1": {
+      "text": "Čekáš za sudem u zdi kotelny. Hodinky odpočítávají minuty a pak zazní píšťala: dlouhý tón. Dveře kotelny se otevřou a dělníci se valí ven. Černí od sazí, unavení, s hrnky a vestami přes rameno. Smějí se, šťouchají do sebe.\n\nMezi nimi je i tvůj otec. Jde pomalu, s hlavou nakloněnou, jako vždycky, když je unavený. Míří přímo k bráně. Za chvíli bude u sudu.",
+      "options": [
+        {
+          "text": "Neuhnout",
+          "next": "c4-kotly-otec-2"
+        },
+        {
+          "text": "Zmizet za sudem",
+          "next": "c4-kotly-1"
+        }
+      ]
+    },
+    "c4-kotly-otec-2": {
+      "text": "Otec se zastaví. Dívá se na tebe dlouze, aniž by cokoli řekl. Je černý od uhelného mouru, jen oči mu svítí. Neptá se, co tu děláš. Neptá se ani, odkud. Jen dýchá jako člověk, který právě slezl z dlouhé cesty.\n\n„Ahoj,“ řekne nakonec. A pak ještě: „Máma tě nejspíš hledá.“ Žádná výčitka. Jenom to, že tě vidí. A že ví víc, než říká.\n\nStojíš a nevíš, jestli mu máš říct pravdu. Nebo aspoň polovinu.",
+      "options": [
+        {
+          "text": "Říct pravdu: že zkoumáš, kudy teče voda",
+          "next": "c4-kotly-otec-pravda"
+        },
+        {
+          "text": "Říct část pravdy: že ses šel podívat do Kotlů",
+          "next": "c4-kotly-otec-cast"
+        },
+        {
+          "text": "Neodpovědět",
+          "next": "c4-kotly-domov"
+        }
+      ]
+    },
+    "c4-kotly-otec-pravda": {
+      "text": "„Chci zjistit, kudy teče voda,“ řekneš. „Pod Stínadly. Starý kanál.“\n\nOtec dlouho mlčí. „Dole je hluboko,“ řekne potom. „A kluzko. Říkal jsem ti to.“ Tentokrát to nezní jako zákaz. Spíš jako někdo, kdo ví, o čem mluví.\n\n„Vrať se na večeři,“ dodá, položí ti na rameno černou dlaň a odejde k bráně. Zůstaneš stát. Něco se právě změnilo, ale nevíš co.",
+      "options": [
+        {
+          "text": "Zůstat v Kotlech a rozhlédnout se",
+          "next": "c4-kotly-1"
+        }
+      ]
+    },
+    "c4-kotly-otec-cast": {
+      "text": "„Šel jsem se podívat do Kotlů,“ řekneš. „Víš, kde pracuješ.“\n\nOtec přikývne a chvíli se na tebe dívá, jako by nevěřil, že je to všechno. Ale nezeptá se. „Hm,“ řekne. „Večeře je v sedm.“ Položí ti ruku na rameno, zanechá na kabátě černý otisk a odejde k bráně. Dlouho se za ním díváš.",
+      "options": [
+        {
+          "text": "Zůstat v Kotlech a rozhlédnout se",
+          "next": "c4-kotly-1"
+        }
+      ]
+    },
+    "c4-kotly-domov": {
+      "text": "Neodpovíš. Otec pokývne, jako by to bylo v pořádku, vezme tě za rameno a beze slova tě odvede z Kotlů. Neptá se, nenapomíná, nekárá. Jdete vedle sebe uličkami a on ti na prvním rohu podá kus chleba z kapsy. Je teplý od jeho těla.\n\nDoma se nic nestane. Ale kus soboty je pryč a tobě zbývá zítřek.",
+      "options": [
+        {
+          "text": "Jít spát",
+          "next": "c4-sobota-vecer"
+        }
+      ]
+    },
+    "c4-sobota-vecer": {
+      "text": "Večer doma sedíš nad mapou. Hodinky tikají vedle sešitu. Zítra zdymadlo. Všechno, co jsi dnes zjistil nebo získal, je teď složené v hlavě i v tašce.\n\nMáma ti přinese čaj. Nic se neptá, ale u dveří se zastaví. „Zítra je neděle,“ řekne. „Aspoň jednou se vyspi.“ Usměješ se. Zhasneš lampu. Za oknem se v cizím dvoře lehce leskne hladina.",
+      "options": [
+        {
+          "text": "Jít spát",
+          "next": "c4-nedele-rano"
+        }
+      ]
+    },
+    "c4-nedele-rano": {
+      "text": "Nedělní ráno je tiché jako nikdy. Zvony nejsou slyšet, ulice jsou prázdné a nad Stínadly stojí nízké slunce. Hodinky ukazují devět.\n\nDo Kotlů dojdeš po prázdných uličkách. Žádný hluk bucharů, žádné syčení páry. Komín se zvedá k obloze bez kouře. Jen z vrátnice se ozývá pravidelné chrápání: hlídač spí. Kotly, které včera dunily jako obří srdce, dnes dýchají jako spící zvíře.",
+      "options": [
+        {
+          "text": "Jít k vlečkové bráně",
+          "next": "c4-vlecka"
+        }
+      ]
+    },
+    "c4-vlecka": {
+      "text": "Vlečková brána v zadní zdi je zavřená, ale zámek visí na řetězu otevřený a klíč na hřebíku v trámoví přístřešku, přesně jak ho někdo nechal. Zdi okolo jsou vysoké a mlčenlivé. Hlídač v dálce nevšímavě pokašlává ve spánku.\n\nSevřeš kliku, přetáhneš řetěz a vklouzneš dovnitř.",
+      "options": [
+        {
+          "text": "Projít na uhelný dvůr",
+          "next": "c4-dvur"
+        }
+      ]
+    },
+    "c4-dvur": {
+      "text": "Uhelný dvůr leží před tebou prázdný: tmavá dlažba, mezi ní zapuštěné úzkokolejné kolejnice, plechové vozíky stojící v řadě. Mezi pražci se drží uhelný mour. Na konci dvora stojí hala vyšší než okolní domy, s okny, z nichž některá přišla o tabulky.\n\nTuhle rampu používaly pramice. Uhlí se z nich vykládalo přímo do kotelen. U kraje rampy se z betonu zvedá železný žebřík do tmy. To je tvoje cesta dolů.",
+      "options": [
+        {
+          "text": "Slézt po žebříku do doku",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-dok-1": {
+      "text": "Železný žebřík tě vyvede dolů do doku. Strop je vysoký, cihlový, začouzený. Voda je tu vlažná, skoro příjemná, a plyne stejně pomalu jako všude. V nedělním tichu je slyšet každé šplouchnutí. Na konci doku se zvedají vrata zdymadla. Zavřená.\n\nHodinky ukazují čtvrt na deset. Lukáš ještě sedí u tety u snídaně a ty máš celé dopoledne.",
+      "options": [
+        {
+          "text": "Podívat se na rezavou lávku u boční stěny",
+          "next": "c4-muz-hrnek"
+        },
+        {
+          "text": "Přistoupit k zdymadlu",
+          "next": "c4-zd-1"
+        },
+        {
+          "text": "Jít domů",
+          "next": "c4-cesta-domu"
+        }
+      ]
+    },
+    "c4-zd-1": {
+      "text": "Zdymadlo je mohutnější, než vypadalo z dálky. Dvoje dřevěná vrata okovaná železem, mezi nimi komora asi čtyři metry dlouhá a dva široká. Cihlové stěny pokrývá mech. U dna jsou dolní vrata, zavřená. Nahoře visí na silných řetězech druhá, s protizávažím.\n\nHladina v komoře stojí zhruba o metr níž než nad ní. U stropu se rýsuje ozubené kolo se západkou zanesenou starým mazem. Ze dna trčí kamenný sloupek s vyrytými ryskami. Zdymadlo má svá pravidla, ale žádné z nich nevisí na zdi.",
+      "options": [
+        {
+          "text": "Vylézt na lávku v rohu komory",
+          "next": "c4-zd-lavka"
+        },
+        {
+          "text": "Pustit se do komory",
+          "next": "c4-zd-hub",
+          "showAfterAny": [
+            "c4-zd-lavka"
+          ]
+        },
+        {
+          "text": "Vrátit se do doku",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-zd-lavka": {
+      "text": "V rohu komory je nad hladinou dřevěná lávka, bývalé stanoviště správce zdymadla. Vede k ní rezavý železný žebřík zapuštěný do zdi. Na lávce stojí dřevěný pult a na prknech u zábradlí leží zrezlé páčidlo s ohnutým koncem, které tu někdo zapomněl. Hodí se jako nouzový nástroj, kdybys nic lepšího neměl.\n\nPrkna lávky ti pod nohama vržou a prohýbají se. Dlouho se tu zdržovat nemůžeš. Jestli máš provaz, uvážeš si ho kolem pasu a druhý konec přivážeš k zábradlí.",
+      "options": [
+        {
+          "text": "Přistoupit k pultu",
+          "next": "c4-zd-pult"
+        },
+        {
+          "text": "Sestoupit zpátky k vratům",
+          "next": "c4-zd-1"
+        }
+      ]
+    },
+    "c4-zd-pult": {
+      "text": "Pult je vlhký a oteklý. Na něm leží zastavené hodiny s rozbitým sklem. Ručičky ukazují čas, který nikomu nic neříká. Nikdo je dávno nenatáhl. Vedle nich leží promočený úřední sešit v kožených deskách.\n\nNad pultem visí na skobě prázdný hák. Hák, na který se věšela ovládací tyč. Nikdo ji tu nenechal. Pokud ji máš, víš teď, odkud pochází.",
+      "options": [
+        {
+          "text": "Otevřít sešit a číst",
+          "next": "c4-zd-denik",
+          "grant": [
+            "denik-zavesnika"
+          ]
+        },
+        {
+          "text": "Odejít od pultu",
+          "next": "c4-zd-1"
+        }
+      ]
+    },
+    "c4-zd-denik": {
+      "text": "Sešit je deník správce zdymadla. Drobné písmo, sloupce dat a výšek hladiny, počty proplavených šífů. Kdo ho psal, psal věcně, jako hospodář, ne jako spisovatel. Mezi řádky narazíš na poznámky jiné povahy:\n\n*Hladina u třetího pilíře kolísá o dvě stopy. V noci proplul neohlášený šíf. Pečeť na horních vratech drží.*\n\nA poblíž konce, tužkou: *Tyč půjčena. Na tři dny.* Bez jména. Další zápis už není. Poslední stránky jsou prázdné.\n\nZavřeš deník a vezmeš si ho s sebou.",
+      "options": [
+        {
+          "text": "Vrátit se k pultu",
+          "next": "c4-zd-pult"
+        }
+      ]
+    },
+    "c4-zd-hub": {
+      "text": "Jak to uděláš? Dolní vrata, napouštěcí stavidlo, horní řetěz s protizávažím. Tři věci a všechny se dají udělat špatně. Co nejdřív?",
+      "options": [
+        {
+          "text": "Zkontrolovat, jestli jsou dolní vrata zavřená",
+          "next": "c4-zd-dolni"
+        },
+        {
+          "text": "Otevřít napouštěcí stavidlo",
+          "next": "c4-zd-spatne-stavidlo"
+        },
+        {
+          "text": "Zatáhnout za horní řetěz",
+          "next": "c4-zd-spatne-retez"
+        },
+        {
+          "text": "Postupovat podle lístku od Vetešníka",
+          "next": "c4-zd-listek",
+          "showAfterAny": [
+            "c4-vet-balicek"
+          ]
+        },
+        {
+          "text": "Ustoupit od komory",
+          "next": "c4-zd-1"
+        }
+      ]
+    },
+    "c4-zd-dolni": {
+      "text": "Sestoupíš po žebříku až k dolním vratům. Jsou zavřená, ale netěsně: z netěsné spáry mezi křídly prosakuje voda. Zatlačíš do nich nohou. Ani se nehnou. Na druhé straně je zřejmě vyšší hladina.\n\nZavřená. Takhle to má být.",
+      "options": [
+        {
+          "text": "Nasadit nástroj a otevřít napouštěcí stavidlo",
+          "next": "c4-zd-napust"
+        },
+        {
+          "text": "Vrátit se k přehledu",
+          "next": "c4-zd-hub"
+        }
+      ]
+    },
+    "c4-zd-spatne-stavidlo": {
+      "text": "Zatáhneš za napouštěcí stavidlo. Ve spodní klapce voda krátce zahučí a hladina během několika vteřin stoupne. Ustoupíš na žebřík, voda se rozstříkne o zeď těsně pod tebou. Pak přestane přitékat. Klapka zapadla zpátky do drážky a další vodu nepustí.\n\nStojíš na žebříku nad hladinou a srdce ti tluče až v krku. Klapka funguje jako jednosměrný ventil. Bez ověření dolních vrat to nemělo smysl.",
+      "options": [
+        {
+          "text": "Rozmyslet to jinak",
+          "next": "c4-zd-hub"
+        }
+      ]
+    },
+    "c4-zd-spatne-retez": {
+      "text": "Nasadíš nástroj na oko horního řetězu a zabereš. Řetěz se napne a ozubené kolo poskočí o dva zuby. Pak se se skřípotem zasekne. Zabereš znovu. Marně: vrata jsou příliš těžká a řetěz tě táhne k hladině.\n\nTeprve teď si všimneš, že řetěz vede k masivnímu litinovému protizávaží. Aby se horní vrata dala zvednout, musí je voda v napuštěné komoře nadlehčit. Dokud hladina nevystoupá k vyznačené rysce, vlastní silou je nepřemůžeš.",
+      "options": [
+        {
+          "text": "Rozmyslet to jinak",
+          "next": "c4-zd-hub"
+        }
+      ]
+    },
+    "c4-zd-listek": {
+      "text": "Vytáhneš lístek od Vetešníka. Pět řádků psaných rukou, která věděla, o čem píše: dolní vrata zavřít, napustit vodu, teprve potom otáčet horní závorou. Podíváš se na komoru a vidíš ji najednou jinak, jako by ti někdo vysvětlil, co všechno je v ní schované.\n\nNemusíš zkoušet. Víš, co dělat.",
+      "options": [
+        {
+          "text": "Zkontrolovat dolní vrata a napustit komoru",
+          "next": "c4-zd-napust"
+        }
+      ]
+    },
+    "c4-zd-napust": {
+      "text": "Otevřeš napouštěcí stavidlo. Z otvoru se krátce ozve tlumené hučení; s rostoucí hladinou se mění i zvuk dopadajících kapek. Rysky na kamenném sloupku mizí pod vodou jedna po druhé: 0, 1, 2, 3. Neoznačují metry, ale polohy hladiny v komoře.\n\nVoda stoupá pomalu, ale jistě. Když dosáhne třetí rysky, je čas. Horní vrata teď nese voda.",
+      "options": [
+        {
+          "text": "Nasadit nástroj na horní řetěz",
+          "next": "c4-zd-horni"
+        }
+      ]
+    },
+    "c4-zd-horni": {
+      "text": "Nasadíš nástroj do oka horního řetězu. Stoupající voda nadlehčuje vrata, takže kolem jde otáčet snáz. Západka se skřípěním přeskakuje zub po zubu. Lávka pod tebou se zachvěje.\n\nTeď záleží na tom, jak pevně držíš a jak moc ti lávka věří.",
+      "options": [
+        {
+          "text": "Otočit závorou tyčí od Vetešníka",
+          "next": "c4-zd-otevreno",
+          "showAfterAny": [
+            "c4-vet-balicek"
+          ],
+          "hideAfterAny": [
+            "c4-zd-voda"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: drží tě lávka?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 1,
+                "next": "c4-zd-voda"
+              },
+              {
+                "from": 2,
+                "to": 6,
+                "next": "c4-zd-otevreno",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Zkusit to znovu tyčí od Vetešníka, opatrněji",
+          "next": "c4-zd-otevreno",
+          "showAfterAny": [
+            "c4-zd-voda"
+          ],
+          "hideAfterAny": [
+            "c4-zd-voda-2"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: drží tě lávka?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 1,
+                "next": "c4-zd-voda-2"
+              },
+              {
+                "from": 2,
+                "to": 6,
+                "next": "c4-zd-otevreno",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Otočit závorou rezavým páčidlem z lávky",
+          "next": "c4-zd-otevreno",
+          "hideAfterAny": [
+            "c4-zd-voda-p"
+          ],
+          "lockedIfOwned": [
+            "vetechnik-balicek"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: drží tě lávka?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 3,
+                "next": "c4-zd-voda-p"
+              },
+              {
+                "from": 4,
+                "to": 6,
+                "next": "c4-zd-otevreno",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Zkusit to znovu páčidlem, opatrněji",
+          "next": "c4-zd-otevreno",
+          "showAfterAny": [
+            "c4-zd-voda-p"
+          ],
+          "hideAfterAny": [
+            "c4-zd-voda-2p"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: drží tě lávka?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 3,
+                "next": "c4-zd-voda-2p"
+              },
+              {
+                "from": 4,
+                "to": 6,
+                "next": "c4-zd-otevreno",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Uvázat se lanem a otáčet pomalu a jistě",
+          "next": "c4-zd-jiste",
+          "showAfterAny": [
+            "c4-zd-voda-2",
+            "c4-zd-voda-2p"
+          ]
+        }
+      ]
+    },
+    "c4-zd-voda": {
+      "text": "Prkno pod tebou povolí, tyč ti vyklouzne z ruky a ty spadneš po pás do ledové vody. Hladina se kolem otevřených vrat zavlní, ale voda tě nikam neunáší. Šmátráš nohama po kluzkém dně a chlad ti vyráží dech. Zapřeš se o kámen, zachytíš obruby a vytáhneš se na suchý břeh.\n\nChvíli sedíš na lávce a čekáš, až ti přestanou cvakat zuby. Slunce, které proniká světlíkem, tě pomalu suší. Potom zase vstaneš.",
+      "options": [
+        {
+          "text": "Zkusit to znovu",
+          "next": "c4-zd-horni"
+        }
+      ]
+    },
+    "c4-zd-voda-2": {
+      "text": "Podruhé povolí jiné prkno a ty skončíš až po krk v komoře. Voda je hlubší, než čekáš, a dlaně neuchopí nic hladkého. Z posledních sil se vytáhneš po žebříku. Zmáčené šaty se ti lepí na tělo. Sedíš na lávce, třeseš se a nevíš, jestli se smát, nebo kleknout.\n\nNesmíš to vzdát. Jen nesmíš spěchat.",
+      "options": [
+        {
+          "text": "Pokračovat",
+          "next": "c4-zd-horni"
+        }
+      ]
+    },
+    "c4-zd-voda-p": {
+      "text": "Prkno pod tebou povolí, páčidlo ti vyklouzne z ruky a ty spadneš po pás do ledové vody. Hladina se kolem otevřených vrat zavlní, ale voda tě nikam neunáší. Šmátráš nohama po kluzkém dně a chlad ti vyráží dech. Zapřeš se o kámen, zachytíš obruby a vytáhneš se na suchý břeh.\n\nChvíli sedíš na lávce a čekáš, až ti přestanou cvakat zuby. Slunce, které proniká světlíkem, tě pomalu suší. Potom zase vstaneš. Páčidlo leží na prknech, jako by se nic nestalo.",
+      "options": [
+        {
+          "text": "Zkusit to znovu",
+          "next": "c4-zd-horni"
+        }
+      ]
+    },
+    "c4-zd-voda-2p": {
+      "text": "Podruhé povolí jiné prkno a ty skončíš až po krk v komoře. Voda je hlubší, než čekáš, a dlaně neuchopí nic hladkého. Z posledních sil se vytáhneš po žebříku. Zmáčené šaty se ti lepí na tělo. Sedíš na lávce, třeseš se a nevíš, jestli se smát, nebo kleknout.\n\nS tímhle nářadím to nepůjde silou. Nesmíš to vzdát. Jen nesmíš spěchat.",
+      "options": [
+        {
+          "text": "Pokračovat",
+          "next": "c4-zd-horni"
+        }
+      ]
+    },
+    "c4-zd-jiste": {
+      "text": "Tentokrát nespěcháš. Uvážeš lano k zábradlí lávky a druhý konec k pasu. Nástroj nasadíš oběma rukama a otáčíš jím po centimetrech. Ozubené kolo prochází zub po zubu a dřevěná lávka pod tebou téměř nevrže, protože ji celou váhou netlačíš.\n\nTrvá to déle. Bolí tě ramena. Ale vrata se zvolna začnou zvedat.",
+      "options": [
+        {
+          "text": "Dotočit závoru",
+          "next": "c4-zd-otevreno"
+        }
+      ]
+    },
+    "c4-zd-otevreno": {
+      "text": "Když voda dosáhne horní rysky, vrata s tichým šplouchnutím povolí a otevřou se do dalšího úseku kanálu. Lávka se při jejich pohybu zachvěje a hladina pod ní se nakrátko zavlní. Žádné zběsilé páčení, jen znalost a správné zacházení se stavidlem. Staří stavitelé byli opravdoví mistři.\n\nHodinky ukazují čtvrt na dvanáct. Před tebou leží kanál, kterým tě jiná cesta nepustila.",
+      "options": [
+        {
+          "text": "Vejít do horního bazénu",
+          "next": "c4-horni-1"
+        },
+        {
+          "text": "Pověsit tyč na hák u pultu",
+          "next": "c4-zd-vratit",
+          "showAfterAny": [
+            "c4-vet-balicek"
+          ]
+        },
+        {
+          "text": "Vrátit se do doku",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-zd-vratit": {
+      "text": "Vrátíš se na lávku k pultu. Prázdný hák čeká. Nasadíš na něj tyč, přesně tam, kde měla viset. Zaklapne lehce.\n\nVetešník řekl: Vrať to na místo. Ještě nevíš, kdo ji měl v ruce před tebou. Ale tohle místo jsi našel a tahle věc na ně patří.\n\nZ háku visí tyč, jako by tu nikdy nechyběla.",
+      "options": [
+        {
+          "text": "Vrátit se k vratům",
+          "next": "c4-zd-otevreno"
+        }
+      ]
+    },
+    "c4-muz-hrnek": {
+      "text": "Na boku doku, kde se kamenná stěna láme, vede k plechovým dveřím rezavá lávka. Na jejím konci leží plechový hrnek obrácený dnem vzhůru. Na rozdíl od všeho okolního na něm není prach. Někdo ho tu nechal před nedlouhou dobou.\n\nNad dveřmi je na omítce křídou namalovaná vlnovka s ostrým zlomem a pod ní jediné slovo: SEM.",
+      "options": [
+        {
+          "text": "Zaklepat na dveře",
+          "next": "c4-muz-dvere"
+        },
+        {
+          "text": "Nechat to být",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-muz-dvere": {
+      "text": "Plechové dveře jsou pootevřené. Uvnitř je malá místnost s lavicí a na zdi visí kalendář přes dva starší ročníky. V letošním je tužkou vyznačeno každé pondělí. Žádná jména, jen tečky.\n\nNež stačíš cokoli udělat, ozve se zevnitř klidný hlas: „Slyšel jsem tě na žebříku.“",
+      "options": [
+        {
+          "text": "Vejít dovnitř",
+          "next": "c4-muz-1"
+        },
+        {
+          "text": "Neotvírat a odejít",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-muz-1": {
+      "text": "Za místností se otevírá zatopená obslužná chodba vykládacího tunelu. Voda tu sahá téměř po pás. V šeru sedí na kamenné římse muž v dlouhém tmavém kabátě. Zvedne hlavu.\n\n„Dál je koryto zanesené a voda sahá skoro ke klenbě,“ řekne klidně. „Zranil jsem si nohu. Buď odejdeš, nebo mi pomůžeš uvolnit zavalený odtok.“ Měří si tě pohledem. „Umíš plavat?“\n\n„Umím,“ odpovíš.",
+      "options": [
+        {
+          "text": "Podat mu ruku a pomoct mu",
+          "next": "c4-muz-pomoc"
+        },
+        {
+          "text": "Zavřít dveře a odejít",
+          "next": "c4-muz-nechat"
+        }
+      ]
+    },
+    "c4-muz-nechat": {
+      "text": "Odstoupíš. Vzpomeneš si na Vetešníka: v tomhle městě jsou lidé, kteří se raději drží stranou, a přemlouvat je k hovoru nemusí být moudré. Vrátíš se k žebříku. Za tebou zůstane hrnek a značka. Nikdo tě nezastaví.",
+      "options": [
+        {
+          "text": "Vrátit se do doku",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-muz-pomoc": {
+      "text": "Vstoupíš do studené vody a podáš mu ruku. Promáčí ti kalhoty až k pasu a chlad ti vyrazí dech. Muž se o tebe opře; nohu má zjevně pohmožděnou. Společně dojdete po kluzkém dně k vyvýšené plošině u odtoku. Muž se posadí na suchý schod a z kabátu mu stéká voda.\n\n„Ve vodě se vyznáš,“ řekne uznale.\n\n„Ve škole máme plavání,“ odvětíš. „Ale tady bych plaval jen v nouzi.“\n\n„Rozumné.“",
+      "options": [
+        {
+          "text": "Zeptat se, o jakou práci jde",
+          "next": "c4-muz-prace"
+        },
+        {
+          "text": "Zeptat se, kdo vlastně je",
+          "next": "c4-muz-jmeno"
+        }
+      ]
+    },
+    "c4-muz-jmeno": {
+      "text": "Muž v tmavém kabátě se ti dlouho dívá do tváře. „Na jméno se mě neptej,“ pronese nakonec. „Kdybys ho znal, začal by ses vyptávat, proč se schovávám a kdo mě hledá. A to by ti přineslo jen starosti. Na ostatní věci ti odpovím, až přijde čas.“\n\nJeho pohled není nepřátelský, ale víc z něj teď nedostaneš.",
+      "options": [
+        {
+          "text": "Zeptat se, o jakou práci jde",
+          "next": "c4-muz-prace"
+        }
+      ]
+    },
+    "c4-muz-prace": {
+      "text": "„Tady bývala pomocná vykládka pro čluny,“ vysvětluje muž. „Voda sem postupně nanesla písek a zřítil se kus kamenného ostění. Odtok se ucpává. Jestli voda vystoupá, zaplaví spodní štolu.“\n\n„A co s tím?“ zeptáš se.\n\nUkáže na rampu. „Potřebuju dostat ty kameny z propusti až tam. U ústí štoly leží ve vodě pískovcové kvádry zříceného ostění. Některé se vzpříčily v úzkém hrdle odtoku. S těmi velkými sám nepohnu. Musíme je nadzvednout společně.“",
+      "options": [
+        {
+          "text": "Postavit se vedle něj ke kvádru",
+          "next": "c4-muz-kameny"
+        }
+      ]
+    },
+    "c4-muz-kameny": {
+      "text": "Pískovec je nasáklý vodou a v rukou klouže. Muž stojí vedle tebe, opírá se zdravou nohou a dává povel. Na tři zvednete největší kvádr a pomalu ho přesouváte k rampě. Ruce se ti třesou, svaly pálí.",
+      "options": [
+        {
+          "text": "Zvednout kvádr společně",
+          "next": "c4-muz-pomocnik",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udržíš kvádr?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c4-muz-voda"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c4-muz-pomocnik",
+                "success": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "c4-muz-voda": {
+      "text": "Kvádr ti sklouzne z prstů a dopadne zpátky do vody s hlubokým šplouchnutím. Stříkanec tě zasáhne až do obličeje a voda ti naplní boty.\n\n„Opatrně,“ řekne muž. „Zkusíme to znovu.“ Nevypadá rozzlobeně. Jen ti ukáže, kam máš dát ruce.",
+      "options": [
+        {
+          "text": "Zkusit to znovu",
+          "next": "c4-muz-kameny"
+        }
+      ]
+    },
+    "c4-muz-pomocnik": {
+      "text": "Po dlouhém úsilí dostanete menší kvádry na rampu. Největší kusy ostění však dál vězí v hrdle odtoku. Muž hvízdne na prsty. Zpoza rohu přijde urostlý chlap v železničářské blůze. Beze slova vezme sochor a pomůže vám uvolnit zbytek závalu. Voda v propusti se začne znovu pomalu posouvat a hladina u vašich nohou trochu klesne.\n\nMuž v kabátě si otře čelo. „Dobrá práce. Když jsem byl v tvých letech, zkoušel jsem podobné kameny odtáhnout sám. Třikrát jsem skončil ve vodě.“\n\nChlap se na tebe ani nepodívá a odejde stejně tiše, jako přišel.",
+      "options": [
+        {
+          "text": "Sednout si na lavici u vykládky",
+          "next": "c4-muz-rest"
+        }
+      ]
+    },
+    "c4-muz-rest": {
+      "text": "Sednete si na lavici u vykládky. Muž chvíli mlčí a oddechuje, potom promluví: „Do téhle haly chodím už dlouho. A o tom, že se zajímáš o kanál, vím víc, než si myslíš.“\n\nZvedneš oči od mokrých rukou. Kde se o tobě dozvěděl?\n\n„Chceš se na něco zeptat, než půjdeš domů?“ řekne.",
+      "options": [
+        {
+          "text": "Položit mu jednu otázku",
+          "next": "c4-muz-otazky"
+        },
+        {
+          "text": "Neptat se a odejít",
+          "next": "c4-muz-konec"
+        }
+      ]
+    },
+    "c4-muz-otazky": {
+      "text": "Muž se u dveří zastaví a čeká. Řekl, že se můžeš na něco zeptat. Zajímají tě značky, zdymadla i lidé, kteří tu byli před tebou. Na dlouhé vyptávání však není čas. Kterou z otázek vyslovíš?",
+      "options": [
+        {
+          "text": "„Kdo byl poslední Velký Vont?“",
+          "next": "c4-muz-odp-1"
+        },
+        {
+          "text": "„Otevře nově vypilovaný odznak zámek?“",
+          "next": "c4-muz-odp-2"
+        },
+        {
+          "text": "„Co přesně znamená značka nad dveřmi?“",
+          "next": "c4-muz-odp-3"
+        },
+        {
+          "text": "„Patřil správce zdymadla k Vontům?“",
+          "next": "c4-muz-odp-4"
+        },
+        {
+          "text": "„Kdo měl na starosti plavební řád?“",
+          "next": "c4-muz-odp-5"
+        }
+      ]
+    },
+    "c4-muz-odp-1": {
+      "text": "„Jeho jméno bych ti mohl říct,“ pronese muž zvolna. „Ale teď by ti nic nepovědělo.“\n\nChvíli mlčí a dodá: „Mnohem důležitější je, co po něm ve Stínadlech zůstalo. Po tom se ptej.“\n\nStojí u dveří a víc už neřekne. V tichu mezi vámi občas kápne voda ze stropu. Jeho jméno tedy stále neznáš; víš jen, že muž v kabátě o posledním Velkém Vontovi něco ví.",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c4-muz-konec"
+        }
+      ]
+    },
+    "c4-muz-odp-2": {
+      "text": "„Odznak nikoho nesoudí,“ odpoví muž. „To lidé se budou ptát, čí odznak má co otevřít.“\n\nZadívá se do chodby. „Zámek má dvě západky. Jedna je stavěná na starý odznak; druhou lze odjistit i nově vypilovaným. K zámku se ale musíš nejdřív dostat a přesvědčit ostatní, že ti mohou věřit. Bez toho je odznak jen kus plechu.“\n\nPochopíš, že spor o odznaky nebude jen otázkou toho, který kus kovu pasuje do zámku.",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c4-muz-konec"
+        }
+      ]
+    },
+    "c4-muz-odp-3": {
+      "text": "Muž pohlédne na modrou značku nad dveřmi.\n\n„Ukazuje dvě věci: směr, odkud přitéká čistá říční voda, a cestu pro ty, kdo znají staré vontské značky. Ta vlnovka a ostrý zlom tam nejsou náhodou.“\n\n„Naučil jsem se je číst v Podstínadlí,“ dodá. „Trvalo mi to roky. Kdo se v nich vyzná, má v podzemí podle čeho hledat cestu zpátky.“",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c4-muz-konec"
+        }
+      ]
+    },
+    "c4-muz-odp-4": {
+      "text": "„Správce zdymadla pocházel ze Stínadel,“ řekne muž. „V mládí obsluhoval stavidla a znal je lépe než kdokoli jiný.“\n\n„Věděl, jak pomalu napustit komoru a co udělá tlak vody s vraty. Když plavba skončila, stavidla zamkl. O tom, jak se otevírají, už s cizími nemluvil.“\n\nNa otázku, jestli nosil vontský odznak, ti muž neodpověděl. Je však zřejmé, že si správce váží.",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c4-muz-konec"
+        }
+      ]
+    },
+    "c4-muz-odp-5": {
+      "text": "„Měl ho na starosti člověk, který znal cestu od řeky až po splav za Stínadly,“ řekne muž. „Poslouchat ho začali až ve chvíli, kdy se po velké vodě dostala voda do sklepů.“\n\nPodívá se k propusti, kterou jste právě uvolnili. „Takový řád není jen seznam příkazů. Někdo musí vědět, kudy voda prochází a co se stane, když se o cestu nikdo nestará.“\n\nJméno ti neřekl, ale jeho slova si zapamatuješ.",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c4-muz-konec"
+        }
+      ]
+    },
+    "c4-muz-konec": {
+      "text": "Muž vstane z lavice, nepatrně kulhá, a zamíří ke dveřím. Obrátí plechový hrnek na lavici dnem vzhůru a beze slova zmizí za rohem dřív, než se rozhodneš, jestli se s ním chceš ještě rozloučit.\n\nNa zídce u vstupu si všimneš čerstvě vyryté značky: obrácený háček s křížkem. Připomíná staré stínadelské značky pro bezpečný průchod. Kdo ji tu vyryl?\n\nKdybys ho zastavil a zeptal se podruhé, uslyšel bys jen: „Jednou jsem řekl, co jsem věděl.“",
+      "options": [
+        {
+          "text": "Vrátit se do doku",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-horni-1": {
+      "text": "Za otevřenými vraty se koryto rozšiřuje. Stěny z mohutných tesaných kvádrů jsou starší než zdivo komory. Podél břehu stojí v pravidelných rozestupech dřevěné kůly, k nimž se kdysi vyvazovaly nákladní šífy. U kraje téměř nehybné hladiny uvízlo vrbové listí. Hodinky ukazují poledne.\n\nHladina se tu sotva hýbe, ale list u břehu se po chvíli nepatrně posune: kanál protéká.",
+      "options": [
+        {
+          "text": "Prohlédnout dřevěné kůly",
+          "next": "c4-horni-kuly"
+        },
+        {
+          "text": "Posvítit na pravou stěnu",
+          "next": "c4-horni-znacky"
+        },
+        {
+          "text": "Zvednout hrst písku ze dna",
+          "next": "c4-horni-pisek"
+        },
+        {
+          "text": "Jít dál proti proudu",
+          "next": "c4-horni-propust"
+        },
+        {
+          "text": "Vrátit se k vratům",
+          "next": "c4-zd-otevreno"
+        }
+      ]
+    },
+    "c4-horni-kuly": {
+      "text": "Dřevěné kůly jsou silné jako stehno dospělého člověka, zčernalé, uvnitř trouchnivé. Na jednom je vrubem vyříznuté číslo: 7. Na dalším 8. Pak další. Pramice tu kdysi stály v řadě a čekaly, až na ně přijde řada v komoře.\n\nNa konci řady stojí kůl bez čísla. Zřejmě se zlomil, nebo se číslo vymazalo.",
+      "options": [
+        {
+          "text": "Vrátit se na břeh",
+          "next": "c4-horni-1"
+        }
+      ]
+    },
+    "c4-horni-znacky": {
+      "text": "Na pravé stěně, ve výšce očí, vidíš v kuželu světla staré křídové značky. Táhnou se po stěně za ohyb. Jsou vybledlé, dávno otřené vlhkem, ale stále čitelné: šipky, vlnovky s ostrým zlomem.\n\nPodobají se té, kterou jsi našel ve střední větvi Cechovní síně. Nevíš, jestli je to tatáž ruka. Víš jen, že tudy někdo chodil dřív než ty a nezapomněl se vrátit.",
+      "options": [
+        {
+          "text": "Vrátit se na břeh",
+          "next": "c4-horni-1"
+        }
+      ]
+    },
+    "c4-horni-pisek": {
+      "text": "Na dně leží světlý říční písek a bílý úlomek sladkovodní škeble. To není smetí ze stínadelských ulic. Tyhle stopy sem přinesla voda od velké řeky, která kanál stále napájí.\n\nZvedneš úlomek škeble a zase ho položíš. Voda ho tam nechala. Ty ne.",
+      "options": [
+        {
+          "text": "Vrátit se na břeh",
+          "next": "c4-horni-1"
+        }
+      ]
+    },
+    "c4-horni-propust": {
+      "text": "Po dvaceti metrech se koryto zužuje, strop klesá a před tebou se zdvihne kamenný oblouk. Voda mu sahá až ke klenbě. Žádný vzduch, žádná mezera. Posvítíš do hloubky, kde se světlo ztrácí v zelenavé tmě.\n\nZnáš tenhle oblouk. Viděl jsi ho z druhé strany, v hlavní větvi za Cechovní síní, kde jsi se otočil. Jenže tehdy jsi viděl jen jedno jeho ústí. Teď stojíš u druhého.",
+      "options": [
+        {
+          "text": "Porovnat to s mapou",
+          "next": "c4-horni-mereni"
+        },
+        {
+          "text": "Vrátit se na břeh",
+          "next": "c4-horni-1"
+        }
+      ]
+    },
+    "c4-horni-mereni": {
+      "text": "Rozložíš mapu na vlhký kámen. Vytáhneš tužku a začneš počítat. Z druhé strany jsi propust zakreslil přesně: polohu oblouku, počet kroků od posledního stupadla. Tady jsi vstoupil z druhé strany: kroky od vrat, ohyb koryta. Čáry se po chvíli potkají v jediném bodě.\n\nDvě strany se míjejí na necelých dvacet kroků. Je to jedna a ta samá propust. Zatopená od jedné klenby ke druhé. Projít se nedá, ale teď víš, jak je dlouhá.\n\nTohle žádná jiná mapa neukáže. Je jen tvoje.",
+      "options": [
+        {
+          "text": "Sbalit mapu a vrátit se",
+          "next": "c4-horni-zpet"
+        }
+      ]
+    },
+    "c4-horni-zpet": {
+      "text": "Vracíš se zdymadlem zpátky do doku, kolem pultu, kolem lávky, kolem komory, která dnes poprvé za mnoho let měla ve vratech živou vodu. Hodinky ukazují jedno odpoledne a ty cítíš únavu, která není špatná.\n\nVrata zůstávají otevřená. Až se sem dostane někdo jiný, najde otevřeno.",
+      "options": [
+        {
+          "text": "Vrátit se do doku",
+          "next": "c4-dok-1"
+        }
+      ]
+    },
+    "c4-cesta-domu": {
+      "text": "Stojíš u spodního konce železného žebříku. Nahoře svítí slunce, odpoledne je dlouhé. Hodinky ukazují, že jestli chceš být doma před večeří, je čas vyrazit.\n\nMapa v tašce hřeje.",
+      "options": [
+        {
+          "text": "Vylézt nahoru a jít domů",
+          "next": "c4-zaver",
+          "showAfterAny": [
+            "c4-horni-propust"
+          ]
+        },
+        {
+          "text": "Ještě se vrátit a podívat se, co je za vraty",
+          "next": "c4-dok-1",
+          "hideAfterAny": [
+            "c4-horni-propust"
+          ]
+        }
+      ]
+    },
+    "c4-zaver": {
+      "text": "Doma, v nedělním tichu, rozložíš sešit. Vedle něj hodinky, které zítra vrátíš. Lukáš se dnes večer vrací z cesty.\n\nZakreslíš všechno, co dnes přibylo: dok, zdymadlo, lávku, bazén, kůly, značky. A propust na konci. Čára, která tam končí, je zase ostrá, ale tentokrát z obou stran. Necelých dvacet kroků.\n\nCo zakreslíš do toho prázdného místa?",
+      "options": [
+        {
+          "text": "Nechat to prázdné a označit: neprůchodné",
+          "next": "c4-zaver-jiste"
+        },
+        {
+          "text": "Zakreslit čárkovaně, co je pod vodou",
+          "next": "c4-zaver-odhad"
+        }
+      ]
+    },
+    "c4-zaver-jiste": {
+      "text": "Čára vede od Bodu 5 k Bodu 6 a uprostřed je přerušená. Nad ní napíšeš: NEPRŮCHODNÉ, ASI DVACET KROKŮ. Nic víc. Co bylo vidět, je zakresleno. Co se jen hádalo, chybí.\n\nMapa je poctivá. Víš, kudy voda teče od Bodu 7 až k Bodu 6, víš, jak se otevírá dolní zdymadlo, a víš, že mezi Bodem 5 a Bodem 6 leží jediná zatopená propust. Spojit se to dá jen na papíře.\n\nZítra ve škole vrátíš Lukášovi hodinky. A řekneš mu, že dnes jsi nebyl sám: že ti bylo, jako by seděl vedle tebe.",
+      "options": [
+        {
+          "text": "Zavřít sešit a jít spát",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c4-zaver-odhad": {
+      "text": "Přes propust nakreslíš čárkovanou čáru, kudy by se asi dalo plout: rovně, skrz klenbu, k Bodu 5. Do rohu připíšeš: ODHAD. Je to zvláštní. Čára, kterou nikdo nikdy neviděl, ti připadá skoro pravdivější než ostatní.\n\nOdložíš tužku. Zítra Lukášovi vrátíš hodinky a ukážeš mu mapu. Bude chtít vědět všechno a ty mu to povíš.",
+      "options": [
+        {
+          "text": "Zavřít sešit a jít spát",
+          "next": "rozcestnik"
+        }
+      ]
+    }
+  }
+}

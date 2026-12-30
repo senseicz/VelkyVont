@@ -1,0 +1,1068 @@
+{
+  "nodes": {
+    "c2-uvod": {
+      "text": "Po poslední hodině se Lukáš zastaví u šaten. „Zítra z dějepisu píšeme test,“ povzdechne si. „Dneska se budu učit, jinak je ze mě mrtvý.“ Přikývneš. Nechceš ho do ničeho tahat, a stejně jsi dnes chtěl jít sám.\n\nDvůr Sedmi klik leží ve vedlejších uličkách za Ostružnickým dvorem. Znáš ho zevnitř, odspoda: z vody, ze šesti žulových schodů a z dřevěných vrátek, kudy tě vyvedla Ema. Dnes tam půjdeš po svých, bránou z ulice. A pak znovu dolů, tentokrát po proudu.\n\nV tašce ti při každém kroku něco cinkne: svítilna, provaz, křída. Do večera je dost světla, ale ne nekonečně.",
+      "options": [
+        {
+          "text": "Jít k bráně Dvora Sedmi klik",
+          "next": "c2-brana"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-uvod-znovu": {
+      "text": "Ulice Sedmi klik je sotva dost široká pro dva lidi vedle sebe. Domy se nad ní naklánějí, jako by si šeptaly tajemství. Lukáš se pořád učí. Dnes ti zamával jen z okna třídy, v ruce tlustou učebnici.\n\nCestu znáš. Nemusíš nikoho ptát ani nic zkoušet. Brána se otevře tak, jak ses to naučil, a za ní je dvůr.",
+      "options": [
+        {
+          "text": "Projít bránou do dvora",
+          "next": "c2-dvur"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-brana": {
+      "text": "Brána Dvora Sedmi klik je z dubových prken, černých stářím, a každá ze sedmi klik je jiná. Železný kruh. Mosazná páka. Dřevěná koule. Koňská hlava. Had stočený do spirály. Klika ve tvaru klíče. A skleněná, zakalená jako kus ledu.\n\nEma ti říkala, že je do deseti odemčená. Jenže tohle nejsou vrátka, kterým stačí zatlačit. Chvíli stojíš a nevíš, kterou z těch klik mají obyvatelé doopravdy rádi.\n\nZa bránou někdo zarachotí kbelíkem o dlažbu.",
+      "options": [
+        {
+          "text": "Prohlédnout si kliky pozorně",
+          "next": "c2-brana-pozorovani"
+        },
+        {
+          "text": "Zkoušet kliky jednu po druhé",
+          "next": "c2-brana-poplach"
+        },
+        {
+          "text": "Zavolat Emu k zamřížovanému oknu",
+          "next": "c2-brana-ema"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-brana-pozorovani": {
+      "text": "Ustoupíš o krok a díváš se. Železný kruh je zrezlý a pavouk mu utkal síť mezi očima. Na mosazné páce leží prach. Koňská hlava je ohlazená jen na jednom uchu a nikdo ji nepoužívá. Skleněná klika je rozbitá a slepená.\n\nŽádná není lesklá. Zato dole vpravo, kde se dvě prkna míjejí, zeje úzká škvíra a její okraje jsou ohlazené, jako by tudy prostrčily prsty stovky dětí. Nahmatáš uvnitř studenou západku. Zatlačíš. Brána tiše povolí.\n\nSedm klik je klam. Kdo tu bydlí, ví to. Teď to víš taky.",
+      "options": [
+        {
+          "text": "Vstoupit do dvora",
+          "next": "c2-dvur"
+        }
+      ]
+    },
+    "c2-brana-poplach": {
+      "text": "Zatáhneš za železný kruh. Nic. Mosazná páka. Nic. Koule, koňská hlava, had: pokaždé jen zaskřípe zámek a brána jako by se ti smála. Klíč a sklo zkusíš naposled.\n\nRachot se rozlehne po celé uličce. Nad tebou se otevře okno a v něm se objeví domovnice s koštětem v ruce. „Kdo tu rachotí?! Já vás znám, vy kluci, co si hrajete na cizí bráně!“\n\nKoště se zvedá do výšky tvých ramen.",
+      "options": [
+        {
+          "text": "Zavolat k oknu, kde bydlí Ema",
+          "next": "c2-brana-ema"
+        },
+        {
+          "text": "Zmizet za roh",
+          "next": "c2-ustup-domov"
+        }
+      ]
+    },
+    "c2-brana-ema": {
+      "text": "„Špunt!“ houkneš ke zamřížovanému oknu v přízemí. Ema vyklouzne ven dřív, než stihne domovnice zavřít okno. „To je můj známý,“ řekne klidně. „Nosil mi uhlí.“ Domovnice zavrčí a okno se zavře.\n\nEma ti otevře bránu tím, že šikovně kopne do spodního prkna na správném místě. „Ta brána si pamatuje jen ty, kdo tu bydlí,“ ušklíbne se. „Kliky jsou na parádu. Stačí vědět, kde sáhnout.“\n\nPak popadne kbelík a je zase u pumpy, jako by se nic nestalo.",
+      "options": [
+        {
+          "text": "Vstoupit do dvora",
+          "next": "c2-dvur"
+        }
+      ]
+    },
+    "c2-dvur": {
+      "text": "Dvůr Sedmi klik je sevřený sklady a vysokými pavlačovými domy, takže světlo sem dopadá jen na dlažbu jako na dno studny. Uprostřed stojí železná pumpa s mokrým betonovým obrubníkem. Ema se právě opírá o její páku a plní plechový kbelík.\n\nDo dvora vedou tři cesty a ze dvora tři další: nahoru po dřevěných schodech na pavlač, dolů do uhelného sklepa a vpravo k dřevěným vrátkům, za nimiž šest žulových schodů sestupuje k vodě. Průjezd na ulici máš za zády.\n\nEma se na tebe nepodívá. Ví ale, že jsi tu.",
+      "options": [
+        {
+          "text": "Promluvit s Emou",
+          "next": "c2-ema"
+        },
+        {
+          "text": "Vyjít po schodech na pavlač",
+          "next": "c2-pavlac"
+        },
+        {
+          "text": "Sejít do uhelného sklepa",
+          "next": "c2-sklep"
+        },
+        {
+          "text": "Jít k Staré náplavce",
+          "next": "c2-naplavka"
+        },
+        {
+          "text": "Vydat se průjezdem k Barvířskému náměstíčku",
+          "next": "c2-nam",
+          "showAfterAny": [
+            "c2-ema-namesti"
+          ]
+        },
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-ema": {
+      "text": "Ema pumpuje dál a mluví, aniž by zvedla oči. „Zase ses vrátil. Co dneska hledáš?“ Ušklíbne se, jako by to myslela vtipně i vážně zároveň. „Ptej se.“\n\nU jejích nohou stojí tři plné kbelíky a kolem pumpy je mokrá dlažba. Ema na ni odjakživa došlápne tak, aby si nezmáčela boty.",
+      "options": [
+        {
+          "text": "Zeptat se, jestli se tu nevypráví nějaké staré příběhy",
+          "next": "c2-ema-hlavolam"
+        },
+        {
+          "text": "Zeptat se, kdo tu bydlí",
+          "next": "c2-ema-sousedi"
+        },
+        {
+          "text": "Zeptat se na Barvířské náměstíčko",
+          "next": "c2-ema-namesti"
+        },
+        {
+          "text": "Jít dál",
+          "next": "c2-dvur"
+        }
+      ]
+    },
+    "c2-ema-hlavolam": {
+      "text": "„Prý tu kdysi byl hlavolam,“ řekne Ema a konečně se na tebe podívá. „Z mosazi, taková krabička, co se vejde do dlaně. Tři posuvníky, a když je dáš do správného pořadí, otevře se a uvnitř je papírek.“\n\n„A co na něm bylo?“\n\n„To neví nikdo. Ten, kdo ho měl, se kvůli němu pohádal s nejlepším kamarádem. A od té doby jsou tu dvě party, co spolu nemluví.“ Pokrčí rameny. „Víš, jak to s pověstmi je. V každém dvoře jedna. A nikdo ten hlavolam nikdy neviděl.“",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c2-ema"
+        }
+      ]
+    },
+    "c2-ema-sousedi": {
+      "text": "Ema zvedne kbelík a počítá na prstech. „Domovnice, paní Kubátová. Ta má koště a rozhoduje, kdo smí do dvora. Hodinář v přízemí vpravo, ten nikdy nevyleze, ale všechno slyší. A paní Vlčková s kozou, ta spí po obědě a potom zase ne.“\n\n„A v prádelně?“\n\n„Tam se po obědě nechoď,“ řekne okamžitě. „Páry, kotle, prádelnice. Kdo se tam toulá, toho zahrnou pytlem špinavého prádla a pošlou domů. Ale když se rozjedou, dají se pár kroků proklouznout, když máš štěstí.“ Mrkne. „Já ti nic neřekla.“",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c2-ema"
+        }
+      ]
+    },
+    "c2-ema-namesti": {
+      "text": "„Barvířské náměstíčko?“ Ema se zasměje. „Je menší než tvůj pokoj. Křivá lucerna, zazděná výloha a studna, ze které se nečerpá.“ Pak ztiší hlas. „Ale kdo se u ní postaví, slyší všechno najednou. Všechno, co se pod zemí děje. A u poklopu je to nejlepší.“\n\n„U poklopu?“\n\n„Vedle studny. Nikdo ho zvenku neotevřel. Nejde to.“ Zamyslí se. „Jestli tam chceš, jdi radši jindy než dneska. Je to kus cesty a na náměstíčku se rychle stmívá.“",
+      "options": [
+        {
+          "text": "Poděkovat",
+          "next": "c2-ema"
+        }
+      ]
+    },
+    "c2-pavlac": {
+      "text": "Dřevěné schody pod tebou vrzají. Pavlač se táhne podél celého domu a mezi okny visí prádlo jako vlajky z cizí země. Hluboko pod tebou je Ema u pumpy, shora malá jako špunt.\n\nStřechy prádelny, komíny a kus nebe. Z pavlače se dá dohlédnout až k věži kostela v Podzvoničním. A mezi dvěma okny, kde bys to nečekal, visí dlouhý provaz s kladkou a malým košíkem na konci.",
+      "options": [
+        {
+          "text": "Podívat se do košíku",
+          "next": "c2-posta"
+        },
+        {
+          "text": "Sejít zpět do dvora",
+          "next": "c2-dvur"
+        }
+      ]
+    },
+    "c2-posta": {
+      "text": "V košíku leží svinutý papírek a dva úlomky křídy. Papírek je plný čar: šipky, kroužky, tři svislé čárky. Poznáš první stupeň křídových značek, o kterých se vypráví. „Pozor, dospělý“ a „Sejdeme se u pumpy“ jsou jasné. Zbytek ti zůstane skryt.\n\nProvázková pošta. Děti si mezi pavlačemi posílají vzkazy, aby se nemusely scházet. Kdo ji najde, ví, že to není jeho tajemství.\n\nVrátíš papírek přesně tak, jak byl. Nic tu není tvoje.",
+      "options": [
+        {
+          "text": "Vrátit košík na místo a jít zpět",
+          "next": "c2-pavlac"
+        }
+      ]
+    },
+    "c2-sklep": {
+      "text": "Uhelný sklep voní kamenným prachem a zatuchlinou. Schody jsou nízké a hrbolaté a svítilna drží světelný kužel těsně u tvých nohou. Po stranách leží hromady mouru, v koutě zrezavělá lopata.\n\nU zadní zdi je řada sedmi hřebíků a na každém visí klíč. Podlaha je tu vyšlapaná stopou, kudy se dřív vozily kbelíky. A zadním schodištěm se dá dojít až k vodě, aniž bys musel přes dvůr.",
+      "options": [
+        {
+          "text": "Prohlédnout klíče na hřebících",
+          "next": "c2-sklep-klice"
+        },
+        {
+          "text": "Zadním schodištěm k Staré náplavce",
+          "next": "c2-naplavka"
+        },
+        {
+          "text": "Vrátit se do dvora",
+          "next": "c2-dvur"
+        }
+      ]
+    },
+    "c2-sklep-klice": {
+      "text": "Sedm klíčů, sedm hřebíků. Každý má na uchu přivázaný štítek s číslem: 3, 7, 12, 14, 21 a dva bez čísla. Pod nimi je na zdi křídou napsáno: KDO BERE, NECHÁ JINÝ.\n\nZkusíš si jeden vzít do ruky. Je studený a hladký, vyleštěný dlaněmi. Neodpovídá žádné klice na bráně, kterou jsi viděl. Kdo ví, co otevírá.\n\nPověsíš ho zpátky přesně tam, odkud je. Kdyby tu někdo nechal jiný, věděl by, že jsi tu byl.",
+      "options": [
+        {
+          "text": "Vrátit se ke schodům",
+          "next": "c2-sklep"
+        }
+      ]
+    },
+    "c2-naplavka": {
+      "text": "Dřevěná vrátka se tiše otevřou. Před tebou šest žulových schodů mizí v tmavé vodě. Je to tentýž přístav, kam jsi dopadl z druhé strany, jen teď stojíš nahoře.\n\nU posledního schodu se na hladině nehybně pohupuje korkový špunt. Ema ho tu nejspíš nechala jako značku. Uvazovací kruh na zdi je pořád studený. Z vody k tobě stoupá chlad a drobná smítka plují pomalu, sotva znatelně, doprava. Po proudu.",
+      "options": [
+        {
+          "text": "Sejít po schodech a vydat se po proudu",
+          "next": "c2-pod-1",
+          "requires": [
+            "lampa",
+            "provaz",
+            "kreda"
+          ]
+        },
+        {
+          "text": "Jít po vlastních značkách rovnou k síni",
+          "next": "c2-sin-1",
+          "showAfterAny": [
+            "c2-pod-znacka"
+          ]
+        },
+        {
+          "text": "Vrátit se do dvora",
+          "next": "c2-dvur"
+        }
+      ]
+    },
+    "c2-nam": {
+      "text": "Barvířské náměstíčko je opravdu menší než pokoj. Je tu křivá plynová lucerna nakloněná na jednu stranu, zazděná výloha s vybledlým nápisem a kamenná studna, ze které se už léta nečerpá. Domy kolem se k sobě tisknou tak těsně, že na dlažbu dopadá jen čtverec nebe.\n\nJe čtyři odpoledne. Nikdo tu není. Jen z hlubin studny stoupá chlad.\n\nKdo tu stojí, cítí, že se pod ním něco pohybuje.",
+      "options": [
+        {
+          "text": "Zavřít oči a poslouchat u studny",
+          "next": "c2-nam-slyseni"
+        },
+        {
+          "text": "Prohlédnout zazděnou výlohu",
+          "next": "c2-nam-vyloha"
+        },
+        {
+          "text": "Prohlédnout poklop vedle studny",
+          "next": "c2-nam-poklop"
+        },
+        {
+          "text": "Počkat, až se setmí",
+          "next": "c2-nam-lampar"
+        },
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-nam-slyseni": {
+      "text": "Opřeš se o okraj studny a zavřeš oči. Nejdřív není slyšet nic. Pak ucho zachytí, co se děje pod zemí.\n\nVlevo kape voda, nepravidelně, jako by se někde otevřelo a zavřelo víčko. Uprostřed je jemný, rovnoměrný šum, skoro jako dech. A vpravo se ozve dutý, hluboký tón, jako když někdo foukne do prázdné lahve.\n\nZapíšeš si to do sešitu: kapání vlevo, dech uprostřed, dutý tón vpravo. Zatím ti to nic neříká.",
+      "options": [
+        {
+          "text": "Vrátit se na náměstíčko",
+          "next": "c2-nam"
+        }
+      ]
+    },
+    "c2-nam-vyloha": {
+      "text": "Zazděná výloha kdysi patřila nějakému obchodu. Ve zdi zbyl jen oblouk s vyřezávanou římsou a nad ním vybledlý znak: ruka, z jejíhož prstu padá kapka. Pod ním číslice, které jsi předtím nezahlédl.\n\nCihly, kterými je výloha zazděná, jsou na jednom místě pokryté slabou, pozdější šmouhou. Přiložíš k ní prst. Kříž. Staré, vybledlé křížové znamení, které ti připomíná něco z vyprávění o Vontech.\n\nRuka s kapkou. Barvíři. Někdo tu žil, kdo pracoval s vodou.",
+      "options": [
+        {
+          "text": "Vrátit se na náměstíčko",
+          "next": "c2-nam"
+        }
+      ]
+    },
+    "c2-nam-poklop": {
+      "text": "Vedle studny je v dlažbě zapuštěný litinový poklop. Je zrezlý, ale dosedá do rámu přesně, bez škvíry. Hledáš háček, páčidlo, cokoli. Nic. Západka je zespodu.\n\nZapřeš se do něj nohou a zatlačíš. Ani se nehne. Nikdo ho zvenku neotevřel, řekla Ema. Má pravdu.\n\nPod poklopem se tedy někde musí dát vylézt z druhé strany. Zakreslíš si jeho polohu do mapy.",
+      "options": [
+        {
+          "text": "Vrátit se na náměstíčko",
+          "next": "c2-nam"
+        }
+      ]
+    },
+    "c2-nam-lampar": {
+      "text": "Šeří se. Zpoza rohu přichází vysoký stařík s dlouhou kovovou tyčí a malou svítilnou. Beze spěchu zvedne ruku a plynová lucerna na náměstíčku se rozsvítí žlutým, divným světlem.\n\n„Studna,“ řekne a kývne k hloubce. „Když jsem byl kluk, chodili sem kluci poslouchat. Říkali, že tu slyší všechny cesty ve Stínadlech. Potom to přestali dělat. Škoda.“ Podívá se na tebe. „Ty jsi nějaký zvědavý.“\n\n„Jen se dívám,“ řekneš.\n\n„To je nejlepší důvod.“ Uzamkne dvířka lucerny a odejde. Je čas jít domů.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-pod-1": {
+      "text": "Po šesti schodech jsi dole. Kanál se tu rozšiřuje do klenuté chodby, mnohem širší než u Cizího dvora. Strop je z tmavých cihel a na stěnách jsou bělavé stopy po vysychající vodě. Smítka na hladině nejdou proti proudu, ale s tebou.\n\nPo pravé straně se ve zdi táhne kamenná římsa, úzká a suchá. Doprostřed koryta je položená zprohýbaná dřevěná lávka, mnohem rychlejší, ale prkna vypadají mokrá a kluzká.\n\nNad hlavou slyšíš tlumené, pravidelné vrzání. Pumpa ve Dvoře Sedmi klik.",
+      "options": [
+        {
+          "text": "Vydat se po tiché římse",
+          "next": "c2-pod-rimsa"
+        },
+        {
+          "text": "Vyzkoušet lávku",
+          "next": "c2-pod-lavka"
+        },
+        {
+          "text": "Vrátit se po schodech",
+          "next": "c2-naplavka"
+        }
+      ]
+    },
+    "c2-pod-rimsa": {
+      "text": "Římsa je užší než dlaň, ale suchá. Jdeš pomalu a držíš se stěny. Nad hlavou se ve stropě otevírají kulaté světlíky s mřížemi a skrz ně slyšíš život Stínadel: vrzání pumpy, dřeváky na pavlači, někdo volá jméno. Kdybys nahlas zakašlal, uslyšela by tě půlka domu.\n\nTicho je tu dobrý společník. Z kamenů se na tebe naklání vlhký mech. Za chvíli budeš mít za sebou první úsek. Nebo ho můžeš označit, aby ses vyznal na cestě zpátky.",
+      "options": [
+        {
+          "text": "Označit cestu křídou",
+          "next": "c2-pod-znacka"
+        },
+        {
+          "text": "Jít dál bez značky",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-pod-znacka": {
+      "text": "Vytáhneš modrou křídu a na vlhký kámen nakreslíš znak, který sis vymyslel: kroužek se dvěma čárkami a ostrým zlomem. Ve světle svítilny září jako malé okno.\n\nAž se budeš vracet, bude tu tahle značka. A dokud se k ní nedostaneš, můžeš být klidný: nejsi tu bez stopy.\n\nSchováš křídu do tašky a jdeš dál. Hladina se u tvých nohou téměř nehýbe.",
+      "options": [
+        {
+          "text": "Pokračovat dál",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-pod-lavka": {
+      "text": "Lávka zavrže už pod prvním krokem. Prkna jsou nasáklá, obrostlá plísní a mezi nimi blýskne tmavá hladina. Rychle bys byl na druhé straně, ale každé šlápnutí zní pod klenbou jako výstřel.\n\nOzvěna se roznáší kolem tebe, klenba nad hlavou šeptá tvé kroky zpátky. V půlce se prkno pod tebou zhoupne.",
+      "options": [
+        {
+          "text": "Přejít po lávce až na druhý konec",
+          "next": "c2-pod-2",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: unese tě lávka?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c2-pod-lavka-pad"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c2-pod-2",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Vrátit se na začátek",
+          "next": "c2-pod-1"
+        }
+      ]
+    },
+    "c2-pod-lavka-pad": {
+      "text": "Prkno povolí. Noha ti zajede do ledové vody až po koleno a druhá ztratí oporu. Zachytíš se zábradlí, které se zatřese, ale drží. Vyškrábeš se zpátky na lávku, promočený a třesoucí se zimou.\n\nVoda z tebe crčí a rozlehne se pod klenbou tak hlasitě, že se musíš zastavit a poslouchat. Nad hlavou nic. Nikdo tě neslyšel.\n\nBoty máš plné vody. Dál by to šlo, ale lepší je změnit cestu. Nebo odejít.",
+      "options": [
+        {
+          "text": "Zkusit tichou římsu",
+          "next": "c2-pod-rimsa"
+        },
+        {
+          "text": "Vrátit se domů",
+          "next": "c2-ustup-mokry"
+        }
+      ]
+    },
+    "c2-pod-2": {
+      "text": "Římsa se rozšiřuje a ústí do prostornějšího úseku. Z levé stěny sem teče teplý pramínek vody, který se leskne mýdlovou pěnou. Voní lehce louhem. Prádelna musí být kousek nad tebou.\n\nDál po proudu pokračuje hlavní koryto směrem k temné klenbě, odkud vane svěží chlad. Na jedné ze stěn si všimneš modrého, vybledlého pruhu, jako by z ní kdysi sklouzla barva.",
+      "options": [
+        {
+          "text": "Pokračovat korytem",
+          "next": "c2-sin-1"
+        },
+        {
+          "text": "Jít za teplým pramínkem",
+          "next": "c2-pral-1"
+        },
+        {
+          "text": "Vydat se za barevným pruhem",
+          "next": "c2-stola-1",
+          "showAfterAny": [
+            "c2-nam-vyloha",
+            "c2-sin-pilire"
+          ]
+        }
+      ]
+    },
+    "c2-pral-1": {
+      "text": "Teplá voda ti omývá boty. Mýdlová pěna se drží kamene jako sněhové vločky. Kanál se tu zužuje do malé klenby, v níž stojí rezavá mříž. Za ní je vidět ostré žluté světlo a slyšet šplouchání, bubnování, ženské hlasy.\n\nVzduch je vlhký a těžký. Na kůži se ti usazuje vodní pára. Jen několik kroků odtud pracují lidé, kteří o tobě nemají tušení.\n\nMříž se dá nadzvednout.",
+      "options": [
+        {
+          "text": "Nahlédnout mřížkou",
+          "next": "c2-pral-2"
+        },
+        {
+          "text": "Vrátit se k hlavnímu korytu",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-pral-2": {
+      "text": "Mříž je nízko nad dlažbou a za ní je velká prádelní jímka. Vidíš železné kotle, ze kterých stoupá pára, dlouhé stoly s hromadami prádla a dvě ženy v kožených zástěrách. Jedna se směje, druhá ostře křičí na třetí, kterou nevidíš.\n\nZa jímkou jsou dveře a za nimi úzké kamenné schodiště vedoucí dolů. Proklouznout se dá, ale musel bys projít deset kroků před očima prádelnic.\n\nZkusit to, nebo se vrátit?",
+      "options": [
+        {
+          "text": "Proklouznout kolem kotlů ke schodišti",
+          "next": "c2-pral-ok",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: nikdo si tě nevšimne?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c2-pral-chycen"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c2-pral-ok",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Nechat to být",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-pral-ok": {
+      "text": "Skrčíš se za vozíkem s prádlem a pomalu se plížíš. Pára tě kryje. Jedna z žen se otočí, ale zrovna se hádá. Za zády slyšíš, jak se někdo zasměje.\n\nDveře za jímkou se otevřou tiše. Pár schodů dolů a ocitneš se v malém sklepě. Už neslyšíš prádelnu. Jen dutou tmu a svůj dech.\n\nNa zdi visí něco, co rozeznáš až po chvíli.",
+      "options": [
+        {
+          "text": "Posvítit si na zeď",
+          "next": "c2-pral-klubovna"
+        },
+        {
+          "text": "Vrátit se k vodě",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-pral-chycen": {
+      "text": "Kolečka vozíku zachrastí. Prádelnice se otočí, ostře, jako by měla oči na zádech. „Hele! Kluk!“ Zahlédne tě, jak se krčíš za stolem.\n\nSprška vody, mokrá zástěra a pár ostrých slov. Chytí tě za rameno a vyvede ven dveřmi na dvůr. „Tady nejsou hračky, hochu! Vypadni! A kdybych tě tu zase viděla, řeknu to tvé matce!“\n\nDveře za tebou zabouchnou. Dnes se do podzemí nepodíváš.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "c2-ustup-domov"
+        }
+      ]
+    },
+    "c2-pral-klubovna": {
+      "text": "Sklep je malý, s nízkým stropem. Uprostřed stojí stolek z beden, na něm cínový hrnek a nedohořelá svíčka v hrdle lahve. Kolem stolu tři sedátka z pařezů. Na zdi je připevněna velká dětská mapa, nakreslená tužkou a pastelkami: Stínadla rozdělená na čtvrti a každý se jménem. Provaznická. Kotly. Ztracená ulička. A uprostřed bílé místo, kde stojí jediné slovo: KLUBOVNA.\n\nNěkdo sem chodil dlouho. Potom přestal.\n\nNa zdi vedle mapy je křídou napsané pravidlo: KDO PROZRADÍ ÚKRYT, ZRADIL NÁS VŠECHNY.",
+      "options": [
+        {
+          "text": "Nic nezměnit a odejít",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-lampa": {
+      "text": "Světlo svítilny zeslábne. Kužel, který ještě před chvílí osvětloval stěnu, se zmenšuje na místo před botami. Ruka ti cukne.\n\nTma se přibližuje pomalu a velmi jistě. Baterie dochází. Nikdy nedojde ve chvíli, kdy by se to hodilo.\n\nMáš náhradní baterii. Můžeš ji použít hned. Nebo pokračovat po hmatu a spoléhat se na křídu.",
+      "options": [
+        {
+          "text": "Vyměnit baterii a pokračovat",
+          "next": "c2-stoka-2",
+          "requires": [
+            "baterie"
+          ],
+          "remove": [
+            "baterie"
+          ]
+        },
+        {
+          "text": "Pokračovat po hmatu a značit křídou",
+          "next": "c2-stoka-2",
+          "requires": [
+            "kreda"
+          ]
+        },
+        {
+          "text": "Vrátit se, dokud svítilna ještě něco ukazuje",
+          "next": "c2-ustup-pozde"
+        }
+      ]
+    },
+    "c2-zabloudil": {
+      "text": "Vracíš se, ale nic nevypadá tak, jak by mělo. Chodba se větví na místech, kde sis pamatoval jedinou cestu. Klenba je všude stejná, voda stejně tichá. Dvakrát odbočíš doprava, jednou doleva, a když se zastavíš, nevíš, kde je nahoře ani dole.\n\nSvítilna se ti třese v ruce. Říkáš si, že jsi nedělal žádné značky. Že jsi jen šel. A že kdo jde bez značek, ten se nezná vrátit.\n\nPak ucítíš na tváři slabý tah vzduchu a pomalu, krok za krokem, najdeš cestu zpět. Tentokrát označíš každou odbočku. Dlouho ti trvá, než se uklidní srdce.",
+      "options": [
+        {
+          "text": "Vyjít po schodech nahoru",
+          "next": "c2-naplavka"
+        }
+      ]
+    },
+    "c2-stola-1": {
+      "text": "Za barevným pruhem se otevírá úzká štola. Stěny jsou protkané modrými a červenými skvrnami, které přešly do kamene a už z něj nesejdou. Prach pod nohama má barvu zvadlých fialek. Nahoře visí zrezlá mříž, odemčená.\n\nCítíš vůni, kterou jsi nikdy necítil: slabě po rostlinách, po kyselině, po starém plátně. Barvy. Tahle štola patřila lidem, kteří vodu měnili v barvu.\n\nVlevo je otvor do skladu.",
+      "options": [
+        {
+          "text": "Vejít do skladu",
+          "next": "c2-stola-sklad"
+        },
+        {
+          "text": "Vrátit se ke korytu",
+          "next": "c2-pod-2"
+        }
+      ]
+    },
+    "c2-stola-sklad": {
+      "text": "Sklad je suchý. Uprostřed stojí řada sudů, některé pootevřené, plné jemného práškového pigmentu: indigo, mořena, okr. Na dlouhých lavicích leží měřidla a cívky. Nic neteče, nic neprosakuje. Vzduch je klidný a voní.\n\nNa stěně visí zrezlý cedulový štítek: CECH BARVÍŘSKÝ. A pod ním malý znak: ruka s kapkou.\n\nVe výklenku v zadní stěně stojí něco hranatého, přikrytého plachtou.",
+      "options": [
+        {
+          "text": "Odhrnout plachtu",
+          "next": "c2-stola-truhla"
+        },
+        {
+          "text": "Vrátit se do štoly",
+          "next": "c2-stola-1"
+        }
+      ]
+    },
+    "c2-stola-truhla": {
+      "text": "Pod plachtou je truhla z tmavého dřeva, okovaná mosazí. Víko se otvírá snadno. Uvnitř je prázdno, jen suchý prach a malý kovový kroužek s kapkou. Truhla se kdysi plnila cechovními penězi. Nikdo ji už nenaplní.\n\nNa vnitřní straně víka jsou škrábance, čtyři hluboké rýhy vedle sebe, ostré jako od drápů. Kočičí tlapa, řekne ti nějaký hlas. Z jakéhosi vyprávění, na které si nevzpomínáš. Možná to bylo dítě, které si hrálo s hřebíkem.\n\nZavřeš víko, jak bylo.",
+      "options": [
+        {
+          "text": "Vrátit se do skladu",
+          "next": "c2-stola-sklad"
+        }
+      ]
+    },
+    "c2-sin-1": {
+      "text": "Klenba se otevře do velkého kruhového prostoru. Nad hlavou vysoký strop z tesaných žeber, pod nohama kamenná plošina, před tebou tři široká ústí, do kterých voda vtéká a vytéká. Cechovní síň.\n\nNa hladině plave jediný list, vějířovitý, se zářezem uprostřed. Ginkgo. Ve Stínadlech to může být jen jediné místo, ale kdybys ses zeptal, odkud list připlul, neodpoví ti.\n\nPilíře drží klenbu jako stromy. Zleva zapáchá černým kalem, uprostřed je ticho, vpravo cítíš plíseň listí. Všechna tři ramena vypadají stejně: temná, hluboká, tichá.\n\nKteré je to pravé?",
+      "options": [
+        {
+          "text": "Prohlédnout pilíře",
+          "next": "c2-sin-pilire"
+        },
+        {
+          "text": "Posvítit do levého ramene",
+          "next": "c2-sin-pozor-kal"
+        },
+        {
+          "text": "Posvítit do pravého ramene",
+          "next": "c2-sin-pozor-listi"
+        },
+        {
+          "text": "Posvítit do prostředního ramene",
+          "next": "c2-sin-pozor-pisek"
+        },
+        {
+          "text": "Odlomit třísku z trámu a pustit ji na hladinu",
+          "next": "c2-sin-triska"
+        },
+        {
+          "text": "Vydat se levým ramenem",
+          "next": "c2-stoka-1"
+        },
+        {
+          "text": "Vydat se pravým ramenem",
+          "next": "c2-nahon-1"
+        },
+        {
+          "text": "Vydat se prostředním ramenem",
+          "next": "c2-hlavni-1"
+        },
+        {
+          "text": "Vrátit se k náplavce po svých značkách",
+          "next": "c2-naplavka",
+          "showAfterAny": [
+            "c2-pod-znacka"
+          ]
+        },
+        {
+          "text": "Vrátit se k náplavce",
+          "next": "c2-zabloudil",
+          "hideAfterAny": [
+            "c2-pod-znacka"
+          ]
+        }
+      ]
+    },
+    "c2-sin-pilire": {
+      "text": "Pilíře jsou pokryté značkami. Ruka s kapkou se opakuje, v rozích v pořadí barev: modrá, červená, žlutá. Číslice vedle nich jsou vysekané do kamene. Cechovní poplatky? Počty sudů?\n\nVysoko nad hlavou, kam by dospělý bez žebříku nedosáhl, vidíš na jednom pilíři slabě vybledlé křížové znamení. Je zčernalé, jako by ho někdo kdysi vyryl a potom přemaloval. Nevypadá barvířsky. Vypadá cize.\n\nDostat se k němu by znamenalo lézt.",
+      "options": [
+        {
+          "text": "Vylézt k znamení po provaze",
+          "next": "c2-sin-kriz",
+          "requires": [
+            "provaz"
+          ]
+        },
+        {
+          "text": "Vrátit se na plošinu",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-kriz": {
+      "text": "Přehodíš provaz přes žebro klenby, kde je kámen vyhloubený, a zkontroluješ uzel. Výška ti nahání hrůzu: pod sebou plochu síně, před sebou jen hladký kámen. Nikdo tě nehledá. Nikdo ti nepomůže.\n\nZkusit se dá. A nic se nestane, kdyby ses zastavil a řekl, že dnes ne. Strach není chyba. Je to stav, který se překonává opakováním a zkušeností.\n\nRuce se ti pomalu oblepují prachem.",
+      "options": [
+        {
+          "text": "Šplhat k znamení",
+          "next": "c2-sin-nika",
+          "requires": [
+            "provaz"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udrží tě ruce?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c2-sin-kriz-pad"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c2-sin-nika",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Dnes ne. Vrátit se na plošinu",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-kriz-pad": {
+      "text": "Ruce se ti smeknou. Provaz proklouzne dlaněmi a spálí kůži. Sklouzneš o pár stop a zachytíš se, zadýchaný. Dlaně hoří. Nic se ti nestalo, jen ti buší srdce.\n\nPomalu sestoupíš. Chvíli sedíš na kamenné podlaze síně a díváš se na dlaně. Strach je normální.\n\nAž se uklidníš, můžeš to zkusit znovu. Nebo to nechat.",
+      "options": [
+        {
+          "text": "Vrátit se na plošinu",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-nika": {
+      "text": "Dosáhneš na znamení a prsty ti nahmatají hranu. Za kamenem se skrývá úzká dutina, schránka na vzkazy. Cizí, a přesto známá: křížové znamení je stejné jako to na náměstíčku.\n\nOdtud, z výšky, vidíš celou síň jako na dlani: tři ramena, pilíře, plošinu. Vidíš, které rameno je nejširší a které nejužší, kudy plyne list a kudy ne. Tvou první myšlenkou je, že odtud by se dalo kreslit mapu.\n\nV dutině leží něco mosazného a studeného. Hlavolam.",
+      "grant": [
+        "vysoky"
+      ],
+      "options": [
+        {
+          "text": "Vzít ho do ruky",
+          "next": "c2-hlavolam"
+        },
+        {
+          "text": "Sestoupit zpět",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-hlavolam": {
+      "text": "Hlavolam je mosazná krabička velikosti dlaně. Na jedné straně má tři posuvníky v kovových drážkách, každý jinak zbarvený: modrý, červený, žlutý. Víko nejde zvednout. Je zřejmé, že se otevře jen tehdy, když se posuvníky pohnou ve správném pořadí.\n\nŠest možností. Nebo jedna, kdyby ses řídil znaky z pilíře. Zkusit se dá cokoli, nic se nerozbije.",
+      "options": [
+        {
+          "text": "Zkusit jedno pořadí naslepo",
+          "next": "c2-hlavolam-a"
+        },
+        {
+          "text": "Zkusit pořadí podle znaků na pilíři",
+          "next": "c2-hlavolam-b",
+          "showAfterAny": [
+            "c2-sin-pilire"
+          ]
+        },
+        {
+          "text": "Odložit ho a sestoupit",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-hlavolam-a": {
+      "text": "Posuneš žlutý, pak modrý, pak červený. Něco uvnitř cvakne a posuvníky se zasekou. Trvá chvíli, než je vrátíš na začátek. Krabička se ani nechvěje.\n\nZkus to znovu. Nebo si vzpomeň na pilíř.",
+      "options": [
+        {
+          "text": "Zkusit znovu",
+          "next": "c2-hlavolam"
+        }
+      ]
+    },
+    "c2-hlavolam-b": {
+      "text": "Modrý, červený, žlutý. Pořadí barev z pilíře. Posuvníky putují jeden po druhém a poslední zapadne s tichým, hlubokým cvaknutím. Víko povolí.\n\nUvnitř leží složený papírek, měkký stářím. Rozložíš ho. Dětským písmem je tužkou napsána jediná říkanka:\n\nKDO ČEKÁ U STUDNY, ZNÁ VŠECHNY CESTY.",
+      "options": [
+        {
+          "text": "Přečíst ji ještě jednou",
+          "next": "c2-hlavolam-hotovo"
+        }
+      ]
+    },
+    "c2-hlavolam-hotovo": {
+      "text": "Říkanka. To je všechno. Žádné jméno, žádná mapa, žádný příběh o dvou pohádaných kamarádech. Jen pár slov, která se rýmují jen napůl.\n\nMožná to byl žert. Možná to znamená víc. Nevíš. Nic to nemění na tom, kudy teče voda.\n\nPapírek složíš tak, jak byl, a vložíš zpátky do krabičky. Krabičku vrátíš do dutiny, kde ležela. Pak sestoupíš po provaze.",
+      "options": [
+        {
+          "text": "Sestoupit na plošinu",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-pozor-kal": {
+      "text": "Posvítíš do levého ramene. Na dně leží černý, hustý kal a po hladině plují zbytky pěny. Voda tu není čistá, je to směs všeho, co se ve městě kdy vylilo. Zápach tě udeří do nosu a v ústech máš kovovou pachuť.\n\nKal je těžký a pomalu přechází v bahno na stěnách. Tohle je odpadní stoka, žádný plavební kanál. Kdo by tudy plul, nikam by nedoplul.\n\nOdvrátíš svítilnu.",
+      "options": [
+        {
+          "text": "Vrátit se k přehledu síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-pozor-listi": {
+      "text": "V pravém rameni je voda téměř stojatá. Hnijící listí z mnoha podzimů tvoří na hladině tmavý koberec a na stěnách visí barevné skvrny, jako by tu kdysi někdo prát látku. Červená, modrá, okrová.\n\nSkvrny jsou lákavé. Barvíři, říkáš si. Cech. Kde je barva, tam byla důležitá voda.\n\nJenže voda se tu nehýbe vůbec. Listí leží, kde leží. Barva tu zůstala, když voda přestala.",
+      "options": [
+        {
+          "text": "Vrátit se k přehledu síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-pozor-pisek": {
+      "text": "Klekneš a posvítíš do středního ramene. Na dně leží světlý, jemný písek. Ne bahno, ne kal. Zaboříš do něj prsty a mezi nimi proklouzne hladký říční křemen. Takový písek znáš z břehu řeky.\n\nNa tváři ucítíš slabý tah vzduchu. Nejde o vítr. Jde o dech, který se pomalu pohybuje jedním směrem.\n\nVoda tu teče. Tiše, skoro neznatelně, ale teče.",
+      "options": [
+        {
+          "text": "Vrátit se k přehledu síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-sin-triska": {
+      "text": "Z trámu na okraji plošiny odlomíš malou třísku. Lehká, suchá, skoro bez váhy. Pustíš ji na hladinu uprostřed síně a posvítíš na ni.\n\nChvíli se nehýbe. Pak se pomalu, zatím nejistě, začne otáčet. Plyne ke střednímu ústí. Nepatrně. Trvá to celé minuty. Ale plyne.\n\nDo zbylých dvou ramen by ji voda nepustila nikam.",
+      "options": [
+        {
+          "text": "Vrátit se k přehledu síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-stoka-1": {
+      "text": "Levé rameno ti vyrazí dech. Zápach je tak hutný, že máš pocit, že ho můžeš ochutnat. Stěny jsou obalené černým kalem, z něhož se tu a tam odlupují kusy. Hladina je hustá jako polévka.\n\nÚzká římsa se dá projít, ale je zrádně kluzká. Pod ní je kal, ve kterém by ses nechtěl utopit, ale ani umýt.\n\nSvětlo svítilny zbarví všechno do hněda.",
+      "options": [
+        {
+          "text": "Přejít po kluzké římse",
+          "next": "c2-lampa",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udržíš se nad kalem?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c2-ustup-mokry"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c2-lampa",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Vrátit se do síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-stoka-2": {
+      "text": "Římsa končí u rezavého roštu, který zachytává všechno, co do stoky kdy spadlo. Za ním se hromadí ztracené věci: plechový vojáček bez hlavy, rozbité brýle, kapesní kompas, zlomený hřeben, prázdná láhev, klíč.\n\nJe to sbírka Stínadel. Všechno, co lidem vypadlo z kapes, z oken, z dětských rukou a co voda odnesla. Hromada ti připomene, že tu zůstává i to, co se zapomnělo.\n\nNěco kovového se blýská úplně dole.",
+      "options": [
+        {
+          "text": "Prohrabat se ke třpytu",
+          "next": "c2-stoka-odznak"
+        },
+        {
+          "text": "Jít dál po římse",
+          "next": "c2-stoka-konec"
+        },
+        {
+          "text": "Vrátit se do síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-stoka-odznak": {
+      "text": "Mezi kalným bahnem leží plechový odznak. Je pokřivený, zčernalý, s hranou ohlazenou vodou. Na přední straně je vyražený znak, který ti nic neříká, ale jemný rytý okraj prozrazuje, že ho někdo vyráběl pomalu a s úctou.\n\nJe těžší, než vypadá. Odznak je v tomhle světě víc než kus plechu: je to jméno, příslušnost, klíč. Tenhle někdo ztratil. Možná z kapsy, možná v hádce. Možná ho zahodil.\n\nNevíš, komu patřil. Nevíš, jestli ho někdo hledá.",
+      "options": [
+        {
+          "text": "Vzít si ho",
+          "next": "c2-stoka-odznak-vzit"
+        },
+        {
+          "text": "Nechat ležet",
+          "next": "c2-stoka-2"
+        }
+      ]
+    },
+    "c2-stoka-odznak-vzit": {
+      "text": "Zvedneš ho. Chladný kov se ti položí do dlaně, jako by tam vždycky patřil. Očistíš ho rukávem a pod špínou se objeví tenká linka, kterou někdo vyryl hřebíkem.\n\nStrčíš ho do kapsy. Kapsa je najednou těžší než předtím. Nejde o váhu. Jde o to, že teď to víš a už se nedá nevědět.\n\nKdo odznak najde, ten ho nese. Takové jsou pravidla, i když je nikdo nenapsal.",
+      "options": [
+        {
+          "text": "Vrátit se k roštu",
+          "next": "c2-stoka-2"
+        }
+      ]
+    },
+    "c2-stoka-konec": {
+      "text": "Římsa končí u zrezlé mříže. Za ní už jen kal a pod ním sifon, kudy se odpad ztrácí do města. Žádná stupadla, žádný vzduch, žádná cesta.\n\nTahle větev nikam nevede. Je to jen kanál, kterým se Stínadla zbavují všeho, co už nechtějí. Nic tu není pro tebe.\n\nOtočíš se. Svítilna ještě svítí.",
+      "options": [
+        {
+          "text": "Vrátit se k roštu",
+          "next": "c2-stoka-2"
+        }
+      ]
+    },
+    "c2-nahon-1": {
+      "text": "Pravé rameno je zazděné. Kdysi tu byl mlýnský náhon, který hnal kola, a teď ho uzavírá hradba z cihel. Jen nahoře zůstala škvíra, kterou by se kluk protáhl.\n\nStěny jsou pokryté barevnými šmouhami, jako by se z nich staletí odlupovala barva. Voda tu stojí, tmavá, zanesená listím. Nic se nehýbe. Cítíš pach mokrého listí a dřeva.\n\nBarva, říkáš si. Barvíři. Voda s barvou je důležitá voda. To bys řekl. Ale pak si všimneš, že listí leží přesně tak, jak leželo před týdnem.",
+      "options": [
+        {
+          "text": "Prolézt škvírou mezi cihlami",
+          "next": "c2-nahon-2"
+        },
+        {
+          "text": "Vrátit se do síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-nahon-2": {
+      "text": "Za zdí je malá komora s trámy a zbytky mlýnského kola, napůl ponořeného do černé vody. Všechno dřevo je měkké, plesnivé. Kolo se nehýbe a nikdy se už nepohne.\n\nNa jednom z trámů je do dřeva vyříznutý symbol: šíp s pěti pery. Řez je hluboký, ale starý, zčernalý. Kdo ho vyřezal, neví nikdo. Ve Stínadlech se vypráví o dětech, které kdysi měly za znamení šíp. Pověst. Nic víc.\n\nProstor je slepý. Žádná cesta dál.",
+      "options": [
+        {
+          "text": "Vrátit se do síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-hlavni-1": {
+      "text": "Střední rameno je užší, než vypadalo, ale hlubší a čistší. Voda lehce chladí, písek na dně se leskne. Klenba nad hlavou je nižší, ale přehlednější.\n\nPo pravé ruce, ve výšce očí, je na stěně něco, co nejde přehlédnout: modrá vlnovka s ostrým zlomem. Stará, vybledlá, ale pořád rozeznatelná. Poznáš styl. Je podobný tvým značkám, jen starší.\n\nNěkdo tu před tebou byl a věděl, kudy jít. A chtěl, aby to věděli i ostatní.\n\nPřed tebou se klenba rozšiřuje a ty vidíš dvě věci najednou: železná stupadla ve stěně vlevo a vpravo před nimi zatopený oblouk.",
+      "grant": [
+        "kredova-znacka"
+      ],
+      "options": [
+        {
+          "text": "Přiblížit se k oblouku",
+          "next": "c2-hlavni-propust"
+        },
+        {
+          "text": "Prohlédnout stupadla",
+          "next": "c2-stupadla-1"
+        },
+        {
+          "text": "Vrátit se do síně",
+          "next": "c2-sin-1"
+        }
+      ]
+    },
+    "c2-hlavni-propust": {
+      "text": "Oblouk je nízký, ale široký. Voda mu sahá až ke klenbě. Žádný vzduch, žádná mezera. Posvítíš do hloubky, kde se světlo ztrácí v zelenavé tmě.\n\nJe to propust. Zatopená od jedné klenby ke druhé. Nedá se přebrodit ani projít. Plavat by sis netroufl: jednak je tma, jednak by tě žádný z kluzkých kamenů nepodržel.\n\nTady kanál po proudu končí. Pokračuje dál, tím si jsi jistý. Ale ne pro tebe. Pro dnešek ne.\n\nZakreslíš to do mapy: čárkovaně, s otazníkem.",
+      "options": [
+        {
+          "text": "Vrátit se k stupadlům",
+          "next": "c2-hlavni-1"
+        }
+      ]
+    },
+    "c2-stupadla-1": {
+      "text": "Železná stupadla ve stěně vedou kolmo nahoru do tmy. Jsou zrezlá a vlhkostí zakulacená, ale pevně zasazená v kameni. Dvanáct příček, nebo patnáct, nahoře ztracené ve stínu.\n\nOdněkud shora, velmi slabě, slyšíš zvuk, který tě zarazí: kapání. Pravidelné, jako by někdo klepal prstem. Možná studna.\n\nProvaz můžeš přehodit přes příčku a uvázat si ho kolem pasu. Rez je mokrá a nespolehlivá.",
+      "options": [
+        {
+          "text": "Šplhat po stupadlech s provazem",
+          "next": "c2-stupadla-2",
+          "hideAfterAny": [
+            "c2-stupadla-pad-1"
+          ],
+          "requires": [
+            "provaz"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udrží tě příčky?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 1,
+                "next": "c2-stupadla-pad-1"
+              },
+              {
+                "from": 2,
+                "to": 6,
+                "next": "c2-stupadla-2",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Zkusit to znovu, opatrněji",
+          "next": "c2-stupadla-2",
+          "showAfterAny": [
+            "c2-stupadla-pad-1"
+          ],
+          "hideAfterAny": [
+            "c2-stupadla-pad-2"
+          ],
+          "requires": [
+            "provaz"
+          ],
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udrží tě příčky?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 1,
+                "next": "c2-stupadla-pad-2"
+              },
+              {
+                "from": 2,
+                "to": 6,
+                "next": "c2-stupadla-2",
+                "success": true
+              }
+            ]
+          }
+        },
+        {
+          "text": "Uvázat lano ke spodní příčce a lézt pomalu a jistě",
+          "next": "c2-stupadla-lano",
+          "showAfterAny": [
+            "c2-stupadla-pad-2"
+          ]
+        },
+        {
+          "text": "Vrátit se zpět",
+          "next": "c2-hlavni-1"
+        }
+      ]
+    },
+    "c2-stupadla-pad-1": {
+      "text": "Třetí příčka povolí. Zlomí se s ostrým prasknutím a ty sklouzneš dolů, přímo do studené vody u paty stěny. Provaz tě zadrží dřív, než by ses zhroutil, ale dlaně máš zbrázděné rzí a kolena modrá.\n\nVoda ti sahá po stehna. Třeseš se. Okamžik, dva, a potom se zachytíš kamene a vyškrábeš se na suchou římsu.\n\nZkusit to znovu je možné.",
+      "options": [
+        {
+          "text": "Vrátit se ke stupadlům",
+          "next": "c2-stupadla-1"
+        }
+      ]
+    },
+    "c2-stupadla-pad-2": {
+      "text": "Podruhé povolí jiná příčka. Tentokrát sklouzneš ještě níž a hlavou se prudce otřeš o stěnu. Na čele cítíš studenou vlhkost, snad krev. Provaz drží. Hlasité prskání vody se rozlehne po celé síni.\n\nChvíli sedíš na římse, zadýchaný, promočený. Jsi unavený a ruce ti rezaví. Nesmíš to vzdát. Jen nesmíš spěchat.\n\nJestli to zkusíš ještě jednou, uděláš to pomalu.",
+      "options": [
+        {
+          "text": "Vrátit se ke stupadlům",
+          "next": "c2-stupadla-1"
+        }
+      ]
+    },
+    "c2-stupadla-lano": {
+      "text": "Tentokrát nespěcháš. Přivážeš provaz ke spodní příčce a pomalu, centimetr po centimetru, prověřuješ každý krok. Každá příčka je vlhká, ale držíš se jí oběma rukama. Vždy jen jednu nohu. Vždy jednu ruku.\n\nTrvá to déle. Bolí tě ramena, svítilna ti houpe na zápěstí, v uších šumí. Ale příčky drží.\n\nNahoře, někde nad tebou, zahlédneš slabé světlo, které není světlem svítilny.",
+      "options": [
+        {
+          "text": "Vylézt až nahoru",
+          "next": "c2-stupadla-2"
+        }
+      ]
+    },
+    "c2-stupadla-2": {
+      "text": "Stupadla končí v úzké šachtě. Nad hlavou je vidět litinový kryt a kolem něj tenký pruh šedého světla. Slyšíš kroky, vzdálené a pomalé. Někdo prochází přes náměstíčko.\n\nZespodu je na krytu západka, kovová páčka zapuštěná do rámu. Opatrně ji uvolníš a nadzvedneš poklop o kousek. Dovnitř vtéká vzduch, který voní po kameni a po plynové lucerně.\n\nPoslední příčku jsi překonal. Nad hlavou ti čeká povrch.",
+      "options": [
+        {
+          "text": "Vysunout poklop a vylézt",
+          "next": "c2-bod5"
+        }
+      ]
+    },
+    "c2-bod5": {
+      "text": "Vystrčíš hlavu přes okraj a mžouráš do soumraku. Stojíš uprostřed Barvířského náměstíčka, vedle studny a křivé lucerny. Její plamen svítí slabým žlutým světlem a v okně naproti někdo zatahuje záclonu.\n\nNikdo si tě nevšiml. Opatrně, aby nezarachotil, vysuneš poklop nahoru a položíš ho zpět do rámu.\n\nBod 5. Další místo, které můžeš na mapě označit jako svoje. Další dveře do podzemí, které jsi sám otevřel.\n\nZbývá cesta domů. Mapa čeká.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "c2-zaver"
+        }
+      ]
+    },
+    "c2-zaver": {
+      "text": "Doma v pokoji otevřeš sešit a dlouho hledíš na prázdnou stránku. Potom tužkou zakreslíš cestu: Dvůr Sedmi klik, Bod 4, klenbu, Cechovní síň, tři ramena, hlavní větev a stupadla. Poklop. Barvířské náměstíčko, Bod 5.\n\nA nakonec zatopený oblouk. Čára, která tam končí, je ostrá. Dál po proudu se nedostaneš. Nejde to.\n\nMapa je poctivá, jen když kreslíš to, co jsi viděl. Co zakreslíš na to prázdné místo?",
+      "options": [
+        {
+          "text": "Nechat to prázdné a označit: neprůchodné",
+          "next": "c2-zaver-jiste"
+        },
+        {
+          "text": "Zakreslit čárkovaně, kudy to asi vede",
+          "next": "c2-zaver-odhad"
+        }
+      ]
+    },
+    "c2-zaver-jiste": {
+      "text": "Čára končí u oblouku a nad ní napíšeš jediné slovo: NEPRŮCHODNÉ. Nic víc. Zbytek mapy je poctivý. Co bylo vidět, je zakresleno. Co se jen hádalo, chybí.\n\nOdložíš tužku. Hlavou ti dokola běží jedna a ta samá myšlenka: voda ve Stínadlech nezačíná a nekončí zatopenou propustí. Někudy musí vytékat. Ale ta cesta nevede odtud.\n\nK tomu bys potřeboval druhou hlavu. Nebo spíš druhé oči, jiný pohled. Někoho, kdo se na věc podívá z druhé strany.\n\nZítra ve škole.",
+      "options": [
+        {
+          "text": "Zavřít sešit a jít spát",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-zaver-odhad": {
+      "text": "Čára pokračuje čárkovaně, kudy by to asi mohlo vést: pod Kotly, ke zdymadlu, ke splavu. Zdůrazníš, že je to odhad. Ale vypadá to dobře. Skoro jako skutečná cesta.\n\nPozorně si prohlédneš, co jsi nakreslil, a zjistíš, že se ti to líbí. Jenže pak se zarazíš. Co je odhad, to není vědění. Do rohu připíšeš: ODHAD, NEOVĚŘENO.\n\nOdložíš tužku. Někudy voda musí vytékat. Ale k tomu bys potřeboval druhou hlavu. Kamaráda, který se na věc podívá z druhé strany.\n\nZítra ve škole.",
+      "options": [
+        {
+          "text": "Zavřít sešit a jít spát",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-ustup-mokry": {
+      "text": "Doma ti máma sundá mokrou bundu a bez ptaní postaví vodu na čaj. Neptá se, kde ses vykoupal. Je to horší než výslech.\n\nV pokoji sedíš s hrnkem čaje a třeseš se zimou. Mapa leží na stole. Dnes se nic nezakreslilo. Ale zítra je další den.",
+      "options": [
+        {
+          "text": "Jít spát",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-ustup-pozde": {
+      "text": "Světlo svítilny je slabé jako svíčka. Rozumný člověk se vrací. Označíš si, kudy jsi šel, a pomalu, krok za krokem, se vydáš zpátky.\n\nVenku se už stmívá. Doma ti nikdo nevyčítá, že jsi pozdě. Jen se máma zeptá, jestli jsi jedl. Jedl. Ne dost.\n\nMapa zůstane nedokončená. Ale pořád je tvoje.",
+      "options": [
+        {
+          "text": "Jít spát",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-ustup-domov": {
+      "text": "Nikdo tě nemlátí, nikdo ti nehrozí policií. Dospělí ti jen jasně dají najevo, že tu nejsi vítaný, a vyvedou tě ven. Ulice za tebou zeje prázdnotou.\n\nCestou domů se ti vrací všechno, co jsi slyšel: zákaz, který platí dlouho před tebou. Možná mají pravdu. Možná ne.\n\nDnes už tam nepůjdeš.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c2-baterie-nova": {
+      "text": "Druhý den po vyučování se zastavíš v kabinetu. Dveře jsou pootevřené a na polici leží krabice s bateriemi, kterých je víc, než škola kdy spotřebuje. Nikdo se tě na nic neptá.\n\nVezmeš si jednu a strčíš ji do kapsy. Je chladná a těžká. Další výprava může počkat, ale světlo ti už nedojde.",
+      "options": [
+        {
+          "text": "Zavřít dveře a odejít",
+          "next": "rozcestnik",
+          "grant": [
+            "baterie"
+          ]
+        }
+      ]
+    }
+  }
+}

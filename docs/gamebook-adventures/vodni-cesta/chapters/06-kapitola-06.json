@@ -1,0 +1,929 @@
+{
+  "nodes": {
+    "c6-uvod": {
+      "text": "Ve čtvrtek ráno na tebe Lukáš čeká u vrat školy a nedá ti ani pozdravit. „Mám pro tebe něco z dědova šuplíku,“ řekne a poplácá se po tašce. „Ukážu ti to o velké přestávce. Nechci to vytahovat před ostatními.“\n\nVypadá, jako by celou noc nespal. Ty víš proč: tobě se taky nedařilo usnout.",
+      "options": [
+        {
+          "text": "Počkat do přestávky",
+          "next": "c6-uvod-dedecek"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-uvod-dedecek": {
+      "text": "O přestávce se schováte za kamennou zídku u školní kotelny. Lukáš opatrně otevře obálku. „Děda ji měl v šuplíku mezi dopisy. Včera jsem se ho ptal na vodu u nás za školou. Zamyslel se a řekl, že dřív se prý dalo projet celým městem až ven. Víc nevím. Vyprávěl to jako pohádku.“\n\nPolkne. „Ale já myslím, že to žádná pohádka nebyla.“",
+      "options": [
+        {
+          "text": "Podívat se na pohlednici",
+          "next": "c6-uvod-pohlednice"
+        },
+        {
+          "text": "Rovnou se domluvit",
+          "next": "c6-uvod-plan"
+        }
+      ]
+    },
+    "c6-uvod-pohlednice": {
+      "text": "Pohlednice je žlutá, s ohnutými rohy. Na přední straně je nábřeží: žulová zeď, řada vrb a pod nimi široká hladina řeky. Pod okrajem žulového výběžku je tmavý proužek, jako stín nebo skvrna na papíře. Na zadní straně stojí jen kostrbatým písmem: Pozdrav z nábřeží.\n\n„Dneska se tam už nikdo nedívá,“ řekne Lukáš. Opatrně ji vrátíš do obálky. Žulový výběžek, vrby, tmavý proužek. Zapamatuješ si to.",
+      "options": [
+        {
+          "text": "Domluvit se",
+          "next": "c6-uvod-plan"
+        }
+      ]
+    },
+    "c6-uvod-plan": {
+      "text": "„V neděli,“ navrhne Lukáš. „Dopoledne mám kostel s babičkou, ale po obědě jsem volný. V neděli odpoledne je na třídě nejtišeji.“\n\nDohodnete se: sejdete se u poklopu se třemi vlnovkami u zastávky a tentokrát půjdete dolů oba. Lukáš si vezme dědův dalekohled, pásmo od táty a zápisník. Ty svítilnu, provaz a křídu.",
+      "options": [
+        {
+          "text": "Probrat, jak na to",
+          "next": "c6-uvod-cas"
+        }
+      ]
+    },
+    "c6-uvod-cas": {
+      "text": "Neděle po obědě. Třída má v tuhle dobu zvláštní, ospalý klid: málo tramvají, žádný strážník u zastávky, jen dva staří páni na lavičce. Lukáš musí být doma do sedmi. Pod zemí se spěchat nedá, zvlášť u zdymadla.\n\nNábřeží shora vám vezme čas, ale je to Lukášova strana a ty by sis ho rád prohlédl za světla. Co nejdřív?",
+      "options": [
+        {
+          "text": "Nejdřív nábřeží shora",
+          "next": "c6-nab-1"
+        },
+        {
+          "text": "Rovnou do šachty",
+          "next": "c6-sach-1"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-nab-1": {
+      "text": "Nábřeží je v neděli odpoledne plné pomalé chůze. Žulová zeď podél řeky, řada vrb, lavičky a v dálce přehrada jako šedý pás. Lukáš tu zná každé zábradlí. „Tady jsem hrál na schovávanou,“ řekne. „A přesto jsem nikdy neviděl nic jako vtok.“\n\nKaždá zastávka vám vezme čtvrt hodiny.",
+      "options": [
+        {
+          "text": "Podívat se pod převislé vrby",
+          "next": "c6-nab-vrby",
+          "hideAfterAny": [
+            "c6-nab-vrby"
+          ]
+        },
+        {
+          "text": "Prohlédnout žulový výběžek",
+          "next": "c6-nab-vybezek",
+          "hideAfterAny": [
+            "c6-nab-vybezek"
+          ]
+        },
+        {
+          "text": "Promluvit s klukem, co hází kamínky",
+          "next": "c6-nab-kluk",
+          "hideAfterAny": [
+            "c6-nab-kluk"
+          ]
+        },
+        {
+          "text": "Podívat se dalekohledem na přehradu",
+          "next": "c6-nab-prehrada",
+          "hideAfterAny": [
+            "c6-nab-prehrada"
+          ]
+        },
+        {
+          "text": "Sledovat hladinu u zdi",
+          "next": "c6-nab-hladina",
+          "hideAfterAny": [
+            "c6-nab-hladina"
+          ]
+        },
+        {
+          "text": "Sledovat plovoucí listí",
+          "next": "c6-nab-listi",
+          "hideAfterAny": [
+            "c6-nab-listi"
+          ]
+        },
+        {
+          "text": "Podívat se na kamenné schody k vodě",
+          "next": "c6-nab-schody",
+          "hideAfterAny": [
+            "c6-nab-schody"
+          ]
+        },
+        {
+          "text": "Zkusit najít vtok",
+          "next": "c6-vtok-1"
+        },
+        {
+          "text": "Jít do šachty",
+          "next": "c6-sach-1"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-nab-vrby": {
+      "text": "Převislé vrbové větve sahají až k hladině a tvoří zelený závěs. Pod nimi je chladno a stín. Lukáš odhrne jednu větev a nahlédne dozadu. Za větvemi je žula, vlhká a tmavá.\n\n„Tady se nikdo nezastavuje,“ zašeptá. „Je to jako malá místnost, kam nikdo nechodí.“",
+      "options": [
+        {
+          "text": "Vrátit se na promenádu",
+          "next": "c6-nab-1"
+        }
+      ]
+    },
+    "c6-nab-vybezek": {
+      "text": "Kousek po proudu vybíhá do řeky žulový výběžek, široký jako stůl. Pod jeho okrajem je tmavý kout, kam slunce nedosáhne. Lukáš ho prohlíží dalekohledem. „Něco tam je,“ řekne, „ale z promenády to není poznat.“\n\nVybavíš si pohlednici: výběžek, vrby, tmavý proužek. Sedí to.",
+      "options": [
+        {
+          "text": "Vrátit se na promenádu",
+          "next": "c6-nab-1"
+        }
+      ]
+    },
+    "c6-nab-kluk": {
+      "text": "Na zdi sedí kluk v pleteném svetru a hází plochými kamínky po hladině. Odrazí se třikrát, čtyřikrát. „Co hledáte?“ zeptá se bez ostychu. Lukáš pokrčí rameny. „Nic zvláštního.“\n\nKluk kývne, jako by mu to stačilo. „Já taky ne. Jen koukám, jak se to točí.“ Hodí další kamínek a dívá se za ním.",
+      "options": [
+        {
+          "text": "Vrátit se na promenádu",
+          "next": "c6-nab-1"
+        }
+      ]
+    },
+    "c6-nab-prehrada": {
+      "text": "Lukáš vytáhne z tašky dědův dalekohled a podá ti ho. Daleko po proudu se přes řeku táhne šedý pás přehrady. „Kvůli ní se tu přestalo plavit,“ řekne. „Loď přes ni nepřeplave. A když nejezdí lodě, nikdo nepotřebuje kanál.“\n\nDíváš se na přehradu a pak na vodu pod sebou. Kanál nezanikl. Jen přestal být důležitý.",
+      "options": [
+        {
+          "text": "Vrátit se na promenádu",
+          "next": "c6-nab-1"
+        }
+      ]
+    },
+    "c6-nab-hladina": {
+      "text": "Hladina řeky je pomalá, ale ne všude stejně. U zdi, kousek za žulovým výběžkem, se tvoří malé víry: voda se tam stáčí a mizí pod zdí. Lukáš si toho všimne první. „Podívej, tam se to točí.“\n\nChvíli sledujete, jak po hladině putuje list, dojde k vírům a zmizí. Půl minuty se nic neděje. Pak další list udělá totéž.",
+      "options": [
+        {
+          "text": "Vrátit se na promenádu",
+          "next": "c6-nab-1"
+        }
+      ]
+    },
+    "c6-nab-listi": {
+      "text": "Při zdi plují pomalu listy a drobné větvičky. Ne s řekou, ale podél zdi, a pak se stočí k jednomu místu pod výběžkem. Lukáš chodí podél zábradlí a sleduje je. „Tohle není náhoda,“ řekne. „Voda je někam táhne.“",
+      "options": [
+        {
+          "text": "Vrátit se na promenádu",
+          "next": "c6-nab-1"
+        }
+      ]
+    },
+    "c6-nab-schody": {
+      "text": "Kamenné schody vedou od promenády dolů k vodě. Jsou mokré, porostlé řasami a vypadají lákavě. Lukáš se zdráhá. „Tam dole nás každý vidí z nábřeží,“ šeptá. A opravdu: po promenádě kráčí pochůzkář v uniformě a otáčí se jejich směrem.",
+      "options": [
+        {
+          "text": "Vrátit se k lavičce",
+          "next": "c6-nab-1"
+        },
+        {
+          "text": "Přesto sejít dolů",
+          "next": "c6-ustup-chycen"
+        }
+      ]
+    },
+    "c6-sach-1": {
+      "text": "Poklop se třemi vlnovkami je přesně tam, kde jsi ho nechal: kus od zastávky, v kamenné dlažbě třídy. Lukáš si zapíše čas do zápisníku a zaklepe na železný sloupek: tři, tramvaj. Ticho. Pak jednou dlouze: čisto.\n\nTentokrát jdete dolů oba. Společně zvednete poklop a zmizíte pod dlažbou, než se kolem někdo otočí.",
+      "options": [
+        {
+          "text": "Zvednout poklop a sestoupit",
+          "next": "c6-sach-lukas-dolu",
+          "requires": [
+            "lampa",
+            "provaz",
+            "kreda"
+          ]
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-sach-lukas-dolu": {
+      "text": "Lukáš sestupuje po stupadlech jako někdo, kdo to dělá poprvé: pomalu, s oběma rukama kolem příček. Ty jsi sestoupil první a jistíš ho zdola. „Jsou studená,“ šeptá. „Jako železo v zimě.“ Dojde k poslední příčce a spustí se vedle tebe na římsu.",
+      "options": [
+        {
+          "text": "Rozsvítit svítilny",
+          "next": "c6-koryto-1",
+          "hideAfterAny": [
+            "c2-sin-nika"
+          ]
+        },
+        {
+          "text": "Rozsvítit svítilny, výška ti už nevadí",
+          "next": "c6-koryto-1",
+          "showAfterAny": [
+            "c2-sin-nika"
+          ]
+        }
+      ]
+    },
+    "c6-koryto-1": {
+      "text": "Pod šachtou se otevírá koryto široké jako loď. Hladina je klidná a tmavá, jen z klenby kapou kapky. Lukášova svítilna šmátrá po stěnách. „Tak tohle je ono,“ řekne s úctou. „Víc, než jsem čekal.“\n\nNa zdi je kamenný sloupek, po obou stranách římsa a před vámi kus cesty ke zdymadlu.",
+      "options": [
+        {
+          "text": "Prohlédnout kamenný sloupek s číslicí",
+          "next": "c6-koryto-kilometrovnik",
+          "hideAfterAny": [
+            "c6-koryto-kilometrovnik"
+          ]
+        },
+        {
+          "text": "Podívat se do skalní kapsy",
+          "next": "c6-koryto-skala",
+          "hideAfterAny": [
+            "c6-koryto-skala"
+          ]
+        },
+        {
+          "text": "Prohlédnout záchranný kruh",
+          "next": "c6-koryto-lode",
+          "hideAfterAny": [
+            "c6-koryto-lode"
+          ]
+        },
+        {
+          "text": "Přečíst dřevěnou desku na stěně",
+          "next": "c6-koryto-rad",
+          "hideAfterAny": [
+            "c6-koryto-rad"
+          ]
+        },
+        {
+          "text": "Prohlédnout rysky výšek hladiny",
+          "next": "c6-koryto-hladina",
+          "hideAfterAny": [
+            "c6-koryto-hladina"
+          ]
+        },
+        {
+          "text": "Posadit se na římsu a pohovořit",
+          "next": "c6-koryto-rozhovor",
+          "hideAfterAny": [
+            "c6-koryto-rozhovor"
+          ]
+        },
+        {
+          "text": "Jít k vratům",
+          "next": "c6-koryto-cas",
+          "hideAfterAny": [
+            "c6-nab-1"
+          ]
+        },
+        {
+          "text": "Jít k vratům",
+          "next": "c6-koryto-cas-pozde",
+          "showAfterAny": [
+            "c6-nab-1"
+          ]
+        }
+      ]
+    },
+    "c6-koryto-kilometrovnik": {
+      "text": "Na římse stojí kamenný sloupek s hlubokou číslicí 8. Osmička je opotřebovaná, ale čitelná. „Osm čeho?“ zeptá se Lukáš. „Kilometrů, nebo něčeho jiného?“\n\nNikdo to neví. Jisté je jen to, že kdosi tuhle trasu měřil a značil, pečlivě a trpělivě.",
+      "options": [
+        {
+          "text": "Vrátit se do koryta",
+          "next": "c6-koryto-1"
+        }
+      ]
+    },
+    "c6-koryto-skala": {
+      "text": "Ve skalní kapse nad římsou leží v řadě střepy z džbánu s tmavomodrou polevou. Někdo je tu poskládal vedle sebe, jeden ke druhému, a nechal tu. „Modrá,“ řekne Lukáš tiše. „Jako tvoje křída.“\n\nNesahá na ně. Nechcete rozbít to, co někdo uspořádal.",
+      "options": [
+        {
+          "text": "Vrátit se do koryta",
+          "next": "c6-koryto-1"
+        }
+      ]
+    },
+    "c6-koryto-lode": {
+      "text": "Na výčnělku stěny visí záchranný kruh, shnilý a zčernalý. Na jeho okraji jde ještě přečíst nápis: ELIŠKA. Jméno lodi z doby, kdy tu jezdily.\n\nLukáš se kruhu dotkne špičkou prstu. „Eliška,“ zopakuje. „Pěkné jméno pro něco, co už nepluje.“",
+      "options": [
+        {
+          "text": "Vrátit se do koryta",
+          "next": "c6-koryto-1"
+        }
+      ]
+    },
+    "c6-koryto-rad": {
+      "text": "Na stěně je přibitá dřevěná deska s vyrytými řádky: plavební řád. Pravidla pro lodníky: rychlost, předjíždění, zákaz kouření. Na konci je podpis, jehož jméno někdo vyškrábal.\n\n„Kdo to psal?“ zeptá se Lukáš. „A proč ho vymazal?“ Nikdo neodpoví. Pravidla tu platila, dokud kdosi nepřestal plout.",
+      "options": [
+        {
+          "text": "Vrátit se do koryta",
+          "next": "c6-koryto-1"
+        }
+      ]
+    },
+    "c6-koryto-hladina": {
+      "text": "Na stěně jsou rysky výšek hladiny, každá s číslem. Lukáš vytáhne pásmo od táty a změří, kolik vody je právě teď: o dva prsty pod střední ryskou. „Po dešti by to bylo výš,“ říká a zapíše si to. Dnes je klid.",
+      "options": [
+        {
+          "text": "Vrátit se do koryta",
+          "next": "c6-koryto-1"
+        }
+      ]
+    },
+    "c6-koryto-rozhovor": {
+      "text": "Sedíte na římse a necháte nohy viset nad hladinou. Lukáš pije z čutory a vypráví o dědovi, který trvá na tom, že každou neděli se jde na procházku podél řeky, a jak ho to jako malého nudilo.\n\n„Ale asi jsem celé ty roky chodil kolem a nedíval se,“ řekne. „Tys mě to naučil.“ Neodpovíš. Jen kývneš.",
+      "options": [
+        {
+          "text": "Vrátit se do koryta",
+          "next": "c6-koryto-1"
+        }
+      ]
+    },
+    "c6-koryto-cas": {
+      "text": "Lukáš se podívá na hodinky. „Půl třetí,“ řekne. „Máme čas. Po zdymadle bude ještě kus cesty.“\n\nPřed vámi se v dálce rýsují vrata zdymadla.",
+      "options": [
+        {
+          "text": "Jít k vratům",
+          "next": "c6-zd-1"
+        },
+        {
+          "text": "Ještě se rozhlédnout v korytě",
+          "next": "c6-koryto-1"
+        },
+        {
+          "text": "Vrátit se",
+          "next": "c6-ustup-pozde"
+        }
+      ]
+    },
+    "c6-koryto-cas-pozde": {
+      "text": "Lukáš se podívá na hodinky. „Půl páté,“ řekne. „Nábřeží nám sebralo víc času, než jsem čekal. Do sedmi musím být doma, takže zdymadlo musíme zvládnout rychle.“ Mluví tiše, bez výčitky, jen věcně.",
+      "options": [
+        {
+          "text": "Jít k vratům",
+          "next": "c6-zd-1"
+        },
+        {
+          "text": "Vrátit se",
+          "next": "c6-ustup-pozde"
+        }
+      ]
+    },
+    "c6-zd-1": {
+      "text": "Koryto končí ocelovými vraty, vysokými jako stěna domu. Nad nimi se klene úzká lávka s železným zábradlím. Hladina před vraty je klidná, za nimi je ticho. Lukáš tiše hvízdne. „Tomuhle se nedá říkat dveře,“ řekne. „Tohle je celá zeď.“",
+      "options": [
+        {
+          "text": "Vylézt na lávku",
+          "next": "c6-zd-lavka"
+        }
+      ]
+    },
+    "c6-zd-lavka": {
+      "text": "Vylezete na lávku. Zábradlí je studené a mokré, pod nohama je mříž. Na stěně u vrat je další sloupek, tentokrát s číslem sedm, a opodál leží dlouhá ocelová tyč se zahnutým trnem. Nikdo tu léta nebyl a přesto je všechno na svém místě.",
+      "options": [
+        {
+          "text": "Prohlédnout mechanismus",
+          "next": "c6-zd-mechanismus"
+        }
+      ]
+    },
+    "c6-zd-mechanismus": {
+      "text": "Z lávky se dá pochopit, jak to funguje. Vrata jsou samočinná: při vysoké vodě se přitlačí k prahu a drží, dokud se hladiny z obou stran nevyrovnají. Plovák a protizávaží ve šachtě na boku hlídají tlak. V tělese stavidla je proražen obtok, kterým by voda mohla proudit do komory, ale je ucpaný naplaveným dřívím. Nad obtokem je v kameni osazená zátka.\n\nCo uděláte?",
+      "options": [
+        {
+          "text": "Vyčistit obtok od dříví",
+          "next": "c6-zd-obtok"
+        },
+        {
+          "text": "Rovnou vytáhnout zátku",
+          "next": "c6-zd-zatka-spatne"
+        },
+        {
+          "text": "Prohlédnout zátku zblízka",
+          "next": "c6-zd-znacka",
+          "hideAfterAny": [
+            "c6-zd-znacka"
+          ]
+        },
+        {
+          "text": "Nalistovat deník správce zdymadla",
+          "next": "c6-zd-denik",
+          "showAfterAny": [
+            "c4-zd-denik"
+          ],
+          "hideAfterAny": [
+            "c6-zd-denik"
+          ]
+        }
+      ]
+    },
+    "c6-zd-znacka": {
+      "text": "Zátka má mosazné čelo a na něm vyrytou modrou vlnovku s ostrým pravoúhlým zlomem. Lukáš se nakloní. „Znáš to?“ zeptá se. Přikývneš. Takhle vypadá značka, kterou jsi viděl v podzemí. Někdo tuhle cestu označoval dávno před tebou.",
+      "options": [
+        {
+          "text": "Vrátit se k mechanismu",
+          "next": "c6-zd-mechanismus"
+        },
+        {
+          "text": "Porovnat ji se značkou ze sešitu",
+          "next": "c6-zd-znacka-shoda",
+          "showAfterAny": [
+            "c2-hlavni-1"
+          ]
+        }
+      ]
+    },
+    "c6-zd-znacka-shoda": {
+      "text": "Vytáhneš sešit a najdeš nákres modré značky z hlavní větve pod Barvířským náměstím: stejná vlnovka, stejný pravoúhlý zlom. Lukáš se podívá z jednoho na druhý. „Tentýž člověk,“ řekne tiše. „Nebo tentýž spolek.“\n\nNevíš, který z těch dvou je pravda.",
+      "options": [
+        {
+          "text": "Vrátit se k mechanismu",
+          "next": "c6-zd-mechanismus"
+        }
+      ]
+    },
+    "c6-zd-denik": {
+      "text": "V deníku z dolního zdymadla najdeš poznámku o horní komoře: „Obtok čistit po každém jarním tání. Plaveniny se hromadí u zátky a ucpou ji.“ Přečteš to nahlas. Lukáš kývne. „Takže nejdřív dřevo, pak zátka.“",
+      "options": [
+        {
+          "text": "Vrátit se k mechanismu",
+          "next": "c6-zd-mechanismus"
+        }
+      ]
+    },
+    "c6-zd-zatka-spatne": {
+      "text": "Zkusíš zátku vytáhnout rovnou. Lukáš ti pomůže, ale zátka sotva povolí a voda jen sotva prosákne škvírou. Obtok za ní je ucpaný dřívím a vrata se ani nehnou. Je jasné, že tohle je špatné pořadí.",
+      "options": [
+        {
+          "text": "Vrátit se k mechanismu",
+          "next": "c6-zd-mechanismus"
+        }
+      ]
+    },
+    "c6-zd-obtok": {
+      "text": "Ve stěně pod lávkou zeje obtok plný naplaveného dříví: větve, klacky, zabahněné kusy prken. Lukáš si lehne na lávku a sahá dolů. Ty se spustíš na římsu s provazem uvázaným kolem pasu a začneš dřevo tahat ven kus po kuse. Co vytáhneš, Lukáš odloží stranou.",
+      "options": [
+        {
+          "text": "Pustit se do dříví",
+          "next": "c6-zd-obtok-dreva"
+        }
+      ]
+    },
+    "c6-zd-obtok-dreva": {
+      "text": "Voda je studená a proud mírný, ale římsa je kluzká. Lukáš tě jistí z lávky. Teď jde o to vytáhnout poslední trám, který zablokoval celý obtok, a to bez pádu.",
+      "options": [
+        {
+          "text": "Vytáhnout poslední trám",
+          "next": "c6-zd-zatka",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udržíš se na římse?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c6-zd-obtok-pad-1"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c6-zd-zatka",
+                "success": true
+              }
+            ]
+          },
+          "hideAfterAny": [
+            "c6-zd-obtok-pad-1"
+          ]
+        },
+        {
+          "text": "Zkusit to znovu, opatrněji",
+          "next": "c6-zd-zatka",
+          "dice": {
+            "sides": 6,
+            "label": "🎲 Hodit kostkou: udržíš se na římse?",
+            "outcomes": [
+              {
+                "from": 1,
+                "to": 2,
+                "next": "c6-zd-obtok-pad-2"
+              },
+              {
+                "from": 3,
+                "to": 6,
+                "next": "c6-zd-zatka",
+                "success": true
+              }
+            ]
+          },
+          "showAfterAny": [
+            "c6-zd-obtok-pad-1"
+          ],
+          "hideAfterAny": [
+            "c6-zd-obtok-pad-2"
+          ]
+        },
+        {
+          "text": "Použít lano a kladku z provazu",
+          "next": "c6-zd-obtok-jiste",
+          "showAfterAny": [
+            "c6-zd-obtok-pad-2"
+          ]
+        }
+      ]
+    },
+    "c6-zd-obtok-pad-1": {
+      "text": "Noha ti uklouzne a sklouzneš po kolena do ledové vody. Lukáš zatáhne za provaz a vytáhne tě zpátky na římsu. Zuby ti cvakají. „Jsi v pořádku?“ ptá se. Přikývneš. Mokré nohavice se ti lepí na nohy a nemůžeš se zahřát.",
+      "options": [
+        {
+          "text": "Zkusit znovu",
+          "next": "c6-zd-obtok-dreva"
+        },
+        {
+          "text": "Dnes dost",
+          "next": "c6-ustup-mokry"
+        }
+      ]
+    },
+    "c6-zd-obtok-pad-2": {
+      "text": "Podruhé sklouzneš hlouběji a voda ti sahá až k pasu. Lukáš tě vytáhne, tentokrát za obě ruce. Oba se klepete, ale žádný z vás nechce skončit. Jen nepadnout potřetí.",
+      "options": [
+        {
+          "text": "Zkusit znovu",
+          "next": "c6-zd-obtok-dreva"
+        },
+        {
+          "text": "Dnes dost",
+          "next": "c6-ustup-mokry"
+        }
+      ]
+    },
+    "c6-zd-obtok-jiste": {
+      "text": "Lukáš si vzpomene na provaz v tašce. Uvážete ho kolem trámu a pak přes zábradlí lávky jako kladku. Trám se pomalu zvedá a Lukáš tahá. Trvá to dvakrát déle, ale nikdo nepadne. Trám se uvolní s hlasitým šplouchnutím.",
+      "options": [
+        {
+          "text": "Vytáhnout zátku",
+          "next": "c6-zd-zatka"
+        }
+      ]
+    },
+    "c6-zd-zatka": {
+      "text": "Obtok je volný a voda z něj začíná proudit do komory. Zbývá zátka. Ocelová tyč leží na lávce přesně na místě, kde ji nechal někdo, kdo věděl, k čemu slouží. Zapadne do vybrání v zátce a ty zabereš.",
+      "options": [
+        {
+          "text": "Zasunout tyč z lávky",
+          "next": "c6-zd-vyrovnani",
+          "hideAfterAny": [
+            "c4-vet-balicek"
+          ]
+        },
+        {
+          "text": "Zasunout tyč od Vetešníka, sedí jako ulitá",
+          "next": "c6-zd-vyrovnani",
+          "showAfterAny": [
+            "c4-vet-balicek"
+          ]
+        }
+      ]
+    },
+    "c6-zd-vyrovnani": {
+      "text": "Zátka povolí. Do komory proudí voda a hladina stoupá po rysce za ryskou. Zvuk je tichý, ale hluboký, jako dech velkého zvířete. Lukáš se dívá na hodinky. „Dvacet minut,“ šeptá. „Tak dlouho to prý trvá, než se voda vyrovná.“\n\nPřipraví dlouhý trám, kterým vrata při zvedání zajistí.",
+      "options": [
+        {
+          "text": "Počkat na vyrovnání hladin",
+          "next": "c6-zd-vrata"
+        },
+        {
+          "text": "Vzdát to",
+          "next": "c6-ustup-pozde"
+        }
+      ]
+    },
+    "c6-zd-vrata": {
+      "text": "Hladina z obou stran se vyrovná. Vrata se pomalu zvedají a Lukáš je rychle podepře trámem, aby se ve zdvihu nesvezla zpět. Železné kolo zasténá, ale vydrží. Vrata se zvedají jako dveře do jiného úseku kanálu.",
+      "options": [
+        {
+          "text": "Podívat se, co je za nimi",
+          "next": "c6-zd-otevreno"
+        }
+      ]
+    },
+    "c6-zd-otevreno": {
+      "text": "Vrata jsou nahoře. Mezi nimi a hladinou je prostor široký tak akorát, aby se tudy dostala loď, nebo dva kluci s lucernou. Lukáš sundá trám a oba chvíli jen stojíte a díváte se. Za vraty je koryto užší a hladina se leskne.",
+      "options": [
+        {
+          "text": "Projít vraty",
+          "next": "c6-hor-1"
+        }
+      ]
+    },
+    "c6-hor-1": {
+      "text": "Za vraty se koryto zužuje, ale hladina zůstává klidná. Jen několik lístků u zdi pomalu míří proti vám. Kamenné zdivo je tu pečlivě vyspárované a vyhnané do výšky, aby zabránilo vylití řeky při jarním tání. Vzduch voní jinak: říční rákosí, mokrý písek, vrby.",
+      "options": [
+        {
+          "text": "Jít dál",
+          "next": "c6-hor-chodba"
+        }
+      ]
+    },
+    "c6-hor-chodba": {
+      "text": "Ve skalní stěně po pravé straně se otevírá suchý klenutý průchod. Není široký, ale je čistý a stoupá vzhůru. Z jeho útrob vane teplý vzduch z povrchu a s ním vůně vrb. „Teplo,“ řekne Lukáš. „To je nahoře slunce.“",
+      "options": [
+        {
+          "text": "Vstoupit do chodby",
+          "next": "c6-hor-portal"
+        }
+      ]
+    },
+    "c6-hor-portal": {
+      "text": "Na konci chodby stojí pískovcový portál, který byl kdysi zazděný. Zeď je ale znovu rozbitá, zevnitř nebo zvenku, těžko říct. Hrany kamene jsou ostré, cihly leží rozházené. Někdo tu byl a otevřel to. Před lety.",
+      "options": [
+        {
+          "text": "Projít portálem",
+          "next": "c6-hor-schody"
+        }
+      ]
+    },
+    "c6-hor-schody": {
+      "text": "Za portálem začíná dvacet strmých schodů vzhůru. Světlo shora je čím dál jasnější. Lukáš je počítá nahlas a u dvacátého se zastaví. „Dvacet,“ řekne. „Počítal jsem správně.“ Stoupáte dál.",
+      "options": [
+        {
+          "text": "Vystoupit nahoru",
+          "next": "c6-hor-vychod"
+        }
+      ]
+    },
+    "c6-hor-vychod": {
+      "text": "Vyjdete na denní světlo. Oslní vás, a než si zvyknete, uslyšíte vodu: velkou, široce plynoucí řeku. Stojíte na horním nábřeží. Žulová zeď, vrby, lavičky. Za zády vám zmizela chodba, jako by tu nikdy nebyla.",
+      "options": [
+        {
+          "text": "Rozhlédnout se",
+          "next": "c6-hor-lukas"
+        }
+      ]
+    },
+    "c6-hor-lukas": {
+      "text": "„Tady jsem stokrát chodil,“ řekne Lukáš tiše. „Přímo nad tímhle.“ Podíváš se na něj. Ve tváři má směs údivu a úcty. Kruh je téměř zavřený. Zbývá poslední kousek: najít místo, kde voda do kanálu vstupuje.",
+      "options": [
+        {
+          "text": "Hledat vtok",
+          "next": "c6-vtok-1"
+        }
+      ]
+    },
+    "c6-vtok-1": {
+      "text": "Nábřeží je široké a plné světla. Voda se pomalu valí kolem žulové zdi a vrby sahají větvemi až do hladiny. Někde tady musí být vtok, ale odtud nic nevidíš. Máš pohlednici, stopy a Lukášův dalekohled. Kde začít?",
+      "options": [
+        {
+          "text": "Sledovat listí u zdi",
+          "next": "c6-vtok-listi",
+          "hideAfterAny": [
+            "c6-vtok-listi"
+          ]
+        },
+        {
+          "text": "Podívat se na dno pod hladinou",
+          "next": "c6-vtok-pisek",
+          "hideAfterAny": [
+            "c6-vtok-pisek"
+          ]
+        },
+        {
+          "text": "Prohlédnout vrbové větve",
+          "next": "c6-vtok-vrby",
+          "hideAfterAny": [
+            "c6-vtok-vrby"
+          ]
+        },
+        {
+          "text": "Sejít na kamenné schody k vodě",
+          "next": "c6-vtok-schody",
+          "hideAfterAny": [
+            "c6-vtok-schody"
+          ]
+        },
+        {
+          "text": "Zkusit vtok najít",
+          "next": "c6-vtok-hledani"
+        },
+        {
+          "text": "Dnes ne",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-vtok-listi": {
+      "text": "Pozoruješ listí, které plove po hladině. Většina míjí zeď a pokračuje s řekou. Jen pár lístků se u žulového výběžku zastaví, zahnou a zmizí pod okrajem kamene. Lukáš zapíše do zápisníku: pod výběžkem.",
+      "options": [
+        {
+          "text": "Vrátit se k hledání",
+          "next": "c6-vtok-1"
+        }
+      ]
+    },
+    "c6-vtok-pisek": {
+      "text": "Z břehu se dno vidí jen na pár místech. Pod výběžkem je voda tak čistá, že vidíš světlý říční písek a hladké kamenné dno. Jinde je dno kalné a černé. Písek tu leží v pruhu, který se táhne pod výběžek jako cesta.",
+      "options": [
+        {
+          "text": "Vrátit se k hledání",
+          "next": "c6-vtok-1"
+        }
+      ]
+    },
+    "c6-vtok-vrby": {
+      "text": "Vrbové větve visí nad zdí jako závěs. Lukáš odhrne jednu a pod ní uvidíš starý proutek s uzlem. Někdo ho uvázal před lety: značka kluků, nebo rybářů. „Nebo prostě proutek,“ řekne Lukáš a zasměje se. Přesto ho neutrhneš.",
+      "options": [
+        {
+          "text": "Vrátit se k hledání",
+          "next": "c6-vtok-1"
+        }
+      ]
+    },
+    "c6-vtok-schody": {
+      "text": "Kamenné schody k vodě vedou kousek stranou. Lukáš hlídá nahoře a ty sejdeš na poslední stupínek. Voda ti dojde k botám. Dole je ticho, jen hladina cinká o kámen. Po promenádě ale kráčí pochůzkář a kdybys sešel níž, uviděl by tě.",
+      "options": [
+        {
+          "text": "Vrátit se k Lukášovi",
+          "next": "c6-vtok-1"
+        },
+        {
+          "text": "Sejít ještě níž",
+          "next": "c6-ustup-chycen"
+        }
+      ]
+    },
+    "c6-vtok-hledani": {
+      "text": "Kde asi? Máš tři místa: pod mostem na dolním konci nábřeží, u kamenných schodů a pod žulovým výběžkem za vrbami. Listí, písek a pohlednice ti pomáhají, ale rozhodnout se musíš sám.",
+      "options": [
+        {
+          "text": "Pod mostem na dolním konci",
+          "next": "c6-vtok-spatne"
+        },
+        {
+          "text": "U kamenných schodů",
+          "next": "c6-vtok-spatne"
+        },
+        {
+          "text": "Pod žulovým výběžkem za vrbami",
+          "next": "c6-vtok-nalezen"
+        },
+        {
+          "text": "Ještě se rozhlédnout",
+          "next": "c6-vtok-1"
+        }
+      ]
+    },
+    "c6-vtok-spatne": {
+      "text": "Obejdeš místo, ale vidíš jen kámen. Zeď je celistvá, hladina stojatá, žádný oblouk. „Tady ne,“ řekne Lukáš. „Tady nic neplave.“ Nikdo se nehádá. Zkusíte jiné místo.",
+      "options": [
+        {
+          "text": "Zkusit znovu",
+          "next": "c6-vtok-hledani"
+        }
+      ]
+    },
+    "c6-vtok-nalezen": {
+      "text": "Odhrneš větve a ucouvneš. Pod žulovým výběžkem, těsně nad hladinou, zeje klenutý otvor, široký tak, aby jím proplula loď, a chráněný těžkými železnými česlemi. Do jeho přítmí z řeky pomalu vtéká voda. Směr poznáš jen podle listí u česlí.\n\nTady to je. Počátek celé Vodní cesty. Z promenády ho nikdo neuvidí. Kdo o něm neví, projde po nábřeží stokrát a nevšimne si ničeho.",
+      "grant": [
+        "vpust"
+      ],
+      "options": [
+        {
+          "text": "Přečíst nápis nad klenbou",
+          "next": "c6-vtok-napis",
+          "hideAfterAny": [
+            "c6-vtok-napis"
+          ]
+        },
+        {
+          "text": "Pustit do vody kus kůry",
+          "next": "c6-vtok-kura",
+          "hideAfterAny": [
+            "c6-vtok-kura"
+          ]
+        },
+        {
+          "text": "Promluvit s klukem na lavičce",
+          "next": "c6-vtok-kluk",
+          "hideAfterAny": [
+            "c6-vtok-kluk"
+          ]
+        },
+        {
+          "text": "Zastavit se a říct, co to znamená",
+          "next": "c6-vtok-rec"
+        }
+      ]
+    },
+    "c6-vtok-napis": {
+      "text": "Nad klenbou je do kamene vytesaný starý, zvětralý nápis: VPUST – 1884. Lukáš ho přečte nahlas, pak ještě jednou, pomalu. „Osmnáct osmdesát čtyři.“ Opíšeš ho do sešitu slovo po slovu. Kdosi na tohle místo myslel a chtěl, aby se vědělo, kde je.",
+      "options": [
+        {
+          "text": "Vrátit se k vtoku",
+          "next": "c6-vtok-nalezen"
+        }
+      ]
+    },
+    "c6-vtok-kura": {
+      "text": "Vytáhneš z kapsy kousek borové kůry a pustíš ho do vody. Chvíli se jen pohupuje. Potom se nepatrně posune k česlím, u pilíře na okamžik uvázne a pak pomalu vpluje do temného otvoru. Sledujete ji dlouho, dokud nezmizí. Voda pod městem pokračuje, i když se zdá stát.",
+      "options": [
+        {
+          "text": "Vrátit se k vtoku",
+          "next": "c6-vtok-nalezen"
+        }
+      ]
+    },
+    "c6-vtok-kluk": {
+      "text": "Na lavičce sedí kluk v pleteném svetru a hází plochými kamínky. Přistoupí k vám a podívá se tam, kam se díváte vy. „Ono to tam vážně teče, co?“ řekne a ukáže na vtok. „Teče,“ usměješ se. „Jen hodně pomalu.“\n\nKluk kývne, hodí kamínek a odejde. Neptal se, kdo jste. Možná mu to bylo jedno.",
+      "options": [
+        {
+          "text": "Vrátit se k vtoku",
+          "next": "c6-vtok-nalezen"
+        }
+      ]
+    },
+    "c6-vtok-rec": {
+      "text": "Chvíli stojíte a díváte se. Řeka se valí kolem a voda pomalu mizí pod zdí. Lukáš první promluví. „Takže voda přitéká odsud,“ řekne. „Celou tu dobu.“\n\n„A nikdo se nezeptal,“ odpovíš. Slyšíš to sám v sobě: nikdo se nezeptal a teď to víš. Kruh je uzavřený. Nikdo nezatleská, nikdo tomu neřekne vítězství. Jen vy dva a voda.",
+      "options": [
+        {
+          "text": "Zůstat ještě chvíli na nábřeží",
+          "next": "c6-zaver-slunce"
+        }
+      ]
+    },
+    "c6-zaver-slunce": {
+      "text": "Slunce klesá k řece a nábřeží se zbarví do oranžova. Vrby se lesknou jako ze zlata. Lukáš se opře o zeď a dívá se k mostu. „Zítra,“ řekne, „půjdeme do kina?“\n\nPodíváš se na něj. „Možná,“ řekneš a překvapí tě, že to myslíš napůl vážně. Žádné slavnostní gesto, jen večerní světlo a dva kluci, kteří mají za sebou celou cestu.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "c6-zaver"
+        }
+      ]
+    },
+    "c6-zaver": {
+      "text": "Doma rozložíš sešit. Poslední čáry. Bod 1, Vpusť u řeky, a nad ním nápis VPUST – 1884. Mapa je delší, než by kdy mohla být.\n\nCo zakreslíš do míst, kam ses nedostal?",
+      "options": [
+        {
+          "text": "Zakreslit jen to, co jsi viděl",
+          "next": "c6-zaver-jiste"
+        },
+        {
+          "text": "Zakreslit čárkovaně, co jen tušíš",
+          "next": "c6-zaver-odhad"
+        }
+      ]
+    },
+    "c6-zaver-jiste": {
+      "text": "Zakreslíš jen to, co jsi viděl na vlastní oči. Čára od vtoku vede tam, kam jsi ji sám sledoval, a dál nic. Víš, kudy voda skutečně teče, a co jen tušíš, mapa neslibuje.\n\nZítra ráno ji rozložíš na stole a rozhodneš se, co s ní uděláš.",
+      "options": [
+        {
+          "text": "Zavřít sešit a jít spát",
+          "next": "bilance"
+        }
+      ]
+    },
+    "c6-zaver-odhad": {
+      "text": "Do bílých míst zakreslíš čárkovanou čáru, kudy by voda asi mohla pokračovat, a vedle ní poznámku: ODHAD. Je to zvláštní. Čára, kterou nikdo nikdy neviděl, ti připadá skoro pravdivější než ostatní.\n\nZítra ráno mapu rozložíš na stole a rozhodneš se, co s ní uděláš.",
+      "options": [
+        {
+          "text": "Zavřít sešit a jít spát",
+          "next": "bilance"
+        }
+      ]
+    },
+    "c6-ustup-pozde": {
+      "text": "Lukáš ukáže na hodinky. „Musíme jít,“ řekne. Obrátíte se a po vlastních značkách se vrátíte k šachtě. Nahoře na třídě zrovna projíždí tramvaj a nikdo si vás nevšimne.\n\nDoma sedíš nad mapou a víš, že to půjde příště.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-ustup-mokry": {
+      "text": "Studená voda ti ztuhla na kůži. Lukáš ti půjčí svetr z tašky a oba se vydáte nahoru. Cestou se klepete, ale smějete se. „Dnes dost,“ řekne. Doma se zahřeješ čajem a víš, že to příště půjde lépe.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    },
+    "c6-ustup-chycen": {
+      "text": "Pochůzkář zvedne hlavu a zavolá: „Hej, vy dva! Tam dole nelezte, to je zakázané!“ Lukáš tě rychle popadne za rukáv a odtáhne pryč. Nevysvětlujete, nehádáte se.\n\nZa rohem se zastavíte a oba zadýcháte. „Příště se líp schováme,“ řekne.",
+      "options": [
+        {
+          "text": "Jít domů",
+          "next": "rozcestnik"
+        }
+      ]
+    }
+  }
+}

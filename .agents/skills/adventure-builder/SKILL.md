@@ -89,9 +89,11 @@ Schema:
 - Options gate progress with `"requires": ["lantern-oil", …]` (all keys must be present) and `"requiresAny": ["a", "b"]` (at least one). A locked option shows a lock and what is missing; dice steps can be gated too.
 - `"lockedIfOwned": ["lantern-oil"]` is the mirror image: the option is **hidden** (not locked) as soon as the reader owns any of those keys. Use it for **hub nodes the reader can leave and return to** — once the oil is in the bag, the "buy a vial of oil" step must not be offered again, or the reader buys a second one. It shortens the hub list as the run progresses. Never let it close every exit of a node, and do not use it to consume an item (that is `remove`).
 - `"showAfterAny": ["first-clue", "river-map"]` **hides** an option until the reader has visited at least one listed node. Use it to reveal new routes only after the reader discovers them; it works without inventory, combines with `requires`/`lockedIfOwned`, and also applies to dice steps. Node keys must exist after all chapters are merged and match exactly (including case); an empty list is invalid. Visited nodes are already in save history, which rewinds when stepping back in debug mode. Keep a usable exit from each hub even before these choices appear.
+- `"lockedIfAllOwned": ["a", "b"]` **hides** an option once the reader owns **every** listed key. Use it for a step that is finished only when a whole set is complete (e.g. "gather the four pieces of kit" once all four are in the bag). `"hideAfterAny": ["node-a"]` **hides** an option once **any** listed node has been visited (the negation of `showAfterAny`); use it for "already tried that" choices so no marker item is needed. Both are hidden, not locked; both must be nonempty, `hideAfterAny` keys must exist after chapter merging, and neither may close every exit of a node.
+- **Unknown field names are an error.** The runtime rejects any misspelled or unsupported field in the adventure and chapter files (e.g. `lockedIfOwnd`), so check spelling against this list.
 - Several options of the same node can grant *different* items and lead to the same next node — that is how you write "he answers exactly one question you ask".
 - The inventory panel is always visible while playing (fixed bar on phones, sidebar on wider screens); undiscovered entries show as `???` when `hideUndiscovered` is true.
-- Every `grant`/`remove`/`requires`/`requiresAny`/`lockedIfOwned` key must exist in `items`, and those fields are only allowed when the inventory is enabled — the runtime validates this at startup and refuses to boot otherwise.
+- Every `grant`/`remove`/`requires`/`requiresAny`/`lockedIfOwned`/`lockedIfAllOwned` key must exist in `items`, and those fields are only allowed when the inventory is enabled — the runtime validates this at startup and refuses to boot otherwise.
 - A dice step grants its `grant` when the reader rolls, not per outcome. When an outcome should change the reward, route the outcomes to different nodes that grant it. Give the dice option a real `text` (it is shown as the choice) and mark the good range with `"success": true` so the reader is told what the roll has to beat.
 - Design guidance: grant items *just before or where* they matter; always provide an alternative path when a gated option could otherwise dead-end the player; keep the catalog small (5–15 entries) by merging related things into one entry.
 
@@ -106,8 +108,9 @@ Hard requirements (the runtime validates these at startup and refuses to boot ot
 - Every `next` and every dice outcome points to an existing node.
 - Non-ending nodes have ≥ 1 option; ending nodes set `"ending": true` (options not needed).
 - Dice outcomes cover every value 1..sides with no gaps.
-- Every `showAfterAny` list is nonempty and refers to existing node keys after merging chapters.
-- Every inventory key used in `grant`/`remove`/`requires`/`requiresAny`/`lockedIfOwned` exists in `items` (only when the inventory is enabled).
+- Every `showAfterAny` and `hideAfterAny` list is nonempty and refers to existing node keys after merging chapters.
+- No unknown field names anywhere (typos are rejected).
+- Every inventory key used in `grant`/`remove`/`requires`/`requiresAny`/`lockedIfOwned`/`lockedIfAllOwned` exists in `items` (only when the inventory is enabled).
 - UTF-8 throughout — any language works.
 
 ### 6. Publish (hand these steps to the user)

@@ -5,12 +5,13 @@
   "language": "cs",
   "start": "rozcestnik-start",
   "chapters": [
-    "chapters/01-uvod-a-cizi-dvur.json",
-    "chapters/02-splav-a-hranice.json",
-    "chapters/03-povrch-a-spojenci.json",
-    "chapters/04-stinadla-podzemni-tok.json",
-    "chapters/05-kotly-a-slevarna.json",
-    "chapters/06-horni-zdymadlo-a-vtok.json",
+    "chapters/00-prolog.json",
+    "chapters/01-kapitola-01.json",
+    "chapters/02-kapitola-02.json",
+    "chapters/03-kapitola-03.json",
+    "chapters/04-kapitola-04.json",
+    "chapters/05-kapitola-05.json",
+    "chapters/06-kapitola-06.json",
     "chapters/07-bilance-a-konce.json"
   ],
   "labels": {
@@ -73,10 +74,10 @@
       },
       "vetechnik-balicek": {
         "name": "Balíček od Vetešníka",
-        "description": "Starý klíč, lístek s pořadím kroků a tyč se závažím. Řekl, že ti to půjčí na tři dny a že ví, kdo si pro to pak přijde."
+        "description": "Mosazný klíč s plochou hlavou, lístek s pořadím kroků u zdymadla a tyč správce zdymadla. Vetešník řekl: Vrať to na místo, až zjistíš, kdo to měl v ruce před tebou."
       },
       "denik-zavesnika": {
-        "name": "Závěsníkův deník",
+        "name": "Deník správce zdymadla",
         "description": "Zápisky hospodáře, ne spisovatele. Data, výšky hladiny a jména lidí, kteří nepřišli na směnu."
       },
       "svědctvi-emy": {
@@ -93,15 +94,15 @@
       },
       "vysoky": {
         "name": "Výhled shora",
-        "description": "Výhled shora ti pomohl pochopit trasu kanálu. Na podobných místech se teď lépe vyznáš."
+        "description": "Vylezl jsi výš, než ses odvážil, a ze shora jsi viděl celý prostor jako na dlani. Na podobných místech se teď lépe vyznáš."
       },
       "vpust": {
         "name": "Vpusť u řeky",
         "description": "Místo, kde voda z řeky vtéká do podzemního kanálu. Z nábřeží není vidět, ale ty už víš, kde ji hledat."
       },
       "doklady": {
-        "name": "Důkazy o trase",
-        "description": "Opis nápisu z hraničního kamene, vzorek říčního písku, náčrtek vlnovek. Věci, které můžeš položit na stůl jako nezvratný důkaz."
+        "name": "Opis značek z hraničního patníku",
+        "description": "Tři vlnovky na jedné straně kamene a cizí kamenická značka na druhé, opsané do sešitu. Věc, kterou můžeš položit na stůl jako důkaz, že hranice města kdysi vedla jinudy."
       }
     }
   },
