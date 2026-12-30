@@ -1,7 +1,7 @@
 {
   "nodes": {
     "rozcestnik-start": {
-      "text": "Stojíš v pokoji u okna. Do večera zbývá ještě pár hodin. Na druhé straně ulice leží za dřevěným plotem cizí dvůr Novákových a v něm tichá, hluboká hladina.\n\nMáš v zásuvce starou černou svítilnu se spraveným vypínačem a v hlavě spoustu nezodpovězených otázek. Z okna vidíš dřevěný schod u vody a kamennou římsu mizející pod temnou klenbou.\n\nOtázka zní: s čím se tam vydáš? Nebo se na celou věc vykašlat a jít s kluky ven.",
+      "text": "(final 1.0) Stojíš v pokoji u okna. Do večera zbývá ještě pár hodin. Na druhé straně ulice leží za dřevěným plotem cizí dvůr Novákových a v něm tichá, hluboká hladina.\n\nMáš v zásuvce starou černou svítilnu se spraveným vypínačem a v hlavě spoustu nezodpovězených otázek. Z okna vidíš dřevěný schod u vody a kamennou římsu mizející pod temnou klenbou.\n\nOtázka zní: s čím se tam vydáš? Nebo se na celou věc vykašlat a jít s kluky ven.",
       "grant": [
         "lampa"
       ],
