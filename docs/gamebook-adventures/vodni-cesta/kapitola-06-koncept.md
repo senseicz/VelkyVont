@@ -1,8 +1,8 @@
 # Kapitola 6: Horní zdymadlo a Vpusť u řeky (koncept)
 
-Pracovní soubor pro **Kapitolu 6 = Úsek 1** (od Bodu 2, servisní šachty u Rozdělovací, proti proudu přes Horní zdymadlo až k Vtoku u řeky, **Bod 1**). Kapitola je **spolu**: Jarek jde s **Lukášem**. Je to finále celé trasy. Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/06-kapitola-06.json` (uzly `c6-…`, 65 obrazovek). Tento koncept je po napsání jen referenční; při rozporu platí JSON. Odchylky jsou v § 14.
+Pracovní soubor pro **Kapitolu 6 = Úsek 1** (od Bodu 6, servisní šachty u Rozdělovací, proti proudu přes Horní zdymadlo až k Vtoku u řeky, **Bod 7**). Kapitola je **spolu**: Jarek jde s **Lukášem**. Je to finále celé trasy. Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/06-kapitola-06.json` (uzly `c6-…`, 65 obrazovek). Tento koncept je po napsání jen referenční; při rozporu platí JSON. Odchylky jsou v § 14.
 
-Souvislosti: `adventure.md` (§ 0, § 3a, § 3b, § 7 bilance), `world.md` (Horní zdymadlo, Vpusť u řeky), `kapitola-05-koncept.md` (Bod 2, výstup na třídu).
+Souvislosti: `adventure.md` (§ 0, § 3a, § 3b, § 7 bilance), `world.md` (Horní zdymadlo, Vpusť u řeky), `kapitola-05-koncept.md` (Bod 6, výstup na třídu).
 
 ---
 
@@ -12,7 +12,7 @@ Souvislosti: `adventure.md` (§ 0, § 3a, § 3b, § 7 bilance), `world.md` (Horn
 |---|---|
 | Role | **Spolu**: Jarek + Lukáš. Lukáš je u řeky doma: zná nábřeží, přehradu, vrby a lidi. |
 | Vstup | Z rozcestníku po `c5-zaver`. Začíná ve škole: Lukášův děda a pohlednice z nábřeží. |
-| Cíl | Projít Horním zdymadlem, vyjít portálem na horní nábřeží a **najít Vtok u řeky** (**Bod 1**). Zavřít kruh: vtok, zdymadla, splav. |
+| Cíl | Projít Horním zdymadlem, vyjít portálem na horní nábřeží a **najít Vtok u řeky** (**Bod 7**). Zavřít kruh: vtok, zdymadla, splav. |
 | Pointa na konci | Kámen s nápisem **VPUST – 1884**, česle a pomalá hladina. Kdo o místě neví, projde stokrát. Lukáš: „Takže voda přitéká odsud.“ Jarek: „A nikdo se nezeptal.“ |
 | Hlavní hádanky | (1) Horní zdymadlo: samočinná protipovodňová vrata, plovák a protizávaží, naplavené dříví v obtoku. (2) Vpusť: skrytá za žulovým výběžkem a vrbami, najít podle tří stop. |
 | Dva přístupy | **Zdola** (šachta, koryto, zdymadlo, portál) a **shora** (průzkum nábřeží). Vtok lze najít i bez zdymadla, ale pak chybí uzavření kruhu (viz § 11). |
@@ -62,7 +62,7 @@ Na kameni pod klenbou stojí **VPUST – 1884**. Kruh je uzavřený. Večerní s
 
 | Položka | Využití v kapitole |
 |---|---|
-| `mapa` | Zápis Bodu 1, zdymadla a trasy. Uzavření kruhu. |
+| `mapa` | Zápis Bodu 7, zdymadla a trasy. Uzavření kruhu. |
 | `splav` | Jarek ho už má (Kapitola 3). Podmínka pro `konec-cela-trasa`. |
 | `vpust` | **Uděluje se v `vtok-nalezen`.** |
 | `svědctvi-lukase` | Lukáš za Jarkem jde (uvod). Některé volby jen s ním. |
@@ -276,7 +276,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 
 - **Vstup z rozcestníku:** „V pondělí se zeptat Lukáše na dědovy věci“ (`showAfterAny: [c5-zaver]`, `hideAfterAny: [c6-zaver-jiste, c6-zaver-odhad]`).
 - **Inventář:** `vpust`. `splav` už má. `mapa` rozšířena.
-- **Mapa:** Bod 1 odemčen. Trasa kompletní.
+- **Mapa:** Bod 7 odemčen. Trasa kompletní.
 - **Bilance** (`chapters/07…json`, uzel `bilance`): vstup po `c6-zaver-jiste` nebo `c6-zaver-odhad`. Podmínky konců:
   - `konec-cela-trasa`: `mapa` + `vpust` + `splav` a `showAfterAny: [c6-zd-otevreno]` (nahrazuje starý `k8-7`).
   - `konec-ema`: `mapa` + `svědctvi-emy` (`showAfterAny: [ema]`).

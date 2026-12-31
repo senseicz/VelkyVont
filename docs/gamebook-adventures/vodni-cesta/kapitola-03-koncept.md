@@ -1,6 +1,6 @@
 # Kapitola 3: Splav a hraniční potok (koncept)
 
-Pracovní soubor pro **Kapitolu 3 = Úsek 6** (od Bodu 7, Výtokový splav, proti proudu k Bodu 6, Dok Staré slévárny v Kotlech). Kapitola je **spolu**: Jarek jde s **Lukášem**. Je to první společná výprava. Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/03-kapitola-03.json` (uzly `c3-…`). Tento koncept je po napsání jen referenční (kostra a rozhodnutí); při rozporu platí JSON.
+Pracovní soubor pro **Kapitolu 3 = Úsek 6** (od Bodu 4, Výtokový splav, proti proudu k Bodu 5, Dok Staré slévárny v Kotlech). Kapitola je **spolu**: Jarek jde s **Lukášem**. Je to první společná výprava. Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/03-kapitola-03.json` (uzly `c3-…`). Tento koncept je po napsání jen referenční (kostra a rozhodnutí); při rozporu platí JSON.
 
 Souvislosti: `adventure.md` (§ 0, § 3a, § 3b), `world.md` (**Město a jeho okraje**, geografie), `kapitola-02-koncept.md` (předchozí kapitola), `kapitola-04-koncept.md` (navazující sólo kapitola).
 
@@ -13,7 +13,7 @@ Souvislosti: `adventure.md` (§ 0, § 3a, § 3b), `world.md` (**Město a jeho ok
 | Role | **Spolu**: Jarek + Lukáš. Lukáš je obyčejný kamarád, bez tajností. Je to první kapitola, kde pomáhá. |
 | Den | **Pátek.** V sobotu ráno Lukáš s rodiči odjíždí **vlakem** na víkend za tetou. Proto se výprava koná hned po škole. |
 | Vstup | Z rozcestníku po `c2-zaver`. Začíná v pátek ráno ve škole (společná úvaha: „kanál musí někde končit“). |
-| Cíl | Dostat se **od konce kanálu proti proudu** až do Doku Staré slévárny a vyjít na uhelnou rampu v Kotlech. Odemknout **Bod 7** (splav) a **Bod 6** (dok). |
+| Cíl | Dostat se **od konce kanálu proti proudu** až do Doku Staré slévárny a vyjít na uhelnou rampu v Kotlech. Odemknout **Bod 4** (splav) a **Bod 5** (dok). |
 | Pointa na konci | Před nimi stojí zavřená vrata Dolního zdymadla, které leží **ve Stínadlech**. Cesta tedy vede zpátky domů pěšky přes Stínadla, ne přes splav. Zdymadlo je úkol pro Jarka samotného (Kapitola 4). |
 | Hlavní hádanka | Jak se **ve dvou** dostat přes práh splavu proti proudu (lano s Lukášem, nebo opravené lávky). |
 | Vedlejší linka | **Mapa města**: ujistit se, že potok za Stínadly je přirozený odtok, a najít nejrychlejší cestu k němu. Lukáš mapu nemá, má ji zeměpisář (drobná zápletka). |
@@ -214,7 +214,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | ustup-pozde | Rozumný ústup. Lukáš musí domů. | → rozcestnik | Den se nezapočte. |
 | ustup-mokry | Kluci mokří, zpátky domů. | → rozcestnik | Den se nezapočte. |
 
-### E. Dok Staré slévárny, Bod 6 (13)
+### E. Dok Staré slévárny, Bod 5 (13)
 
 | ID | Obsah | Volby | Podmínky / poznámky |
 |---|---|---|---|
@@ -239,7 +239,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | **zaver-cesta** | Delší scéna (jeden uzel, asi 600 slov): pěšky domů přes Stínadla. Jarek ukazuje Lukášovi pár míst (Provaznická, Ostružnický dvůr s pumpou, Sirotčí dvůr, ústí Ztracené uličky s plotem k Bílým domům, věž v Podzvoničním) a **vypráví jen to, co skutečně ví**, tedy málo. Na konci poprvé mluví o Stínadlech *spolu*, ne nad sebou: základ pro přátelství. K Rozdělovací už se nemusí stát nic zvláštního. | → zaver-lukas | Pěšky, ne přes splav a ne tramvají. Návrat do světa Stínadel pro hráče. |
 | **zaver-lukas** | Rozloučení na Rozdělovací. Lukáš: „Zítra v sedm vlak. V neděli večer jsem zpátky. Ale doma chci vidět mapu.“ Půjčí Jarkovi **hodinky**: „Vrať mi je v pondělí.“ | → zaver-svedectvi | Zdůvodnění sólo Kapitoly 4. |
 | **zaver-svedectvi** | Jarek doma: mapa, Lukáš „zapsán“ do sebe. | → zaver | `grant`: `svědctvi-lukase`. |
-| **zaver** | Mapa: Bod 6, Bod 7, zavřené zdymadlo. Co zakreslit? | → zaver-jiste; → zaver-odhad | Poctivost mapy. |
+| **zaver** | Mapa: Bod 5, Bod 4, zavřené zdymadlo. Co zakreslit? | → zaver-jiste; → zaver-odhad | Poctivost mapy. |
 | **zaver-jiste** | Jen co viděli. `grant`: `splav`. | → rozcestnik | **Konec kapitoly.** Odemkne Kapitolu 4 (Kotly, a Vetešník, pokud ho Jarek ještě nezná). |
 | zaver-odhad | I odhad. `grant`: `splav`. | → rozcestnik | Stejný mechanický následek. |
 
@@ -291,7 +291,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 ## 11. Napojení na zbytek hry
 
 - **Vstup z rozcestníku:** volba „V pátek ve škole zkusit Lukáše: kudy ta voda odtéká?“ (`showAfterAny: [c2-zaver]`, `hideAfterAny: [c3-zaver]`).
-- **Mapa:** Bod 7 a Bod 6 odemčeny (přístupové body 6 a 7).
+- **Mapa:** Bod 4 a Bod 5 odemčeny (přístupové body 4 a 5).
 - **Inventář:** `svědctvi-lukase`, `splav`.
 - **Vetešník:** volba v rozcestníku (epizoda Kapitoly 4) se odemkne po `k1-rozhovor`, `ema` **nebo** `c3-dok-napoveda`.
 - **Odemkne:** Kapitolu 4 (Dolní zdymadlo a Kotly, sólo). Volba v rozcestníku „Do Kotlů, k dolnímu zdymadlu“ (`showAfterAny: [c3-zaver]`).

@@ -1,6 +1,6 @@
 # Kapitola 2: Cechovní síň (koncept)
 
-Pracovní soubor pro **Kapitolu 2 = Úsek 4** (Stará náplavka, Bod 4, po Barvířské náměstíčko, Bod 5). Kapitola je **sólo** (Jarek jde sám). Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/02-kapitola-02.json` (uzly `c2-…`). Tento koncept je po napsání jen referenční (kostra a rozhodnutí); při rozporu platí JSON.
+Pracovní soubor pro **Kapitolu 2 = Úsek 4** (Stará náplavka, Bod 2, po Barvířské náměstíčko, Bod 3). Kapitola je **sólo** (Jarek jde sám). Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/02-kapitola-02.json` (uzly `c2-…`). Tento koncept je po napsání jen referenční (kostra a rozhodnutí); při rozporu platí JSON.
 
 Souvislosti: `adventure.md` (hlavní design, § 0 terminologie, § 3a čas, § 3b Lukáš), `world.md` (kánon), `rozsireni-plan.md` (původní plán).
 
@@ -11,8 +11,8 @@ Souvislosti: `adventure.md` (hlavní design, § 0 terminologie, § 3a čas, § 3
 | Bod | Rozhodnuto |
 |---|---|
 | Role | Sólo. Lukáš se učí na test (viz § 10). Ema je **jen na povrchu** (Dvůr Sedmi klik), do podzemí s Jarkem nejde. |
-| Vstup | Bod 4 (Stará náplavka). Z rozcestníku po dokončení Kapitoly 1 (`u3-navrat`). |
-| Cíl | Najít stupadla pod poklopem na Barvířském náměstíčku a vyjít na povrch: **Bod 5**. |
+| Vstup | Bod 2 (Stará náplavka). Z rozcestníku po dokončení Kapitoly 1 (`u3-navrat`). |
+| Cíl | Najít stupadla pod poklopem na Barvířském náměstíčku a vyjít na povrch: **Bod 3**. |
 | Pointa na konci | Hlavní větev pokračuje dál po proudu do **zcela zatopené propusti**. Dál po proudu to nejde. Jarek to ví, ale musí na to jinou cestou (Kapitola 3 s Lukášem). |
 | Hádanka | Rozpoznání hlavní větve v Cechovní síni podle sedimentu, tahu vody a dalších stop. Odpadní stoka nese černý kal, náhon je slepý a zanesený listím, hlavní kanál má jemný říční písek a třísku, která pomalu plove. |
 | Délka | **72 obrazovek**, z toho nejkratší průchod 15, běžný první průchod 25–35. Hodně částí nejde vidět na první průchod. |
@@ -28,7 +28,7 @@ Dvůr Sedmi klik je malý svět sám pro sebe: brána, jejíž kliky klamou, pav
 
 Podzemí je plné stop dávných obyvatel. V odtoku z prádelny se hřeje voda a za mřížemi někdo kdysi zřídil **klubovnu**. Barvíři po sobě zanechali štolu se zbytky pigmentu a prázdnou cechovní truhlou. Teprve v **Cechovní síni** se kanál rozdělí do tří ramen a Jarek musí poznat, kudy vede hlavní cesta. Odpadní stoka skrývá ztracené věci, jakoby je tam splavilo celé Stínadla. Náhon je slepý. Hlavní větev končí dvěma překvapeními: železnými stupadly nahoru a zatopenou propustí, která dál po proudu nepustí.
 
-Vyleze na povrch pod poklopem na Barvířském náměstíčku. Je to nejmenší náměstíčko na světě, kde je slyšet všechno najednou. Mapa se rozroste o Bod 4 a Bod 5. Cesta po proudu se ale zastavila a Jarek potřebuje druhou hlavu.
+Vyleze na povrch pod poklopem na Barvířském náměstíčku. Je to nejmenší náměstíčko na světě, kde je slyšet všechno najednou. Mapa se rozroste o Bod 2 a Bod 3. Cesta po proudu se ale zastavila a Jarek potřebuje druhou hlavu.
 
 **Téma kapitoly:** poctivé mapování. Jarek zakresluje jen to, co viděl. Vedlejší téma: *co zůstává po lidech, kteří tu byli před tebou* (cechy, kluci, nálezy) a co se s tím smí dělat (nechat, vzít, opsat).
 
@@ -44,7 +44,7 @@ Vyleze na povrch pod poklopem na Barvířském náměstíčku. Je to nejmenší 
               ├─► [výlet jiný den] BARVÍŘSKÉ NÁMĚSTÍČKO (hub B): lucerna, výloha, studna, poklop
               │
               ▼
- STARÁ NÁPLAVKA (Bod 4)
+ STARÁ NÁPLAVKA (Bod 2)
  │
  ├─ pravá římsa (tichá) ─┐
  ├─ shnilá lávka (hluk)  ├─► PRÁDELNÍ ODTOK ─► (odbočka) prádelna ─► KLUBOVNA
@@ -55,7 +55,7 @@ Vyleze na povrch pod poklopem na Barvířském náměstíčku. Je to nejmenší 
    │
    ├─► levé rameno: ODPADNÍ STOKA (smrad, kal) ─► roštová komora (ztracené věci, odznak) ─► slepý konec
    ├─► pravé rameno: NÁHON (zazděný, listí) ─► mlýnská komora (vyřezaný šíp) ─► slepý konec
-   └─► střední rameno: HLAVNÍ VĚTEV ─► stupadla (vzhůru k poklopu, Bod 5)
+   └─► střední rameno: HLAVNÍ VĚTEV ─► stupadla (vzhůru k poklopu, Bod 3)
                                    └► zatopená propust (dál po proudu nejde)
 ```
 
@@ -140,7 +140,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | posta | **Provázková pošta**: koš na provaze, vzkazy křídou. | → pavlac | Artefakt 1. |
 | sklep | Uhelný sklep, schody, černý mour. Odbočka. | → sklep-klice; → naplavka „Zadním schodištěm“; → dvur | Alternativní sestup k vodě. |
 | sklep-klice | **Sedm klíčů** na hřebících, vzkaz „Kdo bere, nechá jiný“. | → sklep | Artefakt 2. |
-| **naplavka** | Stará náplavka (Bod 4): šest žulových schodů, vrátka se západkou. Ema nechala špunt plavat u schodu. | → pod-1 (`requires` lampa, provaz, kreda); → sin-1 „Po svých značkách rovnou k síni“ (`showAfterAny` [pod-znacka]); → dvur | Artefakt 3. Sestup vyžaduje výbavu. |
+| **naplavka** | Stará náplavka (Bod 2): šest žulových schodů, vrátka se západkou. Ema nechala špunt plavat u schodu. | → pod-1 (`requires` lampa, provaz, kreda); → sin-1 „Po svých značkách rovnou k síni“ (`showAfterAny` [pod-znacka]); → dvur | Artefakt 3. Sestup vyžaduje výbavu. |
 
 ### B. Povrch: Barvířské náměstíčko (5)
 
@@ -151,7 +151,7 @@ Povrchový výlet **jiný den než sestup**. Dává stopy do hádanky.
 | nam | Náměstíčko: křivá lucerna, zazděná výloha, studna, poklop. | → nam-slyseni; → nam-vyloha; → nam-poklop; → nam-lampar; → rozcestnik „Jít domů“ | `showAfterAny: [ema-namesti]` v hubu `dvur`. |
 | nam-slyseni | Poslouchat u studny a poklopu: kapání vlevo, šum uprostřed, dutý hukot vpravo. | → nam | Stopa č. 5 hádanky (§ 6). |
 | nam-vyloha | Zazděná výloha, cechovní znak barvířů. Za cihlami šmouha kříže. | → nam | Artefakt 11. Odemkne štolu (`c2-stola-1`). |
-| nam-poklop | Litinový poklop, ze spodu zamčený západkou. Nejde otevřít. | → nam | Příprava na Bod 5. |
+| nam-poklop | Litinový poklop, ze spodu zamčený západkou. Nejde otevřít. | → nam | Příprava na Bod 3. |
 | nam-lampar | Soumrak. Lampář zapaluje křivou lucernu, vypráví o klucích u studny. Je čas jít domů. | → rozcestnik | Artefakt 5. Konec výletu. |
 
 ### C. Podzemí: od náplavky k síni (13)
@@ -226,14 +226,14 @@ Povrchový výlet **jiný den než sestup**. Dává stopy do hádanky.
 | stupadla-pad-2 | Sklouzne znovu. Druhý neúspěch. | → stupadla-1 | |
 | stupadla-lano | Jisté, pomalé, zdlouhavé vylézání s lanem uvázaným k dolní příčce. | → stupadla-2 | Zárukou postupu. |
 | **stupadla-2** | Šachta, poklop, západka zespoda. Jarek ji uvolní. | → bod5 | |
-| **bod5** | Barvířské náměstíčko z poklopu, soumrak, studna a křivá lucerna. Bod 5 je odemčen. | → zaver | |
+| **bod5** | Barvířské náměstíčko z poklopu, soumrak, studna a křivá lucerna. Bod 3 je odemčen. | → zaver | |
 
 ### I. Závěr a ústupy (7)
 
 | ID | Obsah | Volby | Podmínky / poznámky |
 |---|---|---|---|
 | **zaver** | Doma nad sešitem. Co zakreslit? | → zaver-jiste „Jen to, co jsem viděl“; → zaver-odhad „I domněnku, kudy to asi vede“ | Poctivost mapy. |
-| **zaver-jiste** | Zakreslen Bod 4, Bod 5, propust označena jako „neprůchodná“. Nápad: potřebuji druhou hlavu. | → rozcestnik | **Konec kapitoly.** Odemkne Kapitolu 3. |
+| **zaver-jiste** | Zakreslen Bod 2, Bod 3, propust označena jako „neprůchodná“. Nápad: potřebuji druhou hlavu. | → rozcestnik | **Konec kapitoly.** Odemkne Kapitolu 3. |
 | zaver-odhad | Zakreslen odhad dalšího průběhu (čárkovaně). | → rozcestnik | Stejný mechanický následek. Tónově rozdílný. |
 | ustup-mokry | Mokrý a prochladlý návrat domů. | → rozcestnik | Den se nezapočte. |
 | ustup-pozde | Světlo dochází, rozumný ústup. | → rozcestnik | Den se nezapočte. |
@@ -287,9 +287,9 @@ Povrchový výlet **jiný den než sestup**. Dává stopy do hádanky.
 
 ## 11. Napojení na zbytek hry
 
-- **Vstup z rozcestníku:** volba „Bod 4: po proudu“ s `showAfterAny: [u3-navrat]`, `hideAfterAny: [c2-dvur]` (první) a `showAfterAny: [c2-dvur]`, `hideAfterAny: [c2-zaver]` (opakovaně).
+- **Vstup z rozcestníku:** volba „Bod 2: po proudu“ s `showAfterAny: [u3-navrat]`, `hideAfterAny: [c2-dvur]` (první) a `showAfterAny: [c2-dvur]`, `hideAfterAny: [c2-zaver]` (opakovaně).
 - **Konec kapitoly:** `c2-zaver-jiste` / `c2-zaver-odhad`. V rozcestníku se objeví volba „Zítra ve škole zkusit Lukáše: kudy ta voda odtéká?“ (`showAfterAny: [c2-zaver]`). Tuto volbu přijme Kapitola 3.
-- **Mapa:** Bod 4 a Bod 5 odemčeny. Bod 6 se otevře až v Kapitole 3.
+- **Mapa:** Bod 2 a Bod 3 odemčeny. Bod 5 se otevře až v Kapitole 3.
 - **Doplnění baterie:** volba v rozcestníku „Ve škole si vzít novou baterii“ (`lockedIfOwned: [baterie]`) vede do `c2-baterie-nova`.
 - **Inventář:** `kredova-znacka`, `vysoky`.
 - **Staré uzly:** Úsek 4 v původním konceptu neexistuje, takže přepisovat není co. Hub rozcestníku je třeba doplnit o volby výše.
