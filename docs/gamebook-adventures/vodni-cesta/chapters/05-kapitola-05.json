@@ -1,7 +1,7 @@
 {
   "nodes": {
     "c5-uvod": {
-      "text": "V pondělí ráno čeká Lukáš u šatny. Je zpátky z víkendu u tety, trochu opálený, s kapsou plnou jízdenek, které si nechal na památku. „Tak jak bylo?“ zeptá se a natáhne ruku. „Hodinky.“\n\nMáš je v kapse a celý víkend ti na ně tikalo v hlavě víc, než bys čekal.",
+      "text": "V pondělí ráno čeká Lukáš u šatny. Je zpátky z víkendu u tety, trochu opálený, s kapsou plnou jízdenek, které si nechal na památku. „Tak jak bylo?“ zeptá se a natáhne ruku. „Hodinky.“\n\nMáš je v kapse a celý víkend ti jejich tikání znělo v hlavě víc, než bys čekal.",
       "options": [
         {
           "text": "Vrátit mu hodinky",
@@ -14,7 +14,7 @@
       ]
     },
     "c5-uvod-hodinky": {
-      "text": "Podáš mu je a Lukáš si je rovnou připne na zápěstí, jako by se mu vrátila ztracená součást ruky. „Tikají dobře,“ pochválí je. „Tak povídej.“\n\nO přestávce a pak ještě cestou do třídy mu vyprávíš o sobotě a neděli: o Vetešníkovi a jeho bedně, o Kotlích, o zdymadle a o propusti, kde se čára na mapě po obou stranách zastavila s necelými dvaceti kroky mezi sebou. Lukáš poslouchá a nepřerušuje. Jen dvakrát hvízdne mezi zuby.",
+      "text": "Podáš mu je a Lukáš si je rovnou připne na zápěstí, jako by se mu vrátila ztracená součást ruky. „Tikají dobře,“ pochválí je. „Tak povídej.“\n\nO přestávce a pak ještě cestou na hodinu mu vyprávíš o sobotě a neděli: o Vetešníkovi a jeho bedně, o Kotlích, o zdymadle a o propusti, kde se čára na mapě po obou stranách zastavila s necelými dvaceti kroky mezi sebou. Lukáš poslouchá a nepřerušuje. Jen dvakrát hvízdne mezi zuby.",
       "options": [
         {
           "text": "Ukázat mu rozkreslenou mapu",
@@ -23,7 +23,7 @@
       ]
     },
     "c5-skola-plan": {
-      "text": "Lukáš dlouho studuje sešit. Prstem sleduje čáru od splavu ke zdymadlu a zpátky k Barvířskému náměstíčku. „Zbývá to nahoře,“ řekne. „Od tvého cizího dvora proti proudu. Tam, kde to tehdy spadlo.“\n\nPřikývneš. Zával z prvního dne jsi nikdy nepřekonal.\n\n„To je pod Rozdělovací,“ pokračuje Lukáš. „Skoro pod mou čtvrtí. Ve středu po škole. Jenže nejdřív ti chci ukázat, kudy tě budu tahat. Abys věděl, kde to je, když řeknu Bílé domy.“",
+      "text": "Lukáš dlouho studuje sešit. Prstem sleduje čáru od splavu ke zdymadlu a zpátky k Barvířskému náměstíčku. „Zbývá to nahoře,“ řekne. „Od tvého cizího dvora proti proudu. Tam, kde to tehdy spadlo.“\n\nPřikývneš. Zával z prvního dne jsi nikdy nepřekonal.\n\n„To je pod Rozdělovací,“ pokračuje Lukáš. „Skoro pod mou čtvrtí. Ve středu po škole. Jenže nejdřív ti chci ukázat, kudy půjdeme. Abys věděl, kde to je, když řeknu Bílé domy.“",
       "options": [
         {
           "text": "Domluvit, co řeknete doma",
@@ -66,7 +66,7 @@
       ]
     },
     "c5-bd-1": {
-      "text": "Bílé domy jsou rovné jako pravítko. Ulice se kříží v pravých úhlech, na každém rohu je tabulka s názvem a podél chodníků stromořadí s lampami ve stejných odstupech. Lukáš jde vpředu a mluví, jako by předváděl vlastní pokoj. „Kam nejdřív? Čas máme, ale každá zastávka ho ukousne. Zhruba čtvrt hodiny.“",
+      "text": "Bílé domy jsou rovné jako pravítko. Ulice se kříží v pravých úhlech, na každém rohu je tabulka s názvem a podél chodníků stromořadí a lampy ve stejných odstupech. Lukáš jde vpředu a mluví, jako by předváděl vlastní pokoj. „Kam nejdřív? Čas máme, ale každá zastávka ho ukousne. Zhruba čtvrt hodiny.“",
       "options": [
         {
           "text": "Přečíst si tabulky s názvy ulic",
@@ -133,7 +133,7 @@
       ]
     },
     "c5-bd-cinzak": {
-      "text": "Lukášův dům je třípatrový činžák s průjezdem a dvorkem, kde stojí lavička, bidlo na koberce a domovnice s koštětem. „Dobrý den,“ pozdraví Lukáš a domovnice si tě změří, ale nic neřekne. V druhém patře otevře jeho máma dveře a bez ptaní nabídne koláč.\n\nSedíš v cizí kuchyni, kde všechno voní máslem, a je ti rozpačitě dobře. Když odcházíte, Lukáš ti stiskne rameno. Čtvrt hodiny uteklo, ale nikdo nespěchal.",
+      "text": "Lukášův dům je třípatrový činžák s průjezdem a dvorkem, kde stojí lavička, bidlo na koberce a domovnice s koštětem. „Dobrý den,“ pozdraví Lukáš a domovnice si tě změří, ale nic neřekne. V druhém patře otevře jeho máma dveře a bez ptaní nabídne koláč.\n\nSedíš v cizí kuchyni, kde všechno voní máslem, a je ti rozpačitě dobře. Když odcházíte, Lukáš tě poklepe po rameni. Čtvrt hodiny uteklo, ale nikdo nespěchal.",
       "options": [
         {
           "text": "Vrátit se na hlavní ulici",
@@ -169,7 +169,7 @@
       ]
     },
     "c5-bd-nabrezi": {
-      "text": "Ulice končí nábřežím. Žulová zeď, vrby a pod nimi pomalá široká řeka. „Tady někde vtéká voda do kanálu,“ ukáže Lukáš. Rozhlížíš se, ale není vidět nic: jen kámen, listí a zábradlí.\n\nVoda se pod vámi tiše valí a ty víš, že kus po proudu je zvuk, který ti nedal spát. Nikdo tu nic neukrývá. Jen se tu nikdo neptal. Čtvrt hodiny uběhla.",
+      "text": "Ulice končí nábřežím. Žulová zeď, vrby a pod nimi pomalá široká řeka. „Tady někde vtéká voda do kanálu,“ ukáže Lukáš. Rozhlížíš se, ale není vidět nic: jen kámen, listí a zábradlí.\n\nVoda se pod vámi tiše valí a ty víš, že o kus dál po proudu je místo, jehož zvuk ti nedával spát. Nikdo tu nic neukrývá. Jen se tu nikdo neptal. Čtvrt hodiny uběhla.",
       "options": [
         {
           "text": "Vrátit se na hlavní ulici",
@@ -178,7 +178,7 @@
       ]
     },
     "c5-bd-soused": {
-      "text": "Z okna prvního patra se vyklání sousedka s prachovkou. „Lukáši, kdo je ten kluk ze Stínadel?“ zavolá dolů, ne nepřátelsky, spíš zvědavě. Lukáš se ani nezarazí. „To je můj kamarád Jarek.“\n\nSousedka kývne a zmizí. V Bílých domech si dospělí všímají dětí, to ti dojde tak jasně, jako by ti to vysvětlila. Až budete vylézat na třídu, bude se na vás dívat víc oken, než je ti milé. Pár minut zdržení.",
+      "text": "Z okna prvního patra se vyklání sousedka s prachovkou. „Lukáši, kdo je ten kluk ze Stínadel?“ zavolá dolů, ne nepřátelsky, spíš zvědavě. Lukáš se ani nezarazí. „To je můj kamarád Jarek.“\n\nSousedka kývne a zmizí. V Bílých domech si dospělí všímají dětí, to ti dojde tak jasně, jako by ti to vysvětlila. Až budete vylézat na Rozdělovací třídu, bude se na vás dívat víc oken, než je ti milé. Pár minut zdržení.",
       "options": [
         {
           "text": "Vrátit se na hlavní ulici",
@@ -262,7 +262,7 @@
       ]
     },
     "c5-roz-zastavka": {
-      "text": "Zastávka má lavičku, přístřešek a jízdní řád v plechové schránce. Na lavičce sedí stará paní s košíkem a dva kluci ze třídy, ale jsou zabraní do hovoru a ani vás nevidí. Lukáš ti ukáže, kde tramvaj zastavuje. „Kdo tu čeká, ten se dívá,“ řekne tiše. „Nikdo tu nemá co dělat, kromě čekání.“\n\nPrázdná zastávka nikdy není prázdná, to je nová věc, kterou si zapamatuješ.",
+      "text": "Zastávka má lavičku, přístřešek a jízdní řád v plechové schránce. Na lavičce sedí stará paní s košíkem a dva kluci ze třídy, ale jsou ponoření do hovoru a ani vás nevidí. Lukáš ti ukáže, kde tramvaj zastavuje. „Kdo tu čeká, ten se dívá,“ řekne tiše. „Nikdo tu nemá co dělat, kromě čekání.“\n\nPrázdná zastávka nikdy není prázdná, to je nová věc, kterou si zapamatuješ.",
       "options": [
         {
           "text": "Podívat se na jízdní řád",
@@ -275,7 +275,7 @@
       ]
     },
     "c5-roz-rad": {
-      "text": "Vedle zastávky je dřevěná tabule a na ní křídou psaný jízdní řád: časy odjezdu, příjezdu a drobným písmem odchylky. Lukáš vytáhne zápisník s tužkou a opisuje.\n\n„Dvě a půl minuty mezi jedním a druhým směrem,“ šeptá. „Pak patnáct, pak tři. Když to vím, vím, kdy to nad závalem nebude duněť.“ Počítá si to a pak podtrhne dvakrát. Mezi tramvajemi se dá pracovat.",
+      "text": "Vedle zastávky je dřevěná tabule a na ní křídou psaný jízdní řád: časy odjezdů a příjezdů a drobným písmem odchylky. Lukáš vytáhne zápisník s tužkou a opisuje.\n\n„Dvě a půl minuty mezi jedním a druhým spojem,“ šeptá. „Pak patnáct, pak tři. Když to vím, vím, kdy to nad závalem nebude dunět.“ Počítá si to a pak podtrhne dvakrát. Mezi tramvajemi se dá pracovat.",
       "options": [
         {
           "text": "Vrátit se na třídu",
@@ -293,7 +293,7 @@
       ]
     },
     "c5-roz-metar": {
-      "text": "Metař se opírá o koště a sbírá z kolejí listí. „Vy dva, kam jdete?“ zeptá se vlídně. „Domů,“ odpoví Lukáš a je to v zásadě pravda. Metař kývne. „Pozor na koleje. A když uvidíš rozbitou lampu na rohu, řekni to domovníkovi. Jinak to zůstane tak třeba měsíc.“\n\nOdejde šoupavým krokem. Tak málo stačí, aby dospělý odešel. Pár minut.",
+      "text": "Metař se opírá o koště a zametá z kolejí listí. „Vy dva, kam jdete?“ zeptá se vlídně. „Domů,“ odpoví Lukáš a je to v zásadě pravda. Metař kývne. „Pozor na koleje. A když uvidíš rozbitou lampu na rohu, řekni to domovníkovi. Jinak to zůstane tak třeba měsíc.“\n\nOdejde šoupavým krokem. Tak málo stačí, aby dospělý odešel. Pár minut.",
       "options": [
         {
           "text": "Vrátit se na třídu",
@@ -318,7 +318,7 @@
       ]
     },
     "c5-roz-poklop-patnik": {
-      "text": "„Stejná značka,“ řekne Lukáš pomalu. „Jako na patníku v údolí. Tři vlnovky.“\n\nPatník stojí na hranici, kde dřív končilo město, a poklop uprostřed třídy. Kdosi značil stejnou rukou. Možná nic neznamená, možná je to pečeť plavební správy. Lukáš zapíše do zápisníku: patník, poklop. Obě místa patří k sobě.",
+      "text": "„Stejná značka,“ řekne Lukáš pomalu. „Jako na patníku v údolí. Tři vlnovky.“\n\nPatník stojí na hranici, kde dřív končilo město, a poklop uprostřed třídy. Kdosi obě místa označil stejnou rukou. Možná nic neznamená, možná je to pečeť plavební správy. Lukáš zapíše do zápisníku: patník, poklop. Obě místa patří k sobě.",
       "options": [
         {
           "text": "Vrátit se na třídu",
@@ -336,7 +336,7 @@
       ]
     },
     "c5-roz-most": {
-      "text": "Kousek od zastávky vede přes třídu malý most, nebo spíš zábradlí nad mělkou rýhou. Lukáš ukáže pod něj. „Tamhle kanál nějak podchází,“ vysvětluje. „Jsou to jen tři cihlové oblouky.“\n\nPod dlažbou cítíš hluboké dunění. Tam dole je klenba, kterou chcete projít, a nad ní tramvaje. Pár minut.",
+      "text": "Kousek od zastávky vede přes třídu malý most, nebo spíš zábradlí nad mělkou rýhou. Lukáš ukáže pod něj. „Tamhle vede kanál pod zemí,“ vysvětluje. „Jsou to jen tři cihlové oblouky.“\n\nPod dlažbou cítíš hluboké dunění. Tam dole je klenba, kterou chcete projít, a nad ní tramvaje. Pár minut.",
       "options": [
         {
           "text": "Vrátit se na třídu",
@@ -345,7 +345,7 @@
       ]
     },
     "c5-doma-1": {
-      "text": "Doma tě čeká máma s konvicí čaje. Pozná Lukáše a usměje se. „Ty jsi ten kamarád ze školy,“ řekne a nalévá. Na nic dalšího se neptá. Vidí, že nejsi sám, a to jí stačí. Čaj je horký a dobrý.\n\nLukáš se rozhlíží po kuchyni, jako by chtěl všechno zapamatovat. Půl hodiny uplyne tak nepozorovaně, že ani nevíš kdy.",
+      "text": "Doma tě čeká máma s konvicí čaje. Pozná Lukáše a usměje se. „Ty jsi ten kamarád ze školy,“ řekne a nalévá. Na nic dalšího se neptá. Vidí, že nejsi sám, a to jí stačí. Čaj je horký a dobrý.\n\nLukáš se rozhlíží po kuchyni, jako by chtěl všechno zapamatovat. Půl hodiny uplyne tak nepozorovaně, že ani nevíš, jak.",
       "options": [
         {
           "text": "Vzít Lukáše do svého pokoje",
@@ -358,7 +358,7 @@
       ]
     },
     "c5-doma-okno": {
-      "text": "Vedeš Lukáše do svého pokoje. Okno je těsně nad stolem a přes ulici je vidět plot, a za ním cizí dvůr: tmavé cihly, prádlo, sud a voda, která se sotva hýbe.\n\n„Takže odsud jsi to viděl,“ řekne Lukáš tiše. „Celý život,“ odpovíš. „Dlouho jsem nevěděl, co to je.“ Chvíli stojíte vedle sebe a díváte se na hladinu, na které se po chvíli posune jediný list. Dobře se mlčí.",
+      "text": "Vedeš Lukáše do svého pokoje. Okno je těsně nad stolem a přes ulici je vidět plot, a za ním cizí dvůr: tmavé cihly, prádlo, sud a voda, která se sotva hýbe.\n\n„Takže odsud jsi to viděl,“ řekne Lukáš tiše. „Celý život,“ odpovíš. „Dlouho jsem nevěděl, co to je.“ Chvíli stojíte vedle sebe a díváte se na hladinu, na níž se po chvilce posune jediný list. Dobře se mlčí.",
       "options": [
         {
           "text": "Vyrazit k Cizímu dvoru",
@@ -424,7 +424,7 @@
       ]
     },
     "c5-dvur-schod": {
-      "text": "Dřevěný schod u vody je přesně tam, kde si ho pamatuješ. Hladina se u jeho okraje lehce zachvěje, jako by voda dýchala. „Tady jsem poprvé šel dolů,“ řekneš tiše.\n\nVoda je tmavá, studená a nehybná. Na zdi vedle schodu pořád svítí pár zrezlých kruhů.",
+      "text": "Dřevěný schod u vody je přesně tam, kde ho pamatuješ. Hladina se u jeho okraje lehce zachvěje, jako by voda dýchala. „Tady jsem poprvé šel dolů,“ řekneš tiše.\n\nVoda je tmavá, studená a nehybná. Na zdi vedle schodu pořád svítí pár zrezlých kruhů.",
       "options": [
         {
           "text": "Rozsvítit svítilnu",
@@ -433,16 +433,16 @@
       ]
     },
     "c5-dvur-lukas": {
-      "text": "Rozsvítíš svítilnu a pomalu vysvětluješ, co kde objevil: rezavé litinové kruhy pro lodní lana, očazené dřevěné odrazníky, kamennou desku se třemi vlnovkami a nápisem PLAVEBNÍ KANÁL MĚSTSKÝ. Lukáš chodí s tebou, dotýká se věcí a něco si šeptá.\n\n„Tak tady to začalo,“ řekne nakonec. Kanál zná z druhého konce a z doku, ale tady začíná tvůj příběh a on to cítí.",
+      "text": "Rozsvítíš svítilnu a pomalu vysvětluješ, co kde jsi objevil: rezavé litinové kruhy pro lodní lana, očazené dřevěné odrazníky, kamennou desku se třemi vlnovkami a nápisem PLAVEBNÍ KANÁL MĚSTSKÝ. Lukáš chodí s tebou, dotýká se věcí a něco si šeptá.\n\n„Tak tady to začalo,“ řekne nakonec. Kanál zná z druhého konce a z doku, ale tady začíná tvůj příběh a on to cítí.",
       "options": [
         {
-          "text": "Připravit lano",
+          "text": "Připravit provaz",
           "next": "c5-dvur-lano"
         }
       ]
     },
     "c5-dvur-lano": {
-      "text": "Uvážeš provaz ke zábradlí a pustíš ho dolů. Římsa proti proudu je úzká a kluzká, přesně jak si ji pamatuješ. Lukáš se postaví za tebe a podrží konec lana. „Já jdu hned za tebou,“ řekne.\n\nPomalu postupujete po římse. Za chvíli se před vámi objeví první hromady fošen.",
+      "text": "Uvážeš provaz ke zábradlí a pustíš ho dolů. Římsa proti proudu je úzká a kluzká, přesně jak si ji pamatuješ. Lukáš se postaví za tebe a podrží konec provazu. „Já jdu hned za tebou,“ řekne.\n\nPomalu postupujete po římse. Za chvíli se před vámi objeví první hromady fošen.",
       "options": [
         {
           "text": "Dojít k závalu",
@@ -503,7 +503,7 @@
       ]
     },
     "c5-zaval-klepani": {
-      "text": "Lukáš ukáže na železnou rouru, která se táhne podél stropu. „Tramvaj nahoře nesmí vědět, že tu jsme,“ šeptá. Vymyslíte si signály: jedno dlouhé klepnutí, že je čisto, dvě krátká, ať čekáš, tři, že se blíží tramvaj nebo dospělý.\n\nNěkolikrát to zkusíte a oba se u toho smějete. Nikdo to před vámi dvěma nevymyslel.",
+      "text": "Lukáš ukáže na železnou rouru, která se táhne podél stropu. „Lidé nahoře nesmí vědět, že tu jsme,“ šeptá. Vymyslíte si signály: jedno dlouhé klepnutí znamená, že je čisto, dvě krátká znamenají čekat a tři, že se blíží tramvaj nebo dospělý.\n\nNěkolikrát to zkusíte a oba se u toho smějete. Nikdo to před vámi dvěma nevymyslel.",
       "options": [
         {
           "text": "Vrátit se k závalu",
@@ -512,7 +512,7 @@
       ]
     },
     "c5-zaval-plan": {
-      "text": "Prohlédnete zával po částech. Nejdřív lehké fošny, které se dají uvolnit páčením z provazu. Potom kameny, které se hýbou jen s duněním. Nakonec trám, který drží všechno.\n\n„Pracovat jen mezi tramvajemi,“ řekne Lukáš a zalistuje v zápisníku. „Nejbližší za dvě minuty. Pak dlouhá pauza.“",
+      "text": "Prohlédnete zával po částech. Nejdřív lehké fošny, které se dají uvolnit páčením provazem. Potom kameny, které se hýbou jen s duněním. Nakonec trám, který drží všechno.\n\n„Pracovat jen mezi tramvajemi,“ řekne Lukáš a zalistuje v zápisníku. „Nejbližší tramvaj za dvě minuty. Pak dlouhá pauza.“",
       "options": [
         {
           "text": "Začít s fošnami",
@@ -521,7 +521,7 @@
       ]
     },
     "c5-zaval-prace-1": {
-      "text": "Lukáš dává znamení a vy táhnete. Dvě dlouhé fošny se uvolní a sklouznou na bok. Dunění tramvaje se zvedne a odezní. Stojíte u zdi, dokud se prach neusadí. Pak další.\n\nPři třetí fošně si uvědomíš, že se vám spolu pracuje snadno, líp, než kdybys tu byl sám.",
+      "text": "Lukáš dává znamení a vy táhnete. Dvě dlouhé fošny se uvolní a sklouznou na bok. Dunění tramvaje zesílí a odezní. Stojíte u zdi, dokud se prach neusadí. Pak další.\n\nPři třetí fošně si uvědomíš, že se vám spolu pracuje snadno, líp, než kdybys tu byl sám.",
       "options": [
         {
           "text": "Pustit se do kamenů",
@@ -569,7 +569,7 @@
       ]
     },
     "c5-zaval-prace-3": {
-      "text": "Poslední kameny mizí snadno. Lukáš drží lano, ty uvolňuješ hranu. Dvakrát se zastavíte a počkáte na tramvaj, a podruhé už vás dunění téměř nevyruší.\n\nPak se před vámi otevře černá mezera, za ní pokračuje kamenná klenba. Zbývá poslední trám.",
+      "text": "Poslední kameny mizí snadno. Lukáš drží provaz, ty uvolňuješ hranu. Dvakrát se zastavíte a počkáte na tramvaj, a podruhé už vás dunění téměř nevyruší.\n\nPak se před vámi otevře černá mezera, za ní pokračuje kamenná klenba. Zbývá poslední trám.",
       "options": [
         {
           "text": "Dojít k trámu",
@@ -581,11 +581,11 @@
       "text": "Poslední trám leží napříč, těžký a zčernalý. Lukáš zaklepe dvakrát na stěnu, jako by se ptal na souhlas. Rozdělíte si role.",
       "options": [
         {
-          "text": "Táhnout trám a nechat Lukáše jistit lano",
+          "text": "Táhnout trám a nechat Lukáše jistit provaz",
           "next": "c5-zaval-pruchod"
         },
         {
-          "text": "Jistit lano a nechat Lukáše táhnout",
+          "text": "Jistit provaz a nechat Lukáše táhnout",
           "next": "c5-zaval-pruchod"
         }
       ]
@@ -600,7 +600,7 @@
       ]
     },
     "c5-tunel-1": {
-      "text": "Klenba pod tratí je dlouhá a rovná jako ulice. Strop duní vždy, když nad vámi přejede tramvaj, a z kamene padají kapky. Lukášovy hodinky tikají hlasitěji než kdy dřív. V boční stěně je nika, kousek dál železná roura, jinde kape trhlina. Dál vpředu je tma.",
+      "text": "Klenba pod tratí je dlouhá a rovná jako ulice. Strop duní vždy, když nad vámi přejede tramvaj, a z kamene padají kapky. Lukášovy hodinky tikají hlasitěji než kdykoli dřív. V boční stěně je nika, kousek dál železná roura, jinde z trhliny kape voda. Dál vpředu je tma.",
       "options": [
         {
           "text": "Nahlédnout do niky",
@@ -658,7 +658,7 @@
       ]
     },
     "c5-tunel-nika": {
-      "text": "V malé vyzděné nice stojí lucerna s okopaným sklem a vedle ní krabička sirek. Opraváři Stínadel to tu asi nechali pro ty, kdo přijdou po nich. Jedna sirka chybí.\n\nVezmeš si jednu a poděkuješ nahlas, protože se to tak dělá. Lukáš krabičku vrátí na místo a zavře dvířka lucerny.",
+      "text": "V malé vyzděné nice stojí lucerna s otlučeným sklem a vedle ní krabička sirek. Opraváři Stínadel to tu asi nechali pro ty, kdo přijdou po nich. Jedna sirka chybí.\n\nVezmeš si jednu a poděkuješ nahlas, protože se to tak dělá. Lukáš krabičku vrátí na místo a zavře dvířka lucerny.",
       "options": [
         {
           "text": "Vrátit se do klenby",
@@ -667,7 +667,7 @@
       ]
     },
     "c5-tunel-svod": {
-      "text": "Ze stropu vede svislá železná roura, svodná roura dešťové vody. Lukáš na ni zaklepe klíčem: jedno dlouhé. Poslouchejte. Odněkud z dálky se ozve slabá ozvěna a ztrácí se. Zkusíte dvě krátká a pak tři.\n\nJe to jako řeč bez slov. Nevíte, kdo vás slyší, ale oba už víte, jak se tu mluví.",
+      "text": "Ze stropu vede svislá železná roura, svodná roura dešťové vody. Lukáš na ni zaklepe klíčem: jedno dlouhé. Posloucháš. Odněkud z dálky se ozve slabá ozvěna a ztrácí se. Zkusíte dvě krátká a pak tři.\n\nJe to jako řeč bez slov. Nevíte, kdo vás slyší, ale oba už víte, jak se tu mluví.",
       "options": [
         {
           "text": "Vrátit se do klenby",
@@ -676,7 +676,7 @@
       ]
     },
     "c5-tunel-trhlina": {
-      "text": "V klenbě zeje trhlina široká jako dlaň. Zvenku zní slabé zvonění a dunění tramvaje, a když kolem projede, spadne z trhliny na zem hrst prachu. Lukáš ji osvětlí svítilnou.\n\n„Drží to snad sto let,“ řekne. „Dnešek vydrží.“ Není to past, jen upozornění. Kdo ho nevezme vážně, ušpiní si ramena.",
+      "text": "V klenbě zeje trhlina široká jako dlaň. Shora zní slabé zvonění a dunění tramvaje, a když kolem projede, spadne z trhliny na zem hrst prachu. Lukáš ji osvětlí svítilnou.\n\n„Drží to snad sto let,“ řekne. „Dnešek vydrží.“ Není to past, jen upozornění. Kdo ho nevezme vážně, ušpiní si ramena.",
       "options": [
         {
           "text": "Vrátit se do klenby",
@@ -685,7 +685,7 @@
       ]
     },
     "c5-tunel-pritok": {
-      "text": "Ve stěně vyčnívá zrezlá trubka, ze které tenkou stružkou pramení voda a stéká do kanálu. Vlhký kámen kolem je tmavý a hladký. Odkud vede, nevíte.\n\nLukáš se zamyslí. „Možná od nás ze čtvrti,“ řekne. „Nebo z parku.“ Zakreslíš místo do sešitu a připíšeš otazník.",
+      "text": "Ve stěně vyčnívá zrezlá trubka, ze které tenkou stružkou vytéká voda a stéká do kanálu. Vlhký kámen kolem je tmavý a hladký. Odkud vede, nevíte.\n\nLukáš se zamyslí. „Možná od nás ze čtvrti,“ řekne. „Nebo z parku.“ Zakreslíš místo do sešitu a připíšeš otazník.",
       "options": [
         {
           "text": "Vrátit se do klenby",
@@ -694,7 +694,7 @@
       ]
     },
     "c5-tunel-rozhovor": {
-      "text": "Sedíte na okraji římsy a necháte nohy viset nad vodou. Hluk tramvají je tu slabý a dá se mluvit. Lukáš vypráví, že mu doma chtějí vybrat střední školu a on ještě neví, co by chtěl. Ty mu řekneš, že ve Stínadlech se nikdo neptá, co chceš, protože tam se všechno děje samo od sebe.\n\nChvíli mlčíte. „Já bych chtěl být tam, kde se něco zjišťuje,“ řekne nakonec Lukáš. „Já taky,“ odpovíš.",
+      "text": "Sedíte na okraji římsy a necháváte nohy viset nad vodou. Hluk tramvají je tu slabý a dá se mluvit. Lukáš vypráví, že mu doma chtějí vybrat střední školu a on ještě neví, co by chtěl. Ty mu řekneš, že ve Stínadlech se nikdo neptá, co chceš, protože tam se všechno děje samo od sebe.\n\nChvíli mlčíte. „Já bych chtěl být tam, kde se něco zjišťuje,“ řekne nakonec Lukáš. „Já taky,“ odpovíš.",
       "options": [
         {
           "text": "Vrátit se do klenby",
@@ -712,7 +712,7 @@
       ]
     },
     "c5-tunel-napis": {
-      "text": "Na klenbě mostu je vytesaný nápis a pod ním značka stavitele: dva zkřížené nástroje. Jméno chybí. Kámen je tu hladký a čistý, jako by se ho nikdo nikdy nedotkl.\n\nOpíšeš značku do sešitu. Stavitel si na sebe nechtěl upozorňovat, nebo nikoho nenapadlo napsat jeho jméno.",
+      "text": "Na klenbě je vytesaný nápis a pod ním značka stavitele: dva zkřížené nástroje. Jméno chybí. Kámen je tu hladký a čistý, jako by se ho nikdo nikdy nedotkl.\n\nOpíšeš značku do sešitu. Stavitel si na sebe nechtěl upozorňovat, nebo nikoho nenapadlo napsat jeho jméno.",
       "options": [
         {
           "text": "Vrátit se do klenby",
@@ -744,7 +744,7 @@
       ]
     },
     "c5-tunel-cas": {
-      "text": "Lukáš zvedne ruku s hodinkami. „Půl páté,“ řekne. „Máme ještě docela dost času. Tohle jsme zvládli rychle.“\n\nSvětlo za škvírami ještě drží a šachta musí být kousek dál. Můžete se ještě vrátit a rozhlédnout, nebo jít dál.",
+      "text": "Lukáš zvedne ruku s hodinkami. „Půl páté,“ řekne. „Máme ještě docela dost času. Tohle jsme zvládli rychle.“\n\nSvětlo ještě drží a šachta musí být kousek dál. Můžete se ještě vrátit a rozhlédnout, nebo jít dál.",
       "options": [
         {
           "text": "Pokračovat k šachtě",
@@ -774,7 +774,7 @@
       ]
     },
     "c5-sachta-1": {
-      "text": "Tunel končí v úzké šachtě. Nad hlavou se ztrácejí železná stupadla zapuštěná do zdi a nahoře je kruhový otvor s litinovým poklopem. Zespodu je na něm vidět otlačený reliéf: tři vlnovky. Škvírou prosvítá žluté vlažné světlo.\n\nJsi pod Rozdělovací třídou a nahoře je den.",
+      "text": "Tunel končí v úzké šachtě. Nad hlavou se ztrácejí železná stupadla zapuštěná do zdi a nahoře je kruhový otvor s litinovým poklopem. Zespodu je na něm vidět otlačený reliéf: tři vlnovky. Škvírou prosvítá žluté odpolední světlo.\n\nJsi pod Rozdělovací třídou a nahoře je den.",
       "options": [
         {
           "text": "Podívat se na Lukáše",
@@ -783,7 +783,7 @@
       ]
     },
     "c5-sachta-lukas": {
-      "text": "„Já půjdu první,“ řekne Lukáš. „Znám třídu a vím, na co se podívat.“ Než vyleze, ještě ti zopakuje signály: „Jedno dlouhé klepnutí, že je čisto. Dvě krátká, že máš čekat. Tři, že se blíží tramvaj nebo dospělý.“ Přikývneš. Stupadla jsou studená a kluzká.",
+      "text": "„Já půjdu první,“ řekne Lukáš. „Znám třídu a vím, na co se podívat.“ Než vyleze, ještě ti zopakuje signály: „Jedno dlouhé klepnutí znamená, že je čisto. Dvě krátká, že máš čekat. Tři, že se blíží tramvaj nebo dospělý.“ Přikývneš. Stupadla jsou studená a kluzká.",
       "options": [
         {
           "text": "Lézt za ním",
@@ -811,7 +811,7 @@
       ]
     },
     "c5-vychod-volba": {
-      "text": "Poklop je hned nad tebou. Můžete počkat do soumraku, kdy třída osiří a sousedé sedí u večeře. Můžete odvést pozornost strážníka. Nebo využít chvíli, kdy tramvaj zakryje poklop. Každý způsob má svou cenu.",
+      "text": "Poklop je hned nad tebou. Můžete počkat do soumraku, kdy třída osiří a sousedé sedí u večeře. Můžete odvést strážníkovu pozornost. Nebo využít chvíli, kdy přes poklop přejede tramvaj. Každý způsob má svou cenu.",
       "options": [
         {
           "text": "Počkat do soumraku",
@@ -871,7 +871,7 @@
       ]
     },
     "c5-vychod-tramvaj": {
-      "text": "Z pravé strany se ozve zvonění. Tramvaj se blíží, velká a hlučná, a za chvíli bude projíždět přesně přes poklop. Lukáš zaklepe dvakrát krátce: čekej. Pak jednou dlouze: teď.\n\nMusíš poklop zvednout a vyšplhat se, než tramvaj přejede, a ukrýt se za jejím bokem.",
+      "text": "Z pravé strany se ozve zvonění. Tramvaj se blíží, velká a hlučná, a za chvíli bude projíždět přesně přes poklop. Lukáš zaklepe dvakrát krátce: čekej. Pak jednou dlouze: teď.\n\nMusíš poklop zvednout a vyšplhat se, než tramvaj přejede, a schovat se za ní.",
       "options": [
         {
           "text": "Vylézt za tramvají",
@@ -897,7 +897,7 @@
       ]
     },
     "c5-vychod-chycen": {
-      "text": "Nahoře se ozve hlas. „Hej! Chlapče, co děláš u toho poklopu?“ Sousedka v okně se vyklání a strážník zvedá hlavu. Rychle sklouzneš dolů a zavřeš poklop za sebou. Lukáš se k tobě vrhne a oba sklouznete na stupadla.\n\nNahoře zazní: „To musí být nějaké zvíře, co tu hrabe.“ Stojíte ve tmě a čekáte, až zvědavost dohasne.",
+      "text": "Nahoře se ozve hlas. „Hej! Chlapče, co děláš u toho poklopu?“ Sousedka v okně se vyklání a strážník zvedá hlavu. Rychle sklouzneš dolů a zavřeš poklop za sebou. Lukáš se k tobě vrhne a oba sklouznete po stupadlech dolů.\n\nNahoře zazní: „To musí být nějaké zvíře, které tu hrabe.“ Stojíte ve tmě a čekáte, až zvědavost dohasne.",
       "options": [
         {
           "text": "Zkusit jinak",
@@ -910,7 +910,7 @@
       ]
     },
     "c5-bod2": {
-      "text": "Venku. Večerní vzduch voní prachem z dlažby a horkým kovem tramvaje, která právě zvoní. Stojíš na kraji Rozdělovací třídy, těsně u poklopu s třemi vlnovkami, a nikdo se na tebe nedívá. Opatrně poklop zavřeš a zkontroluješ, že zapadne tak, jak byl.\n\nBod 2 je tvůj.",
+      "text": "Venku. Večerní vzduch voní prachem z dlažby a horkým kovem tramvaje, která právě zvoní. Stojíš na kraji Rozdělovací třídy, těsně u poklopu s třemi vlnovkami, a nikdo se na tebe nedívá. Opatrně poklop zavřeš a zkontroluješ, že zapadne tak, jak má.\n\nBod 6 je tvůj.",
       "options": [
         {
           "text": "Rozhlédnout se po třídě",
@@ -919,7 +919,7 @@
       ]
     },
     "c5-bod2-bile": {
-      "text": "Z této strany vypadá třída jinak: vidíš okna činžáků, záclony, bílé fasády. V jednom z nich, vysoko, je Lukášovo okno.\n\n„Takže tohle bylo pod námi celou dobu,“ řekne tiše. „Pod zastávkou, pod mou ulicí, pod školou. Chodil jsem po tom každý den.“ Staneš vedle něj. Dva světy a jedna třída. Pod ní se ukrývá něco, co patří oběma.",
+      "text": "Z této strany vypadá třída jinak: vidíš okna činžáků, záclony, bílé fasády. V jednom z nich, vysoko, je Lukášovo okno.\n\n„Takže tohle bylo pod námi celou dobu,“ řekne tiše. „Pod zastávkou, pod mou ulicí, pod školou. Chodil jsem po tom každý den.“ Stoupneš si vedle něj. Dva světy a jedna třída. Pod ní se ukrývá něco, co patří oběma.",
       "options": [
         {
           "text": "Rozloučit se",
@@ -937,7 +937,7 @@
       ]
     },
     "c5-zaver": {
-      "text": "Doma rozložíš sešit. Čára se vine od Cizího dvora proti proudu, přes zával, klenbu a šachtu až k novému bodu. Bod 2: servisní šachta u Rozdělovací. Poklop s třemi vlnovkami. Vedle něj poznámka o patníku a o dvou stranách třídy.\n\nDál nad šachtou čára končí. Co zakreslíš do bílého místa za ní?",
+      "text": "Doma rozložíš sešit. Čára se vine od Cizího dvora proti proudu, přes zával, klenbu a šachtu až k novému bodu. Bod 6: servisní šachta u Rozdělovací. Poklop s třemi vlnovkami. Vedle něj poznámka o patníku a o dvou stranách třídy.\n\nZa šachtou čára končí. Co zakreslíš do bílého místa za ní?",
       "options": [
         {
           "text": "Zakreslit jen to, co jste prošli",
@@ -950,7 +950,7 @@
       ]
     },
     "c5-zaver-jiste": {
-      "text": "Zakreslíš klenbu až k šachtě a u ní jediné slovo: BOD 2. Dál nic. Víš, co jsi viděl, a to ti stačí. Mapa je poctivá: dvě čáry, dva světy, jedna třída. Co leží nad šachtou, ať počká.\n\nZítra ve škole řekneš Lukášovi, že už se těšíš.",
+      "text": "Zakreslíš klenbu až k šachtě a u ní jediné slovo: BOD 2. Dál nic. Víš, co jsi viděl, a to ti stačí. Mapa je poctivá: dvě čáry, dva světy, jedna třída. Co leží za šachtou, ať počká.\n\nZítra ve škole řekneš Lukášovi, že už se těšíš.",
       "options": [
         {
           "text": "Zavřít sešit a jít spát",
@@ -959,7 +959,7 @@
       ]
     },
     "c5-zaver-odhad": {
-      "text": "Nad šachtou připíšeš čárkovanou šipku k řece a slovo ODHAD. Víš, že horní zdymadlo musí být někde mezi Rozdělovací a nábřežím a že vtok je u vody. Nedovedeš si představit přesně, jak vypadá. Ale čára je tam a čeká.\n\nZítra ve škole to ukážeš Lukášovi.",
+      "text": "Nad šachtou připíšeš čárkovanou šipku k řece a slovo ODHAD. Víš, že horní zdymadlo musí být někde mezi Rozdělovací a nábřežím a že vtok je u řeky. Nedovedeš si představit přesně, jak vypadá. Ale čára je tam a čeká.\n\nZítra ve škole to ukážeš Lukášovi.",
       "options": [
         {
           "text": "Zavřít sešit a jít spát",
@@ -977,7 +977,7 @@
       ]
     },
     "c5-ustup-mokry": {
-      "text": "Prach ti zasypal vlasy i oči. Lukáš si ho otřepává z rukávu a oba se zasmějete, i když vás pálí v krku. „Dnes dost,“ řekne. „Zbytek počká.“\n\nVrátíte se ke schodu a přes plot, vyprášení a unavení. Večeře voní, a to je dnes nejlepší věc na světě.",
+      "text": "Prach ti zasypal vlasy i oči. Lukáš si ho otřepává z rukávu a oba se zasmějete, i když vás pálí v krku. „Dnes dost,“ řekne. „Zbytek počká.“\n\nVrátíte se ke schodu a přes plot, zaprášení a unavení. Večeře voní, a to je dnes nejlepší věc na světě.",
       "options": [
         {
           "text": "Jít domů",

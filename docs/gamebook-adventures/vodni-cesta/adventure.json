@@ -86,11 +86,11 @@
       },
       "pruchody": {
         "name": "Utajené průchody",
-        "description": "Průchozí štola a sklepní obchvat. Někdo je tu vybudoval a nikomu o nich neřekl."
+        "description": "Průchozí štola a sklepní obchvat. Někdo je vybudoval a nikomu o nich neřekl."
       },
       "kredova-znacka": {
         "name": "Cizí modrá značka",
-        "description": "Někdo ji tu zanechal jako orientační bod. Vypadá podobně jako ty tvoje, jen je mnohem starší."
+        "description": "Někdo ji tu zanechal jako orientační bod. Vypadá podobně jako ta tvoje, jen je mnohem starší."
       },
       "vysoky": {
         "name": "Výhled shora",
@@ -102,7 +102,7 @@
       },
       "doklady": {
         "name": "Opis značek z hraničního patníku",
-        "description": "Tři vlnovky na jedné straně kamene a cizí kamenická značka na druhé, opsané do sešitu. Věc, kterou můžeš položit na stůl jako důkaz, že hranice města kdysi vedla jinudy."
+        "description": "Tři vlnovky na jedné straně kamene a cizí kamenická značka na druhé, opsané do sešitu. Věc, kterou můžeš položit na stůl jako důkaz, že hranice města kdysi vedla jinde než dnes."
       }
     }
   },

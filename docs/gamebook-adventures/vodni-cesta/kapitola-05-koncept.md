@@ -1,6 +1,6 @@
 # Kapitola 5: Pod Rozdělovací třídou (koncept)
 
-Pracovní soubor pro **Kapitolu 5 = Úsek 2** (od Bodu 3, Cizí dvůr, proti proudu přes zával a klenbu pod tramvajovou tratí až k Bodu 2, servisní šachtě u Rozdělovací třídy). Kapitola je **spolu**: Jarek jde s **Lukášem**, který je od Kapitoly 3 skutečný kamarád. Je to zároveň první kapitola, ve které se pořádně píše o **Bílých domech** (viz `world.md`, sekce Places). Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/05-kapitola-05.json` (uzly `c5-…`, 70 obrazovek). Tento koncept je po napsání jen referenční; při rozporu platí JSON. Odchylky od konceptu jsou v § 15.
+Pracovní soubor pro **Kapitolu 5 = Úsek 2** (od Bodu 1, Cizí dvůr, proti proudu přes zával a klenbu pod tramvajovou tratí až k Bodu 6, servisní šachtě u Rozdělovací třídy). Kapitola je **spolu**: Jarek jde s **Lukášem**, který je od Kapitoly 3 skutečný kamarád. Je to zároveň první kapitola, ve které se pořádně píše o **Bílých domech** (viz `world.md`, sekce Places). Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/05-kapitola-05.json` (uzly `c5-…`, 70 obrazovek). Tento koncept je po napsání jen referenční; při rozporu platí JSON. Odchylky od konceptu jsou v § 15.
 
 Souvislosti: `adventure.md` (§ 0, § 3a, § 3b), `world.md` (**Město a jeho okraje**, **Bílé domy**), `kapitola-03-koncept.md` (první společná výprava, cesta zpět Stínadly), `kapitola-04-koncept.md` (víkend, hodinky).
 
@@ -13,7 +13,7 @@ Souvislosti: `adventure.md` (§ 0, § 3a, § 3b), `world.md` (**Město a jeho ok
 | Role | **Spolu**: Jarek + Lukáš. Lukáš je kamarád, ne „pomocník“. V Kapitole 3 ho Jarek provedl Stínadly, teď **Lukáš provede Jarka svou čtvrtí** a Jarek navštíví Lukáše i Lukáš Jarka (u Jarka doma). |
 | Den | **Pondělí** ve škole (vrácení hodinek, plán) a **středa odpoledne** (výprava). Žádná sobota, ta už byla v Kapitole 4. |
 | Vstup | Z rozcestníku po `c4-zaver`. Začíná v pondělí ve škole. |
-| Cíl | Odstranit zával pod Rozdělovací (z prologu), projít klenbou pod tratí a vyjít servisní šachtou (**Bod 2**) na okraj Rozdělovací třídy. |
+| Cíl | Odstranit zával pod Rozdělovací (z prologu), projít klenbou pod tratí a vyjít servisní šachtou (**Bod 6**) na okraj Rozdělovací třídy. |
 | Pointa na konci | Poklop šachty nese stejné **tři vlnovky** jako Cizí dvůr a patník v údolí. Lukáš je viděl denně a nevěděl. Kruh se zužuje: zbývá Horní zdymadlo a vtok. |
 | Hlavní hádanka | Zával se dá odstranit jen ve dvou a **mezi projížďkami tramvají**. Výstup na třídu je těžký, protože Rozdělovací je široká, přímá a plná lidí, a v Bílých domech si dospělí všímají dětí. Řeší se časem (soumrak), odvedením pozornosti, nebo krytím projíždějící tramvaje. |
 | Signalizace | **Klepání na železnou rouru** (jedno dlouhé = čisto, dvě krátká = čekej, tři = tramvaj nebo dospělý). |
@@ -68,7 +68,7 @@ Když Jarek vyleze, poklop nese tři vlnovky, tytéž, co viděl na patníku v �
    │
    ├─► (volitelně) JARKŮV DŮM A POKOJ: matka, čaj, okno na Cizí dvůr
    ▼
- CIZÍ DVŮR NOVÁKOVÝCH (Bod 3) ─ dřevěný schod ─ římsa proti proudu ─ ZÁVAL (fošny, kameny, dunění)
+ CIZÍ DVŮR NOVÁKOVÝCH (Bod 1) ─ dřevěný schod ─ římsa proti proudu ─ ZÁVAL (fošny, kameny, dunění)
    │
    ▼
  KLENBA POD TRATÍ: niky ─ svodná roura (klepání) ─ nápis na mostní klenbě ─ základní kámen ─ trhlina
@@ -89,7 +89,7 @@ Když Jarek vyleze, poklop nese tři vlnovky, tytéž, co viděl na patníku v �
 | `svědctvi-lukase` | Jarek ho už má. V této kapitole potvrzuje, že Lukáš jde sám od sebe (kosmetika v textu). |
 | `provaz` | Tahání trámů, jištění v šachtě. |
 | `kreda` | Značky v klenbě (zpětná cesta). |
-| `mapa` | Zápis Bodu 2, tras a vlnovek. |
+| `mapa` | Zápis Bodu 6, tras a vlnovek. |
 | `vysoky` | Pokud ho hráč má (Kapitola 2), usnadňuje stupadla v šachtě. |
 | `lampa`, `baterie` | Jako vždy. Lukáš má vlastní svítilnu. |
 
@@ -130,7 +130,7 @@ Když Jarek vyleze, poklop nese tři vlnovky, tytéž, co viděl na patníku v �
 Zával nelze odstranit v kuse. Dunění při průjezdu tramvaje uvolňuje stropní kámen, takže se pracuje **mezi** projížďkami. Lukáš zná intervaly z poctivého pozorování (`roz-rad`, `roz-budka`). Pracovní fáze: `zaval-prace-1`, `-2`, `-3`.
 
 ### 7.2 Výstup na třídu
-Bod 2 leží na kraji široké, přímé Rozdělovací třídy u zastávky. Dívají se na ni okna činžáků, stojí na ní lidé a prochází strážník. Tři způsoby:
+Bod 6 leží na kraji široké, přímé Rozdělovací třídy u zastávky. Dívají se na ni okna činžáků, stojí na ní lidé a prochází strážník. Tři způsoby:
 
 | Způsob | Co dělá Jarek | Co dělá Lukáš | Cena |
 |---|---|---|---|
@@ -228,7 +228,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | **tunel-kamen** | **Základní kámen s dutinou**, prázdnou. | → tunel-cas | Artefakt 5. |
 | **tunel-cas** | Hodinky: čas se krátí. | → sachta-1; → ustup-pozde „Vrátit se“ | |
 
-### G. Šachta a výstup, Bod 2 (10)
+### G. Šachta a výstup, Bod 6 (10)
 
 | ID | Obsah | Volby | Podmínky / poznámky |
 |---|---|---|---|
@@ -240,7 +240,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | vychod-odvedeni | Lukáš se zeptá strážníka na jízdní řád. **Hod**: 3–6 vyjde, 1–2 pohled. | → bod2 (hod 3–6); → vychod-chycen (hod 1–2) | Kostka. |
 | vychod-tramvaj | Tramvaj zakryje poklop. **Hod**: 3–6 vyjde, 1–2 pohled. | → bod2 (hod 3–6); → vychod-chycen (hod 1–2) | Kostka. Vyžaduje klepací kód. |
 | vychod-chycen | Strážník nebo sousedka zahlédne poklop. Kluci zmizí dolů, poklop se zavře. | → sachta-1 „Zkusit jinak“; → ustup-chycen | Opakovatelné. |
-| **bod2** | Venku. Večerní světlo, tramvaj zvoní. Poklop se třemi vlnovkami. Bod 2 odemčen. | → bod2-bile | |
+| **bod2** | Venku. Večerní světlo, tramvaj zvoní. Poklop se třemi vlnovkami. Bod 6 odemčen. | → bod2-bile | |
 | **bod2-bile** | Rozdělovací z druhé strany: okna činžáků, Lukášovo okno v dálce. „Takže tohle bylo pod námi celou dobu.“ | → zaver-lukas | Obraz dvou světů. |
 
 ### H. Závěr a ústupy (7)
@@ -248,7 +248,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | ID | Obsah | Volby | Podmínky / poznámky |
 |---|---|---|---|
 | **zaver-lukas** | Rozloučení. Lukáš: „Kde je to zdymadlo? A nábřeží? Tam já už jsem byl.“ | → zaver | Nastaví Kapitolu 6. |
-| **zaver** | Doma nad mapou. Bod 2, klenba, zával, vlnovky. | → zaver-jiste; → zaver-odhad | Poctivost mapy. |
+| **zaver** | Doma nad mapou. Bod 6, klenba, zával, vlnovky. | → zaver-jiste; → zaver-odhad | Poctivost mapy. |
 | **zaver-jiste** | Zakresleno jen to, co se prošlo. | → rozcestnik | **Konec kapitoly.** Odemkne Kapitolu 6. |
 | zaver-odhad | Zakreslen i odhad dalšího průběhu (k řece). | → rozcestnik | Stejný mechanický následek. |
 | ustup-pozde | Čas dochází, rozumný ústup. | → rozcestnik | Den se nezapočte. |
@@ -305,7 +305,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 
 - **Vstup z rozcestníku:** „V pondělí ve škole vrátit hodinky Lukášovi“ (`showAfterAny: [c4-zaver-jiste, c4-zaver-odhad]`, `hideAfterAny: [c5-zaver-jiste, c5-zaver-odhad]`).
 - **Inventář:** nic nového. Mapa se rozšíří.
-- **Mapa:** Bod 2 odemčen (servisní šachta).
+- **Mapa:** Bod 6 odemčen (servisní šachta).
 - **Odemkne:** Kapitolu 6 (Horní zdymadlo a Vpusť). Volba v rozcestníku po `c5-zaver`.
 - **Staré uzly:** původní odbočka `k1-4` (zával) zůstává jako prolog, nic se nemění.
 

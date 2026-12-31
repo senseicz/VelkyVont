@@ -1,6 +1,6 @@
 # Kapitola 4: Dolní zdymadlo a Kotly (koncept)
 
-Pracovní soubor pro **Kapitolu 4 = Úsek 5** (od Bodu 6, Dok Staré slévárny v Kotlech, přes Dolní zdymadlo proti proudu až k zatopené propusti pod Cechovní síní). Kapitola je **sólo** a **časově uzavřená na víkend**: Lukáš odjel v sobotu ráno vlakem k tetě a vrací se v neděli večer. Součástí je **epizoda Vetešník** (Lampářská), která poskytuje nástroje a znalosti pro zdymadlo. Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/04-kapitola-04.json` (uzly `c4-…`). Tento koncept je po napsání jen referenční (kostra a rozhodnutí); při rozporu platí JSON.
+Pracovní soubor pro **Kapitolu 4 = Úsek 5** (od Bodu 5, Dok Staré slévárny v Kotlech, přes Dolní zdymadlo proti proudu až k zatopené propusti pod Cechovní síní). Kapitola je **sólo** a **časově uzavřená na víkend**: Lukáš odjel v sobotu ráno vlakem k tetě a vrací se v neděli večer. Součástí je **epizoda Vetešník** (Lampářská), která poskytuje nástroje a znalosti pro zdymadlo. Tento dokument je kostra příběhu a mapa obrazovek. **Stav: napsáno** v `chapters/04-kapitola-04.json` (uzly `c4-…`). Tento koncept je po napsání jen referenční (kostra a rozhodnutí); při rozporu platí JSON.
 
 Souvislosti: `adventure.md` (§ 0, § 3a, § 3b), `world.md`, `kapitola-02-koncept.md` (zatopená propust), `kapitola-03-koncept.md` (dok, zavřené zdymadlo, půjčené hodinky).
 
@@ -13,13 +13,13 @@ Souvislosti: `adventure.md` (§ 0, § 3a, § 3b), `world.md`, `kapitola-02-konce
 | Role | **Sólo.** Lukáš je o víkendu u tety. Před odjezdem půjčil Jarkovi **hodinky** („vrať mi je v pondělí“). Mají být vidět v kontrolách času. |
 | Čas | **Sobota a neděle.** Kapitola musí být splněna do nedělního večera, kdy se Lukáš vrací. V pondělí ve škole vrací Jarek hodinky (Kapitola 5). |
 | Pravidlo víkendu | Po vstupu do sobotního hubu (`c4-sobota`) **kapitola nemá východ do rozcestníku**. Žádný ústup neruší den. Všechna selhání jsou měkká a vždy vedou dál. Hráč se může rozhodnout jen *co* udělá v sobotu a že přejde na neděli. |
-| Vstup | Z rozcestníku po `c3-zaver` („V sobotu do Kotlů a k dolnímu zdymadlu“). Epizoda Vetešník je dostupná i samostatně z rozcestníku po `k1-rozhovor`, `ema` nebo `c3-dok-napoveda`. |
-| Cíl | Otevřít Dolní zdymadlo a dostat se do horního bazénu až k **zatopené propusti**. Zjistit, že mezi Bodem 5 (Kapitola 2) a Bodem 6 jde o jediný zatopený oblouk. |
+| Vstup | Z rozcestníku po `c3-zaver` („V sobotu do Kotlů a k dolnímu zdymadlu“). Epizoda Vetešník je dostupná i samostatně z rozcestníku po `k1-rozhovor`, `ema` nebo `c3-dok-napoveda`. Před objevením Dolního zdymadla (`c3-dok-zdymadlo`) má jen ranou variantu bez otázky na ovládání zdymadla (`c4-vet-2-early`). |
+| Cíl | Otevřít Dolní zdymadlo a dostat se do horního bazénu až k **zatopené propusti**. Zjistit, že mezi Bodem 3 (Kapitola 2) a Bodem 5 jde o jediný zatopený oblouk. |
 | Pointa na konci | Propust je z obou stran stejná. Délku **vyvodí z mapy**: dvě strany se míjejí na necelých dvacet kroků. Spojení je zakresleno čárkovaně, bez možnosti projít. |
 | Hlavní hádanka | Pořadí kroků u zdymadla (zavřít dolní vrata, napustit komoru, teprve potom horní závora). S Vetešníkovým lístkem jde přímo, bez něj zkouškou. |
 | Vedlejší linka | **Muž v tmavém kabátě** (jedna odpověď na jednu otázku). Není nutná. |
 | Rodinná linka | **Jarkův otec** pracuje v Kotlech na sobotní směně. Setkání není střet, ale zvláštní tichý okamžik. Žádný přísnější následek. |
-| Délka | **75 obrazovek**, nejkratší průchod 21 (s balíčkem) až 22 (bez), běžný první průchod 35–50. |
+| Délka | **76 obrazovek**, nejkratší průchod 21 (s balíčkem) až 22 (bez), běžný první průchod 35–50. |
 | Mantinely | Žádná magie ani digitální technika, žádná smrt ani zbraně. Dospělé obcházíme. Voda ve zdymadle nikoho neunáší, jen zebe. |
 | Neobsahuje | Ježek v kleci, Vontské kroniky jako předmět. Rychlé šípy a Kočičí pracky ne (v této kapitole se nevyskytují). |
 
@@ -51,7 +51,7 @@ Až se vrata otevřou, Jarek vstoupí do horního bazénu. Staré kůly, říčn
                                                               │
                                                               ▼
                                                      HORNÍ BAZÉN: kůly ─ písek ─ křídové značky ─► ZATOPENÁ PROPUST
-                                                                              (z druhé strany znáš z Kapitoly 2: Cechovní síň, Bod 5)
+                                                                              (z druhé strany znáš z Kapitoly 2: Cechovní síň, Bod 3)
 ```
 
 ---
@@ -116,16 +116,17 @@ Až se vrata otevřou, Jarek vstoupí do horního bazénu. Staré kůly, říčn
 
 Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všechna ID mají prefix `c4-`. Tučně jsou **povinné** obrazovky nejkratšího průchodu. Kostky jsou zapsány jako „→ cíl (hod …)“.
 
-### A. Sobota: ráno a epizoda Vetešník (14)
+### A. Sobota: ráno a epizoda Vetešník (15)
 
 | ID | Obsah | Volby | Podmínky / poznámky |
 |---|---|---|---|
 | **uvod** | Sobota ráno. Lukáš už sedí ve vlaku, Jarek má hodinky na zápěstí a celý víkend před sebou. Zavřené zdymadlo ho nepustí z hlavy. Pokud Lukáš v `c3-dok-napoveda` poradil, vede první krok k Vetešníkovi. | → vet-1; → kotly-1; → sobota-vecer „Sobotu přeskočit“; → rozcestnik „Dnes ne“ | **Jediný východ do rozcestníku.** `vet-1`: `showAfterAny` [k1-rozhovor, ema, c3-dok-napoveda], `hideAfterAny` [vet-balicek]. |
 | sobota | Hub soboty po návratu z Vetešníka nebo z Kotlů. Hodinky: kolik je. | → vet-1 (stejné podmínky); → kotly-1; → sobota-vecer „Jít domů, je večer“ | Žádný východ do rozcestníku. |
-| vet-1 | Lampářská: krám, petrolejka, Vetešník. | → vet-2 „Říct rovnou“; → vet-1b „Prohlédnout krám“ | Přepis `k4-1`. Epizodu lze zahájit i přímo z rozcestníku. |
-| vet-1b | Prohlídka: visací zámky, lžičky, kluci s blokem. | → vet-2 | Atmosféra. |
-| vet-2 | Vetešník vysvětlí: kanál, plavba, přehrada. Nabídne práci: bedna na zadní dvůr. | → vet-bedna „Vzít bednu“; → vet-2b „Zeptat se na protislužbu“; → vet-odznak (`showAfterAny` [c2-stoka-odznak-vzit], `hideAfterAny` [vet-balicek]) | |
-| vet-odznak | Vetešník si všimne odznaku v Jarkově kapse: „Takový kus se hledá.“ Nabídne výměnu: odznak za lístek s pořadím kroků u zdymadla (a zbytek balíčku), bez nošení bedny. | → vet-odznak-prodat „Vyměnit odznak za postup u zdymadla“; → vet-2 „Nechat v kapse“ | Jen když hráč odznak vzal a ještě nemá balíček. Využití rozhodnutí z Kapitoly 2. Morální zkratka (viz `world.md`). Neovlivňuje konec. |
+| vet-1 | Lampářská: krám, petrolejka, Vetešník. | → vet-2 „Říct rovnou: jak se otevírá zdymadlo“ (`showAfterAny` [c3-dok-zdymadlo, c3-zaver]); → vet-2-early „Říct rovnou: staré věci z kanálu“ (`hideAfterAny` [c3-dok-zdymadlo, c3-zaver]); → vet-1b „Prohlédnout krám“ | Přepis `k4-1`. Epizodu lze zahájit i přímo z rozcestníku; před objevením zdymadla se ptá jen na staré věci z kanálu. |
+| vet-1b | Prohlídka: visací zámky, lžičky, kluci s blokem. | → vet-2 „Zeptat se na zdymadlo“ (`showAfterAny` [c3-dok-zdymadlo, c3-zaver]); → vet-2-early „Zeptat se na staré věci z kanálu“ (`hideAfterAny` [c3-dok-zdymadlo, c3-zaver]) | Atmosféra. |
+| vet-2-early | Raná varianta: Vetešník mluví o starém kanálu a zdymadlech obecně, pak nabídne práci s bednou. | → vet-bedna; → vet-2b; → vet-odznak (`showAfterAny` [c2-stoka-odznak-vzit], `hideAfterAny` [vet-balicek]) | Používá se před `c3-dok-zdymadlo`. |
+| vet-2 | Vetešník vysvětlí: kanál, plavba, přehrada, zdymadlo. Nabídne práci: bedna na zadní dvůr. | → vet-bedna „Vzít bednu“; → vet-2b „Zeptat se na protislužbu“; → vet-odznak (`showAfterAny` [c2-stoka-odznak-vzit], `hideAfterAny` [vet-balicek]) | |
+| vet-odznak | Vetešník si všimne odznaku v Jarkově kapse: „Takový kus se hledá.“ Nabídne výměnu: odznak za lístek s pořadím kroků pro zdymadla (a zbytek balíčku), bez nošení bedny. | → vet-odznak-prodat „Vyměnit odznak za postup u zdymadla“; → vet-2 / vet-2-early „Nechat v kapse“ podle fáze | Jen když hráč odznak vzal a ještě nemá balíček. Využití rozhodnutí z Kapitoly 2. Morální zkratka (viz `world.md`). Neovlivňuje konec. |
 | vet-odznak-prodat | Jarek odznak vymění. Vetešník je spokojený a vstrčí mu balíček. Jarek cítí, že něco ztratil. | → vet-balicek | Alternativa k nošení bedny. Žádný předmět odznaku v inventáři. |
 | vet-2b | „Jinak to nepůjde.“ Rozhodnutí. | → vet-bedna; → vet-odmitnout | |
 | vet-odmitnout | Odmítne. Vetešník dá jen slovní nápovědu (komora existuje), bez balíčku. | → sobota (`showAfterAny` [c3-zaver]); → rozcestnik (`hideAfterAny` [c3-zaver]) | **Žádný balíček.** Návrat k němu možný. |
@@ -222,7 +223,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 | ID | Obsah | Volby | Podmínky / poznámky |
 |---|---|---|---|
 | **cesta-domu** | Žebřík, rampa, brána, ulice. Hodinky: odpoledne. | → zaver (`showAfterAny` [horni-propust]); → dok-1 „Ještě se vrátit“ (`hideAfterAny` [horni-propust]) | Zaručuje, že kapitola je hotová jen po propusti. |
-| **zaver** | Doma nad mapou, nedělní večer. Čárkovaná čára mezi Bodem 5 a Bodem 6. Lukáš je dnes večer zpátky. | → zaver-jiste; → zaver-odhad | Poctivost mapy. |
+| **zaver** | Doma nad mapou, nedělní večer. Čárkovaná čára mezi Bodem 3 a Bodem 5. Lukáš je dnes večer zpátky. | → zaver-jiste; → zaver-odhad | Poctivost mapy. |
 | **zaver-jiste** | Zakresleno: jen co se vidělo, propust „neprůchodná, asi dvacet kroků“. Zítra hodinky Lukášovi. | → rozcestnik | **Konec kapitoly.** Odemkne Kapitolu 5. |
 | zaver-odhad | Zakreslen i odhad pokračování. | → rozcestnik | Stejný mechanický následek. |
 
@@ -276,7 +277,7 @@ Sloupce: **ID** | co se děje | volby (→ cíl) | podmínky a poznámky. Všech
 
 - **Vstup z rozcestníku:** „V sobotu do Kotlů a k dolnímu zdymadlu“ (`showAfterAny: [c3-zaver]`, `hideAfterAny: [c4-zaver-jiste, c4-zaver-odhad]`). Epizoda Vetešník má vlastní volbu (původní `k4-1` se přesměruje na `c4-vet-1`).
 - **Inventář:** `vetechnik-balicek` (jen při přijetí práce, nebo výměnou za odznak), `denik-zavesnika` (název pro hráče: Deník správce zdymadla).
-- **Mapa:** čárkovaná čára mezi Bodem 5 a 6.
+- **Mapa:** čárkovaná čára mezi Bodem 3 a 5.
 - **Odemkne:** Kapitolu 5 (pod Rozdělovací, spolu s Lukášem). Volba v rozcestníku po `c4-zaver`.
 - **Staré uzly:** `k4-*` (Vetešník) se přepíše do `c4-vet-*`. `k5-*` a `k6-*` (zdymadlo, teplárna) se nahradí touto kapitolou.
 
