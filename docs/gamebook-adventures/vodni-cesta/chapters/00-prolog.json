@@ -112,6 +112,47 @@
     },
     "rozcestnik": {
       "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš zanesené první výchozí místo: **Bod 1 – Cizí dvůr Novákových**.\n\nZnáš už úsek proti proudu, který končí závalem pod Rozdělovací třídou. Teď se nabízí vydat se opačným směrem – **po proudu pod stínadelské domy**. Nebo se nejprve porozhlédnout na povrchu a zjistit, co o staré plavbě vědí lidé ve městě.\n\nKam povede tvůj další krok?",
+      "textVariants": [
+        {
+          "showAfterAny": [
+            "c6-zaver-jiste",
+            "c6-zaver-odhad"
+          ],
+          "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš všech sedm bodů – od **Cizího dvora (Bod 1)** přes Stínadla, obě zdymadla a splav až k **Vpusti u řeky (Bod 7)**. Kruh se uzavřel.\n\nMůžeš si mapu znovu rozložit a zhodnotit, co jsi našel."
+        },
+        {
+          "showAfterAny": [
+            "c5-zaver-jiste",
+            "c5-zaver-odhad"
+          ],
+          "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš šest bodů: k předchozím pěti přibyl **Bod 6 – šachta u Rozdělovací** s poklopem o třech vlnovkách.\n\nZbývá poslední kus proti proudu – od šachty k řece. Ve čtvrtek ve škole se můžeš zeptat Lukáše na dědovu pohlednici."
+        },
+        {
+          "showAfterAny": [
+            "c4-zaver-jiste",
+            "c4-zaver-odhad"
+          ],
+          "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš pořád pět povrchových bodů, ale přibyla k nim otevřená cesta Dolním zdymadlem a změřená zatopená propust pod Cechovní síní.\n\nZbývá proti proudu od Cizího dvora: zával pod Rozdělovací. V pondělí ve škole vrátíš Lukášovi hodinky."
+        },
+        {
+          "showAfterAny": [
+            "c3-zaver"
+          ],
+          "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš pět bodů: k prvním třem přibyl **Bod 4 – Výtokový splav** a **Bod 5 – dok Staré slévárny v Kotlech**.\n\nProšel jsi úsek od splavu proti proudu až k zavřeným vratům Dolního zdymadla. V sobotu se k nim můžeš vrátit."
+        },
+        {
+          "showAfterAny": [
+            "c2-zaver"
+          ],
+          "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš tři body: **Bod 1 – Cizí dvůr**, **Bod 2 – Stará náplavka** a **Bod 3 – Barvířské náměstíčko**.\n\nV Cechovní síni ses přesvědčil, že kanál po proudu pokračuje zatopenou propustí, ale tudy cesta nevede. Voda musí někudy odtékat – zítra o tom můžeš říct Lukášovi."
+        },
+        {
+          "showAfterAny": [
+            "u3-navrat"
+          ],
+          "text": "Sedíš u stolu ve svém pokoji a před tebou leží rozkreslený plán v sešitě.\n\nNa mapě máš už dva body: **Bod 1 – Cizí dvůr Novákových** a **Bod 2 – Stará náplavka u Dvora Sedmi klik**.\n\nZnáš klenby pod obytnými domy i cestu přes otevřený úsek bez říms. Můžeš se vrátit k Dvoru Sedmi klik a vydat se po proudu pod Starou náplavkou."
+        }
+      ],
       "options": [
         {
           "text": "Bod 1 (Cizí dvůr) – po proudu pod stínadelské domy",
